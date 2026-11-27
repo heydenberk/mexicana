@@ -129,8 +129,8 @@ export function baseStyle(): StyleSpecification {
         source: 'state-borders',
         paint: {
           'line-color': PALETTE.border,
-          'line-opacity': 0.55,
-          'line-width': ['interpolate', ['linear'], ['zoom'], 4, 1, 9, 1.8],
+          'line-opacity': 0.85,
+          'line-width': ['interpolate', ['linear'], ['zoom'], 4, 1.1, 9, 1.8],
           'line-dasharray': [4, 2],
         },
       },
