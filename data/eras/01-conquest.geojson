@@ -574,7 +574,7 @@
         "label": "Meeting with Moctezuma",
         "date": "1519-11-08",
         "type": "political",
-        "description": "Moctezuma II (Montezuma in Gillingham) received Cortés on the southern causeway at the edge of the city and lodged the Spaniards in the palace of his father Axayacatl. Within about a week the Spaniards took him hostage and ruled through him for some seven months.",
+        "description": "Moctezuma II (Montezuma in Gillingham) received Cortés on the southern causeway at the edge of the city and lodged the Spaniards in the palace of his father Axayacatl. Cortés and Bernal Díaz say the Spaniards took him hostage within about a week and ruled through him for some seven months; Townsend, following Francis Brooks, argues that he was put in irons only in spring 1520, when Narváez landed.",
         "confidence": "approximate",
         "note": "The meeting place is traditionally located near the present Hospital de Jesús, on the line of the Iztapalapa causeway.",
         "modern_place": "Hospital de Jesús, Ciudad de México, Mexico",
@@ -1213,6 +1213,92 @@
         ]
       },
       "geometry": {"type":"Point","coordinates":[-99.1374,19.4515]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "conquest",
+        "id": "e1-coatzacoalcos",
+        "title": "Coatzacoalcos: Malintzin's homeland",
+        "label": "Coatzacoalcos",
+        "date": "1519-04",
+        "type": "city",
+        "description": "The Nahuatl-speaking region around the mouth of the Coatzacoalcos River, on the southern Gulf coast at the edge of the Mexica sphere, where the interpreter Malintzin was born to a noble father and a low-ranking, probably enslaved, mother. Townsend argues that she was given up as a child when Mexica expansion reached the region, sold at the trading port of Xicallanco to the east, and taken to the Chontal Maya town of Potonchan, which is how she came to speak both Nahuatl and a Maya language. Cortés's fleet sailed past the river mouth in April 1519, a few days before reaching Veracruz.",
+        "confidence": "approximate",
+        "note": "The point marks the modern city at the river mouth; the pre-Hispanic settlements of the region, and the town where Malintzin was born (Bernal Díaz names Painala), are not precisely located. Xicallanco, on the western shore of the Laguna de Términos in Campeche, lies just east of the map.",
+        "modern_place": "Coatzacoalcos, Veracruz, Mexico",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 4."
+          },
+          {
+            "citation": "Camilla Townsend, Malintzin's Choices: An Indian Woman in the Conquest of Mexico (University of New Mexico Press, 2006)."
+          },
+          {
+            "citation": "Bernal Díaz del Castillo, Historia verdadera de la conquista de la Nueva España (written c. 1568, publ. 1632); Eng. trans. The Conquest of New Spain, trans. J. M. Cohen (Penguin, 1963)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-94.4344,18.1405]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "conquest",
+        "id": "e1-axayacatl-palace",
+        "title": "Palace of Axayacatl: the Spaniards' quarters in Tenochtitlan",
+        "label": "Palace of Axayacatl",
+        "start": "1519-11-08",
+        "end": "1520-06-30",
+        "type": "political",
+        "description": "Moctezuma lodged the Spaniards and their Tlaxcalan allies in the palace of his father, Axayacatl, just west of the ceremonial precinct. Here three of his daughters, among them Tecuichpotzin, were handed over as prospective brides; here, by Townsend's reading of the evidence, Moctezuma was held in irons once news came of Narváez's landing in the spring of 1520; and here the Spaniards were besieged after the Toxcatl massacre. Moctezuma spoke to his people from its roof, urging them to stop fighting, and died within its walls before the Spaniards broke out on the night of the Noche Triste.",
+        "confidence": "approximate",
+        "note": "The palace is traditionally located under the colonial buildings west of the Templo Mayor, around the present Nacional Monte de Piedad. Sources disagree on when Moctezuma was made a prisoner: Cortés and Díaz place his seizure about a week after the Spaniards' arrival (followed by Gillingham, ch. 1), while Townsend (ch. 5), following Francis Brooks, argues that he was put in irons only in the spring of 1520.",
+        "modern_place": "Nacional Monte de Piedad, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 5."
+          },
+          {
+            "citation": "Francis J. Brooks, \"Motecuzoma Xocoyotl, Hernán Cortés, and Bernal Díaz del Castillo: The Construction of an Arrest,\" Hispanic American Historical Review 75 (1995)."
+          },
+          {
+            "citation": "Hernán Cortés, Second Letter to Charles V (30 October 1520), in Letters from Mexico, trans. and ed. Anthony Pagden (Yale University Press, 1986)."
+          },
+          {
+            "citation": "Barbara E. Mundy, The Death of Aztec Tenochtitlan, the Life of Mexico City (University of Texas Press, 2015)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.1345,19.4344]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "conquest",
+        "id": "e1-tecoaque",
+        "title": "Zultepec–Tecoaque: a Spanish convoy captured and sacrificed",
+        "label": "Tecoaque",
+        "date": "1520",
+        "type": "battle",
+        "description": "In mid-1520 a slow-moving column travelling from the coast to Tenochtitlan, made up of Spaniards (including women and children), enslaved Africans, and Indigenous servants and allies with their livestock, was attacked and captured at Zultepec, a town on the road between Tlaxcala and the Basin of Mexico. Its people were held and sacrificed a few at a time, children included. Afterwards the place was known as Tecoaque, \"where people were eaten\". Townsend notes that the INAH excavations here are the only known archaeological record of direct encounters between Europeans, Africans and Indigenous people during the war.",
+        "confidence": "precise",
+        "note": "Precise for the excavated site. The date of the capture is approximate: Townsend (ch. 5) places it after Cortés left the coast for Tenochtitlan following his defeat of Narváez (June 1520); the sacrifices appear to have continued over the following months.",
+        "modern_place": "Zona Arqueológica Tecoaque",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 5."
+          },
+          {
+            "citation": "Instituto Nacional de Antropología e Historia (INAH), Zona Arqueológica de Tecoaque (Calpulalpan, Tlaxcala), site description and excavation reports (excavations directed by Enrique Martínez Vargas).",
+            "url": "https://www.inah.gob.mx/"
+          },
+          {
+            "citation": "Bernal Díaz del Castillo, Historia verdadera de la conquista de la Nueva España (written c. 1568, publ. 1632); Eng. trans. The Conquest of New Spain, trans. J. M. Cohen (Penguin, 1963)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.6246,19.5851]}
     }
   ]
 }

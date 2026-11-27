@@ -1001,12 +1001,12 @@
     },
     {
       "id": "expansion-coloquios",
-      "prompt": "What does the Libro de los Coloquios record?",
-      "answer": "Mexica priests' debate with the Twelve Franciscans",
+      "prompt": "According to Gillingham, what made Christianity entirely foreign to the Mexica priests who debated the friars in 1524?",
+      "answer": "It would tolerate no other gods beside its own",
       "distractors": [
-        "The trial of Don Carlos of Texcoco",
-        "Cortés's first meeting with Montezuma",
-        "The friars' instructions for confessors"
+        "It forbade the priests to marry",
+        "It was preached only in Latin",
+        "Its god demanded no offerings"
       ],
       "explanation": "The priests set out what they understood of Christianity and then, knowing the risk, refused to accept it as the only truth. For peoples used to adding new gods to old ones, a religion that tolerated no other was entirely foreign.",
       "chapter": 3
@@ -1457,6 +1457,843 @@
       ],
       "explanation": "He banned viceroys from employing relatives or accepting gifts, made Madrid the seat of government and began splitting the Council of the Indies into committees, but never produced a single law code for New Spain.",
       "chapter": 5
+    },
+    {
+      "id": "expansion-cuauhtinchan",
+      "kind": "where",
+      "prompt": "Where was Cuauhtinchan, the altepetl whose ruler Chimalpopoca (don Alonso de Castañeda) had his people's history written down in the 1540s and 1550s?",
+      "answer": "Cuauhtinchan, south-east of Puebla",
+      "explanation": "Cuauhtinchan ('Home of the Eagles') lay east of Cholula, in the valley of Puebla, beside its old rival Tepeaca. Its annals are one of the rare sources written under the direction of a man who had come of age before 1519.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-cuauhtinchan",
+      "core": true
+    },
+    {
+      "id": "expansion-historia-tolteca",
+      "prompt": "Which early Nahuatl annals, combining painted maps and glyphs with alphabetic text, did Chimalpopoca of Cuauhtinchan have his young kinsmen write down after 1546?",
+      "answer": "The Historia Tolteca-Chichimeca",
+      "distractors": [
+        "The Codex Mendoza",
+        "The Annals of Cuauhtitlan",
+        "The Florentine Codex"
+      ],
+      "explanation": "Chimalpopoca dictated his people's history from the migrations onward while younger men trained in the alphabet wrote it down, and together they painted the boundary maps. Townsend counts it among the earliest and most beautiful of the Nahuatl annals.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-cuauhtinchan",
+      "core": true
+    },
+    {
+      "id": "expansion-alphabet-court",
+      "prompt": "What struck Chimalpopoca of Cuauhtinchan about alphabetic writing when he pursued a lawsuit before the high court in Mexico City in 1546?",
+      "answer": "Clerks could read his words back exactly",
+      "distractors": [
+        "Friars said it was needed for baptism",
+        "It let him read the Spanish law books",
+        "The viceroy had just banned painted glyph books"
+      ],
+      "explanation": "Painted records needed specialists who memorised what the glyphs stood for; transcribed speech could be read by anyone who learned the letters, even generations later. Townsend argues that this is why he set about having his people's history written down.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-cuauhtinchan"
+    },
+    {
+      "id": "expansion-tepeaca-lawsuit",
+      "prompt": "When neighbouring Tepeaca moved onto Cuauhtinchan land emptied by the epidemic of the mid-1540s, what did Cuauhtinchan's lords do instead of fighting?",
+      "answer": "Sued Tepeaca before the high court",
+      "distractors": [
+        "Asked their encomendero to evict them",
+        "Paid Tepeaca to withdraw its people",
+        "Appealed to the Franciscan provincial"
+      ],
+      "explanation": "In 1546 don Alonso Chimalpopoca and the other nobles spent months in Mexico City presenting witnesses before the audiencia. Taking old rivalries between altepetl to Spanish courts became one of the main ways Nahua towns defended their land.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-cuauhtinchan"
+    },
+    {
+      "id": "expansion-amozoc",
+      "prompt": "What happened in the late 1550s to the villagers of Amozoc, who refused the Franciscans' order to move into the town of Cuauhtinchan?",
+      "answer": "Riders burned their houses down",
+      "distractors": [
+        "They were sold as slaves in Cuba",
+        "Their land was given to Tepeaca",
+        "Their leaders were hanged as rebels"
+      ],
+      "explanation": "Amozoc had been founded in 1531 by refugee families whom Cuauhtinchan took in. Gathering scattered hamlets into larger towns made people easier to teach, tax and control, and riders sent by the local Franciscan prior burned out those who would not go.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-amozoc-congregacion",
+      "core": true
+    },
+    {
+      "id": "expansion-war-captives",
+      "prompt": "What did the Spaniards do with many of the central Mexican war captives they took in the early 1520s?",
+      "answer": "Branded and sold them as slaves in the Caribbean",
+      "distractors": [
+        "Put them to work in the new silver mines of Zacatecas",
+        "Settled them as soldier-colonists in Guatemala",
+        "Handed them to the friars to build convents"
+      ],
+      "explanation": "When gold ran short the conquerors branded prisoners and marched them to the coast for shipment to the islands; the king's fifth of the proceeds in 1522 was recorded to the peso. Reports of their abuse of captive women also led Charles V to plead for restraint in 1523.",
+      "book": "townsend",
+      "chapter": 6
+    },
+    {
+      "id": "expansion-arms-ordinance",
+      "prompt": "What did an ordinance issued by Cortés in early 1524 require of every Spanish man in New Spain?",
+      "answer": "To own a full set of arms and armour",
+      "distractors": [
+        "To learn Nahuatl within a year",
+        "To free all his Indigenous slaves",
+        "To serve a year on the Pacific ships"
+      ],
+      "explanation": "Each man needed a sword, dagger, lance, shield, helmet and breastplate; encomenderos also had to buy a crossbow or a musket, and those with larger grants a horse as well, on pain of losing their grants. With millions of Indians to a few thousand Spaniards, Cortés never took the peace for granted.",
+      "book": "townsend",
+      "chapter": 6
+    },
+    {
+      "id": "expansion-tlacatecolotl",
+      "prompt": "Which Nahuatl word, once used for a malicious sorcerer who took the form of a horned owl, did the friars adopt for the Christian Devil?",
+      "answer": "Tlacatecolotl, 'human owl'",
+      "distractors": [
+        "Tonalli, 'day-sign soul'",
+        "Teotl, 'sacred power'",
+        "Cihuacoatl, 'woman serpent'"
+      ],
+      "explanation": "Nahuatl had no word for a supreme spirit of evil, so the friars made do with a lesser night-time menace. Mismatches like this are indirect evidence that Christian ideas did not pass across as smoothly as the first friars claimed.",
+      "book": "townsend",
+      "chapter": 6,
+      "core": true
+    },
+    {
+      "id": "expansion-twelve-missions",
+      "prompt": "In which four places did the twelve friars who arrived in 1524 set up their first missions?",
+      "answer": "Mexico, Texcoco, Tlaxcala and Huexotzinco",
+      "distractors": [
+        "Mexico, Cholula, Tepeaca and Cuernavaca",
+        "Mexico, Tlatelolco, Xochimilco and Chalco",
+        "Mexico, Puebla, Oaxaca and Michoacán"
+      ],
+      "explanation": "These were the places where Spanish control was firmest in 1524: the old capital, its Triple Alliance partner Texcoco, and the allied altepetl of Tlaxcala and Huexotzinco. The friars expected to work mainly through the young.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-twelve-franciscans"
+    },
+    {
+      "id": "expansion-colloquies-reply",
+      "prompt": "When the first friars told them in 1524 that their gods were not gods, what did the surviving Mexica priests reply?",
+      "answer": "They would die before giving up their gods",
+      "distractors": [
+        "They would accept Christ if tribute were cut",
+        "They asked first to be taught to read",
+        "They agreed to burn their temple images"
+      ],
+      "explanation": "Their spokesman said it was enough to have lost political power and warned that the common people might rise if told their gods were false. One friar is said to have muttered that they would have to wait for the old men to die, and the friars did turn to teaching the young.",
+      "book": "townsend",
+      "chapter": 6,
+      "core": true
+    },
+    {
+      "id": "expansion-colloquies-source",
+      "prompt": "Why does Townsend treat the Nahuatl text of the 'Colloquies' of 1524 with some caution?",
+      "answer": "It was compiled years later from others' notes",
+      "distractors": [
+        "It survives only in a later Spanish translation",
+        "It was forged in the nineteenth century",
+        "It records only the friars' speeches"
+      ],
+      "explanation": "Sahagún was not present in 1524, and the fluent Nahuatl must have been written long after the meetings, which probably took place over several days. Townsend still trusts its gist, because the priests say things the Spaniards would not have wanted to hear.",
+      "book": "townsend",
+      "chapter": 6
+    },
+    {
+      "id": "expansion-jaramillo",
+      "prompt": "Whom did Malintzin marry on Cortés's march to Honduras in 1524?",
+      "answer": "Juan Jaramillo",
+      "distractors": [
+        "Jerónimo de Aguilar",
+        "Pedro de Alvarado",
+        "Alonso de Grado"
+      ],
+      "explanation": "Jaramillo was one of Cortés's senior lieutenants, and the marriage gave Malintzin the legal protections of a Spanish wife. Their daughter María was born in Honduras about nine months after the expedition reached the coast.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-olutla"
+    },
+    {
+      "id": "expansion-olutla-gift",
+      "prompt": "What did Malintzin receive from Cortés as a wedding gift on the march to Honduras?",
+      "answer": "Her home village as an encomienda",
+      "distractors": [
+        "A house on the main plaza of Mexico",
+        "A pension from the royal treasury",
+        "Freedom for her mother's household"
+      ],
+      "explanation": "Cortés granted her Olutla, near Coatzacoalcos, so that she rather than a Spaniard would collect its tribute. Townsend argues that the marriage and the grant were terms Malintzin bargained for in return for serving on an expedition she had every reason to dread.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-olutla",
+      "core": true
+    },
+    {
+      "id": "expansion-malintzin-death",
+      "prompt": "By when had Malintzin died, according to the Mexico City council records Townsend cites?",
+      "answer": "By early 1529",
+      "distractors": [
+        "In late 1537",
+        "In the middle of 1545",
+        "Around 1552"
+      ],
+      "explanation": "She probably died of one of the European diseases, still young, while her son Martín was in Spain. Her daughter María was raised by Juan Jaramillo, whose second wife later tried to disinherit her.",
+      "book": "townsend",
+      "chapter": 6
+    },
+    {
+      "id": "expansion-acalan",
+      "kind": "where",
+      "prompt": "Where was Acalan ('Land of Boats'), the Chontal Maya province where Cortés had Cuauhtemoc hanged in 1525?",
+      "answer": "Acalan, on the Candelaria River in southern Campeche",
+      "explanation": "Acalan lay inland from the Gulf coast at the head of the Candelaria River. Cortés had taken Cuauhtemoc and other Mexica lords on the Honduras march as hostages, so that their people would not rise while he was away.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-cuauhtemoc-execution",
+      "core": true
+    },
+    {
+      "id": "expansion-cuauhtemoc-jokes",
+      "prompt": "Besides Cortés's claim of a plot, how did other witnesses, including some Spaniards, explain Cuauhtemoc's execution in 1525?",
+      "answer": "Joking remarks were taken for a conspiracy",
+      "distractors": [
+        "He had tried to flee back to Tenochtitlan by night",
+        "He had refused to be baptised a Christian",
+        "He had sold Spanish swords to the Maya"
+      ],
+      "explanation": "On this account the captive lords, starving in the forest, had joked that they would rather die at once than slowly. Cortés had them tortured one by one with Malintzin translating, and whether he panicked or seized a chance to rid himself of the old rulers far from the capital is still debated.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-cuauhtemoc-execution"
+    },
+    {
+      "id": "expansion-tlacopan",
+      "kind": "where",
+      "prompt": "Where was Tlacopan, the city Cortés granted in encomienda to Moctezuma's daughter Isabel (Tecuichpotzin)?",
+      "answer": "Tlacopan (Tacuba), on the western lakeshore, now in Mexico City",
+      "explanation": "Tlacopan had been the third partner of the Triple Alliance, and Isabel had maternal kin there. Leaving it with her showed that the Spaniards recognised the Mexica royal line and that the line accepted Spanish rule.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-tlacopan-isabel"
+    },
+    {
+      "id": "expansion-isabel-cano",
+      "prompt": "Which Spaniard was the last husband of Moctezuma's daughter Isabel (Tecuichpotzin), in a marriage of more than twenty years?",
+      "answer": "Juan Cano",
+      "distractors": [
+        "Alonso de Grado",
+        "Pedro Gallego",
+        "Juan Jaramillo"
+      ],
+      "explanation": "Widowed by Cuauhtemoc, Isabel was married off in turn to Alonso de Grado, who died in 1528, and to Pedro Gallego, who died soon after their son Juan was born. Her marriage to Juan Cano seems to have been a happy one, and a grandson, Juan Cano de Moctezuma, staged a great pageant in 1600.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-tlacopan-isabel"
+    },
+    {
+      "id": "expansion-isabel-daughter",
+      "prompt": "What happened to the daughter whom Isabel (Tecuichpotzin) bore Cortés in 1528, after he had taken her into his house?",
+      "answer": "She was taken away to be raised by his cousin",
+      "distractors": [
+        "She was sent to Spain as a lady-in-waiting to the empress",
+        "She was brought up by Isabel's Nahua kin",
+        "She was adopted by Malintzin in Coyoacan"
+      ],
+      "explanation": "Cortés had married the pregnant Isabel to his follower Pedro Gallego before sailing for Spain; the newborn girl was carried off to a cousin's household. Townsend's account shows how little say the Mexica royal women had in the conquerors' arrangements.",
+      "book": "townsend",
+      "chapter": 6
+    },
+    {
+      "id": "expansion-isabel-will",
+      "prompt": "What did Moctezuma's daughter Isabel (Tecuichpotzin) do in her will, according to Townsend?",
+      "answer": "Freed the Indigenous slaves of her household",
+      "distractors": [
+        "Left Tlacopan to the Franciscans",
+        "Claimed the old Mexica throne for her eldest son",
+        "Founded a school for noble girls"
+      ],
+      "explanation": "Quiet and uneasy in the symbolic role the Spaniards gave her, she also gave much of her encomienda's income to an Augustinian friary, and both her daughters became nuns.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-tlacopan-isabel"
+    },
+    {
+      "id": "expansion-huilacapitzin",
+      "prompt": "Why did the Franciscans hang don Tomás Huilacapitzin, a lord of Cuauhtinchan, in 1532?",
+      "answer": "He was accused of human sacrifice",
+      "distractors": [
+        "He had refused to pay his tribute",
+        "He had kept more than one wife",
+        "He had led a rising against Spain"
+      ],
+      "explanation": "A young Tlaxcalan aide of the friars informed on him; two men accused of helping him were hanged and quartered, and the nobility of the district was made to watch. Many lords in these years still honoured the old gods in private.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-cuauhtinchan"
+    },
+    {
+      "id": "expansion-church-animals",
+      "prompt": "Which two animals from the story of the creation of the Fifth Sun did Cuauhtinchan's painters place prominently in their new stone church in the 1530s?",
+      "answer": "The jaguar and the eagle",
+      "distractors": [
+        "The serpent and the hummingbird",
+        "The coyote and the turkey",
+        "The owl and the dog"
+      ],
+      "explanation": "In the creation story the eagle and the jaguar leapt into the fire after the gods, and they had stood for warriors' courage ever since. The townspeople built the church with pride, determined that it should outdo neighbouring Tepeaca's.",
+      "book": "townsend",
+      "chapter": 6,
+      "feature": "e2-cuauhtinchan"
+    },
+    {
+      "id": "expansion-annals-voices",
+      "prompt": "How did the Nahua writers of annals usually handle different accounts of the same event?",
+      "answer": "They set each group's version down in turn",
+      "distractors": [
+        "They kept only the ruler's official version",
+        "They left disputed events out altogether",
+        "They asked a friar to decide what was true"
+      ],
+      "explanation": "For the 1564 riot, for instance, the annalists recorded the statements of men from different wards one after another. For them, Townsend writes, truth was necessarily plural, since no one person could give the whole of an event.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-tribute-1564",
+      "prompt": "In 1564 the Indigenous people of Mexico City were ordered for the first time to pay tribute to the Crown. How much a year?",
+      "answer": "14,000 pesos",
+      "distractors": [
+        "4,000 pesos",
+        "40,000 pesos",
+        "140,000 pesos"
+      ],
+      "explanation": "The sum, plus a payment in maize, was to be collected in three instalments a year. At the first public count in October the council had gathered only 3,360 pesos.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-tribute-riot-1564",
+      "core": true
+    },
+    {
+      "id": "expansion-before-tribute",
+      "prompt": "Before 1564, how had the Indigenous people of Mexico City served the colonial government instead of paying tribute?",
+      "answer": "Unpaid labour on buildings, and service",
+      "distractors": [
+        "As soldiers on the Chichimec frontier",
+        "Through a tax on trade in the Tlatelolco market",
+        "By paying tithes to the Franciscans"
+      ],
+      "explanation": "They had never been granted in encomienda; instead the wards took turns building the new city and supplying food, fodder and service to officials and friars. Most were artisans and traders without farmland, so a cash tax was a heavy new burden.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-tribute-riot-1564"
+    },
+    {
+      "id": "expansion-valderrama",
+      "prompt": "Which royal inspector (visitador), sent by the king in 1563, pushed the new tribute on Mexico City's Indians, blaming their nobles and the friars for the Crown's losses?",
+      "answer": "Jerónimo de Valderrama",
+      "distractors": [
+        "Francisco Tello de Sandoval",
+        "Luis Ponce de León",
+        "José de Gálvez"
+      ],
+      "explanation": "Valderrama lodged in the young Marqués del Valle's mansion rather than with the viceroy and claimed that ordinary Indians would gladly pay a head tax to the king. After the riot he was shocked, and blamed the friars for inciting it.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-tribute-riot-1564"
+    },
+    {
+      "id": "expansion-riot-1564",
+      "prompt": "What happened at the tecpan of Mexico City in July 1564, when the head of the Indigenous council announced the first payment of the new tribute?",
+      "answer": "A crowd attacked the council and its officials",
+      "distractors": [
+        "The council resigned in protest rather than collect it",
+        "The friars refused to collect it",
+        "The viceroy cancelled the tax"
+      ],
+      "explanation": "Cries of 'Where will we get it from?' and an old woman's weeping set off the crowd; a councillor was stripped, Juan Cano had to draw his sword, and Spaniards and mestizos dispersed the people with swords. The riot left Spaniards in fear of a general Indigenous rising.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-tribute-riot-1564",
+      "core": true
+    },
+    {
+      "id": "expansion-go-home",
+      "prompt": "What did Martín Cortés, the conqueror's mestizo son, newly made chief constable, tell the crowd at the tecpan in July 1564?",
+      "answer": "To go home, or face arrest and slavery",
+      "distractors": [
+        "That the viceroy had cancelled the tax",
+        "To march with him to the royal palace",
+        "That the friars would pay the tax for them"
+      ],
+      "explanation": "Having left Mexico as a child, he spoke through an interpreter, and the annals preserve the words he heard in Nahuatl: 'Go home, Mexica.' He resigned the post when Viceroy Velasco died about two weeks later rather than serve the hard-line audiencia.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-tribute-riot-1564"
+    },
+    {
+      "id": "expansion-riot-punishment",
+      "prompt": "How were the 46 men convicted after the Mexico City tribute riot of 1564 punished?",
+      "answer": "Flogged and sold into servitude",
+      "distractors": [
+        "Hanged in the main square",
+        "Exiled to the Philippines",
+        "Sent as settlers to the Chichimec frontier"
+      ],
+      "explanation": "Thirty-one were from Tenochtitlan and fifteen from Tlatelolco; with heads shaved, they were given two hundred lashes in the streets and sold for two or five years. The annalist listed their names so that they would be remembered.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-tribute-riot-1564"
+    },
+    {
+      "id": "expansion-women-spin",
+      "prompt": "In practice, who bore much of the burden of paying the 1564 tribute in Mexico City, and how?",
+      "answer": "Women, spinning and weaving for sale",
+      "distractors": [
+        "Nobles, by selling their lands",
+        "Merchants, through a market tax",
+        "Children, by working long hours in workshops"
+      ],
+      "explanation": "Men's earnings could not stretch further, so women worked into the night making thread and cloth for Spanish markets. Spinning, once a mark of honour for Mexica women, became a necessity.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-tribute-riot-1564"
+    },
+    {
+      "id": "expansion-chalca-song",
+      "prompt": "Which old song was performed in the streets of Mexico City in July 1564, a veiled protest that made the authorities nervous?",
+      "answer": "The Chalca Woman's Song",
+      "distractors": [
+        "The Song of the Flower War",
+        "The Hymn to Huitzilopochtli",
+        "The Lament of Nezahualcoyotl"
+      ],
+      "explanation": "The song had been used generations earlier by a musician from Chalco to rebuke the Mexica for their harshness towards his people; now it voiced the Mexica's own despair. The next day the Spaniards set up posts by the market for tying up anyone who criticised the authorities.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-cipac-nickname",
+      "prompt": "What mocking nickname did the Mexica give the head of their council who failed to stop the tribute of 1564?",
+      "answer": "Mushroom Alligator (Nanacacipac)",
+      "distractors": [
+        "Paper Jaguar (Amaocelotl)",
+        "Little Rabbit (Tochtzin)",
+        "Old Turkey (Huehxolotl)"
+      ],
+      "explanation": "His name Cipac meant 'alligator'; adding 'mushroom' made him something that sprang up overnight with no substance. People also dropped the respectful ending -tzin from his name.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-cipac-last",
+      "prompt": "With the death of which head of Mexico Tenochtitlan's Indigenous council in December 1565 did the line of Mexica rulers descended from Acamapichtli come to an end?",
+      "answer": "Don Luis de Santa María Cipac",
+      "distractors": [
+        "Don Diego de Alvarado Huanitzin",
+        "Don Cristóbal Cecetzin",
+        "Don Pedro Tlacahuepantli"
+      ],
+      "explanation": "A grandson of Ahuitzotl, he was squeezed between Spanish demands and his people's anger, jailed twice, and broke down in 1565. The Nahua annalists recorded his death as the end of the royal line.",
+      "book": "townsend",
+      "chapter": 7,
+      "core": true
+    },
+    {
+      "id": "expansion-quauhpilli",
+      "prompt": "What did the Nahuatl term quauhpilli ('eagle lord') mean?",
+      "answer": "A man raised to rule by merit, not birth",
+      "distractors": [
+        "A priest serving the eagle warriors' house",
+        "A ruler's eldest legitimate son",
+        "A noble from the city of Tlatelolco"
+      ],
+      "explanation": "The old term for commoners or outsiders who rose through merit was applied to the men the Spaniards put in charge of the Mexica after Cuauhtemoc's death, and again to the outsiders who governed the city after 1565.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-outsider-rulers",
+      "prompt": "After the Mexica royal line died out in 1565, who governed the Indigenous city of Mexico Tenochtitlan?",
+      "answer": "Nobles from other towns, chosen by Spaniards",
+      "distractors": [
+        "Spanish corregidores, with no Indian council",
+        "Commoners elected by each of the wards",
+        "Moctezuma's descendants living in Spain"
+      ],
+      "explanation": "The first was don Francisco Jiménez, a noble of Tecamachalco, accepted in the late 1560s after a royal claimant was discredited; later the Tlatelolco-trained scholar Antonio Valeriano governed. The council itself also opened some seats to men outside the old ruling families.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-huanitzin",
+      "prompt": "Which nephew of Moctezuma, once ruler of Ecatepec, did the first viceroy place at the head of Mexico City's Indigenous council in 1538, restoring the royal line?",
+      "answer": "Don Diego de Alvarado Huanitzin",
+      "distractors": [
+        "Don Pedro Tlacahuepantli",
+        "Don Luis de Santa María Cipac",
+        "Don Martín Cortés Nezahualtecolotl"
+      ],
+      "explanation": "Huanitzin had fought beside Cuauhtemoc and been taken on the Honduras march; he married Moctezuma's daughter Francisca. In 1539 he sent Pope Paul III a feather mosaic of the Mass of Saint Gregory whose Latin inscription names him as governor.",
+      "book": "townsend",
+      "chapter": 7,
+      "core": true
+    },
+    {
+      "id": "expansion-tehuetzquititzin",
+      "prompt": "Which head of Mexico City's Indigenous council (1541–54), a grandson of Tizoc, marched west with the Spaniards to fight in the Mixtón War?",
+      "answer": "Don Diego Tehuetzquititzin",
+      "distractors": [
+        "Don Diego de Alvarado Huanitzin",
+        "Don Luis de Santa María Cipac",
+        "Don Antonio Valeriano"
+      ],
+      "explanation": "His people cast the campaign as the war every new king had to fight. He returned to the great epidemic of the mid-1540s and spent his rule defending the city's resources against Spanish encroachment.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-mixton"
+    },
+    {
+      "id": "expansion-las-casas-petition",
+      "prompt": "Whom did the heads of Mexico Tenochtitlan's noble families ask the Crown in 1556 to appoint as protector of the Indians?",
+      "answer": "Bartolomé de las Casas",
+      "distractors": [
+        "Vasco de Quiroga",
+        "Fray Bernardino de Sahagún",
+        "Juan de Zumárraga"
+      ],
+      "explanation": "The highly literate petition shows the Mexica nobility using Spanish channels and following European debates about the conquest. Between 1554 and 1557 the Spaniards held off confirming a new royal governor.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-martin-torture",
+      "prompt": "How did Martín Cortés, Hernando Cortés's mestizo elder son, respond to being put to the rack and water torture in January 1568?",
+      "answer": "He refused to confess or to name anyone",
+      "distractors": [
+        "He confessed and accused his brother the marqués",
+        "He blamed the Ávila brothers alone",
+        "He invoked his rank as a royal page"
+      ],
+      "explanation": "Every other suspect questioned had confessed and named names, but he swore he would say nothing more until he died. His lawyers then pleaded for mercy, for the first time officially invoking his mother, Malintzin.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-avila-conspiracy",
+      "core": true
+    },
+    {
+      "id": "expansion-martin-fate",
+      "prompt": "What became of Martín Cortés, the conqueror's mestizo elder son, after the conspiracy trials of 1566–68?",
+      "answer": "Banished, he died fighting Moriscos in Spain",
+      "distractors": [
+        "He was executed in the main square of Mexico",
+        "He was pardoned and made a judge in Mexico",
+        "He was sent to govern the Philippines"
+      ],
+      "explanation": "Sentenced to perpetual exile from Mexico, the land of his birth, he left with his wife and children and was soon sent to fight the Morisco rebels in southern Spain, where he died.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-avila-conspiracy"
+    },
+    {
+      "id": "expansion-martin-page",
+      "prompt": "In whose household did Martín Cortés, Hernando Cortés's mestizo son, grow up after his father took him to Spain in 1528?",
+      "answer": "Prince Philip's, as one of his pages",
+      "distractors": [
+        "The archbishop of Toledo's, as a pupil",
+        "The Duke of Alba's, as a squire",
+        "The Count of Benavente's, as a ward"
+      ],
+      "explanation": "His father had him legitimised by papal bull and left him at court as a companion to the future Philip II, five years his junior. He later fought for the king in Italy, Germany, France and North Africa.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-fear-of-indians",
+      "prompt": "Why, in Townsend's view, did the audiencia move so harshly against the alleged creole conspiracy of 1566?",
+      "answer": "Fear of another rising like the riot of 1564",
+      "distractors": [
+        "Orders from Philip II to destroy the Cortés family",
+        "A wish to seize the plotters' silver mines",
+        "Pressure from the newly founded Inquisition"
+      ],
+      "explanation": "Rumour linked the conspirators with the friars and the Indians, and the judges posted armed guards at the tecpan when they made their arrests. Townsend argues that the trials make sense only once the Mexica riot of the year before is put back into the story.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-avila-conspiracy",
+      "core": true
+    },
+    {
+      "id": "expansion-falces",
+      "prompt": "Which viceroy, arriving in 1566, halted the audiencia's conspiracy trials and sent the leading accused to Spain to be judged by the king?",
+      "answer": "Gastón de Peralta, Marqués de Falces",
+      "distractors": [
+        "Martín Enríquez de Almanza",
+        "Lorenzo Suárez de Mendoza, Conde de Coruña",
+        "Luis de Velasco the younger"
+      ],
+      "explanation": "He judged that the audiencia had exaggerated the danger. Special judges sent from Spain in 1567 reopened the case, sent Falces home, and tortured and executed more suspects.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-avila-conspiracy"
+    },
+    {
+      "id": "expansion-ceynos",
+      "prompt": "Which senior judge of the audiencia governed New Spain after the viceroy died in July 1564, and pressed on with the new tribute?",
+      "answer": "Francisco Ceynos",
+      "distractors": [
+        "Jerónimo de Valderrama",
+        "Pedro Moya de Contreras",
+        "Nuño de Guzmán"
+      ],
+      "explanation": "Ceynos tried to turn the Mexica commoners against their nobles, encouraging complaints against the governor while jailing tax resisters. He later led the prosecution of the alleged conspirators of 1566.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-paquiquineo",
+      "prompt": "Where did Paquiquineo, the young man baptised with the viceroy's name who lived with the Dominicans in Mexico City in the 1560s, come from?",
+      "answer": "The Chesapeake Bay, in Virginia",
+      "distractors": [
+        "The Gulf coast of Florida",
+        "The islands of the Philippines, in Asia",
+        "The pueblos of New Mexico"
+      ],
+      "explanation": "Baptised don Luis de Velasco after his godfather the viceroy, he had been taken aboard a Spanish ship in 1560 or 1561 and shown to Philip II. The Dominicans kept him in Mexico, hoping to use him as a guide and interpreter for a mission to the north, and he watched the Mexica protests of 1564 at close quarters.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-paquiquineo-end",
+      "prompt": "What did Paquiquineo (don Luis) do after Spanish Jesuits brought him home to the Chesapeake in 1570?",
+      "answer": "Had the Spanish missionaries killed",
+      "distractors": [
+        "Guided them to found a lasting mission",
+        "Sailed back with them to Mexico City",
+        "Was ordained a Jesuit priest"
+      ],
+      "explanation": "Only a boy survived to tell the story. Townsend suggests that what he had learned among the Mexica was that rebellion was futile once Europeans were firmly settled, so they must not be allowed to settle.",
+      "book": "townsend",
+      "chapter": 7
+    },
+    {
+      "id": "expansion-marcos-guadalupe",
+      "prompt": "Which Nahua church painter, jailed in 1564 for refusing the new tax, was probably the painter of the popular image of the Virgin of Guadalupe at Tepeyac?",
+      "answer": "Marcos, the painter (Marcos Tlacuiloc)",
+      "distractors": [
+        "Juan Diego, the visionary",
+        "Juan Ahuach, the Dominicans' painter",
+        "Antonio Valeriano, the Tlatelolco scholar"
+      ],
+      "explanation": "His image drew so many visitors in the 1550s that the Franciscans grew uneasy. The story that the image appeared miraculously to an Indian named Juan Diego was written down only in the seventeenth century.",
+      "book": "townsend",
+      "chapter": 7,
+      "feature": "e2-tepeyac",
+      "core": true
+    },
+    {
+      "id": "expansion-valeriano",
+      "prompt": "Which noble of Azcapotzalco, a star pupil of the Franciscans' college for Nahua nobles and a celebrated Latinist, governed Mexico Tenochtitlan's Indigenous council in the late sixteenth century?",
+      "answer": "Antonio Valeriano",
+      "distractors": [
+        "Hernando de Alvarado Tezozomoc",
+        "Domingo Chimalpahin",
+        "Francisco Jiménez"
+      ],
+      "explanation": "Valeriano, admired for his Latin, Spanish and Nahuatl and his music, worked with Sahagún and later friars on their Nahuatl texts. As an outsider from within the old Triple Alliance he was an ideal 'eagle lord' ruler; he died in 1605.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e2-colegio-tlatelolco"
+    },
+    {
+      "id": "expansion-magpies",
+      "prompt": "Around 1590 students at the Franciscans' college for the sons of Nahua nobles staged a play in which a character said many people thought the Indians were like what?",
+      "answer": "Magpies and parrots that soon forget",
+      "distractors": [
+        "Children who never grow up",
+        "Sheep that wander off without a shepherd",
+        "Clay that takes any shape"
+      ],
+      "explanation": "By then the college was starved of funds and Spanish opinion had turned against educating Indians. The young playwright voiced his anger openly, which few Nahuas of the period dared to do.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e2-colegio-tlatelolco"
+    },
+    {
+      "id": "expansion-amaquemecan",
+      "kind": "where",
+      "prompt": "Where was Amaquemecan, the Chalca town where the Nahua annalist Chimalpahin was born in 1579?",
+      "answer": "Amaquemecan (Amecameca), at the foot of the volcanoes south-east of Mexico City",
+      "explanation": "Amaquemecan was one of the altepetl of Chalco, on the south-east side of the Valley of Mexico, which had held out against the Mexica until the 1460s. Chimalpahin moved to Mexico City as a boy but built his histories on documents from his home town.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e2-amaquemecan"
+    },
+    {
+      "id": "expansion-rodrigo-rosas",
+      "prompt": "In 1547, what did don Rodrigo de Rosas Huecatzin, the young scribe of Amaquemecan, write down?",
+      "answer": "The histories its five districts told a judge",
+      "distractors": [
+        "The first Nahuatl grammar written for the friars",
+        "The tribute list owed to its encomendero",
+        "A Nahuatl catechism for the Dominicans"
+      ],
+      "explanation": "The five sub-altepetl were disputing which should provide the ruler, so their elders recited their remembered histories in turn before a judge sent by the viceroy. A copy of part of the record later reached Chimalpahin, giving him the very words of the old performances.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e2-amaquemecan"
+    },
+    {
+      "id": "expansion-african-men-1570s",
+      "prompt": "In the 1570s, how did the number of African and African-descended men in Mexico City compare with that of Spanish men?",
+      "answer": "About equal, some 8,000 each",
+      "distractors": [
+        "About a tenth as many",
+        "About half as many",
+        "About ten times as many as the Spaniards"
+      ],
+      "explanation": "Enslaved Africans landed at Veracruz worked in the mines and on sugar estates, but many served the capital's elite or worked in its workshops and building trades. Spanish numbers later grew faster, but Africans and mulattoes remained a large share of the city.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "expansion-mother-condition",
+      "prompt": "Under the rule settled in New Spain, whose status determined whether a child of an enslaved parent was born enslaved?",
+      "answer": "The mother's",
+      "distractors": [
+        "The father's",
+        "The owner's choice",
+        "The priest's at baptism"
+      ],
+      "explanation": "Townsend notes that this was new to the Nahuas, for whom slavery had not passed down the generations. Some enslaved Black men had children with free Indigenous women so that their children would be born free.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "expansion-tlaxcalans-1591",
+      "prompt": "How did the Tlaxcalan families sent north to settle among the Chichimecas in 1591 feel about going, according to their own annals?",
+      "answer": "They did not want to go",
+      "distractors": [
+        "They volunteered eagerly for land",
+        "They went to escape an epidemic",
+        "They went to join kin already there"
+      ],
+      "explanation": "Their writings record a cry of suffering at leaving home, though the annalist Chimalpahin described their send-off in Mexico City cheerfully. Tlaxcalans had acted as the Spaniards' ablest allies since the conquest.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e2-tlaxcalan-colonies"
+    },
+    {
+      "id": "expansion-maya-no-capital",
+      "prompt": "Why did the Spanish conquest of the Maya lowlands drag on for decades, unlike that of central Mexico?",
+      "answer": "There was no single capital, only rival polities",
+      "distractors": [
+        "The Maya had guns from Spain's enemies",
+        "The Spaniards found no Indigenous allies there at all",
+        "Epidemics never reached the lowlands"
+      ],
+      "explanation": "After the fall of Mayapan in the fifteenth century Yucatán had split into many lordships, often at odds with one another, so there was no Tenochtitlan whose fall could deliver the whole region. Stuart notes that the conquest of the Maya took decades, arguably centuries.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true
+    },
+    {
+      "id": "expansion-tizimin-katun",
+      "prompt": "How did the Chilam Balam of Tizimin date the arrival of the Spaniards under Montejo?",
+      "answer": "Early in a k'atun, 11 Ahau",
+      "distractors": [
+        "In the year 1 Reed of the Mexica count",
+        "In the reign of the last Cocom of Mayapan",
+        "At the fall of Mayapan to the Xiu"
+      ],
+      "explanation": "The colonial Maya chronicles organised history by twenty-year k'atuns; the Tizimin calls 11 Ahau the first k'atun and says the white men came in its first part. Stuart places the start of that k'atun at the Long Count k'atun ending of November 1539.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "expansion-landa-katun-wheel",
+      "prompt": "The sixteenth-century Franciscan chronicler of Yucatán glossed the Maya name of his wheel of thirteen k'atuns as 'the war of the k'atuns'. What does the phrase actually mean?",
+      "answer": "The turn of the k'atuns",
+      "distractors": [
+        "The count of the kings",
+        "The road of the sun",
+        "The return of the gods"
+      ],
+      "explanation": "K'atun was also a Maya word for war, though of different origin, which probably misled the Franciscan. Stuart suggests the slip is revealing all the same, since the Maya saw war and history recurring with the cycles of time.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "expansion-landa-mayapan-stones",
+      "prompt": "What did the Maya tell the Franciscan chronicler of Yucatán, in the 1560s, about the worn, inscribed stones standing in the plaza of ruined Mayapan?",
+      "answer": "One was set up every twenty years",
+      "distractors": [
+        "They marked the graves of its kings",
+        "They marked the borders of its provinces",
+        "They recorded each year's rains"
+      ],
+      "explanation": "Landa was describing the very old custom of erecting a stela at each k'atun ending, which went back to the start of the Classic period. Mayapan's one surviving stela shows the lord of a k'atun 10 Ahau, probably that of 1441.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "expansion-landa-south",
+      "prompt": "Why did the Franciscan chronicler of Yucatán, writing in the 1560s, guess that many of its ruling families had come from 'Chiapas', to the south?",
+      "answer": "Shared words and abandoned ruins there",
+      "distractors": [
+        "Their painted books named Chiapas as their home",
+        "They still paid tribute to Chiapas",
+        "Their dress matched Chiapas nobles'"
+      ],
+      "explanation": "Stuart takes Landa's remark as an early sign that reports of ruins such as Palenque or Toniná were circulating, and as a real memory that lineages such as the Itza and Kanul had southern roots.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "expansion-landa-ruins",
+      "prompt": "How did the Franciscan chronicler of Yucatán, writing in the 1560s, explain the great number of fine ruined buildings in the peninsula?",
+      "answer": "Towns moved and built anew where they settled",
+      "distractors": [
+        "Giants had raised them in the time before the Flood",
+        "The Mexica had destroyed them in war",
+        "Earthquakes had emptied the cities"
+      ],
+      "explanation": "Stuart quotes the friar in support of his own argument that Maya history was one of repeated foundings and abandonments, a 'persistent impermanence' of place, rather than a single rise and fall.",
+      "book": "stuart",
+      "chapter": 13,
+      "core": true
+    },
+    {
+      "id": "expansion-nojpeten-1525",
+      "kind": "where",
+      "prompt": "Where did Cortés meet the Itza ruler Kanek' in 1525, on his march to Honduras?",
+      "answer": "Nojpetén, on Lake Petén Itzá in northern Guatemala (modern Flores)",
+      "explanation": "The Itza capital stood on an island in the great lake of the central Petén, the 'Windy Waters' of Classic inscriptions. Cortés passed through in 1525 and was received peacefully; the kingdom then kept its independence until 1697.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e2-nojpeten-1525"
+    },
+    {
+      "id": "expansion-cortes-horse",
+      "prompt": "What did Cortés leave in the Itza ruler's care at Nojpetén in 1525?",
+      "answer": "A lame horse",
+      "distractors": [
+        "A chest of gold",
+        "A ship's cannon",
+        "A pair of war hounds"
+      ],
+      "explanation": "The Itza promised to look after the animal, the first they had seen, but fed it as they would a god, on offerings, and it died. They then made a stone image of it, which friars found venerated there almost a century later.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e2-nojpeten-1525"
     }
   ]
 }

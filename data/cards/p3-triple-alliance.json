@@ -1,0 +1,1990 @@
+{
+  "era": "triple-alliance",
+  "cards": [
+    {
+      "id": "triple-alliance-itzcoatl-name",
+      "prompt": "What does the name of the Mexica king Itzcoatl mean?",
+      "answer": "Obsidian Snake",
+      "distractors": [
+        "Hummingbird Feather",
+        "Water Beetle",
+        "Hungry Coyote"
+      ],
+      "explanation": "Nobody before him had borne the name, and no descendant was given it. Obsidian, the volcanic glass that edged Mexica weapons, suited a war leader who seized power in an emergency.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-itzcoatl-why-followed",
+      "prompt": "Why does Townsend think the Mexica followed Itzcoatl in the war against Maxtla, though better-born princes were available?",
+      "answer": "He was a seasoned war leader with charisma",
+      "distractors": [
+        "He was the eldest son of the chief wife",
+        "The new king of Azcapotzalco had chosen him",
+        "The priests of Huitzilopochtli chose him"
+      ],
+      "explanation": "When Chimalpopoca was killed in 1426 his sons were young, and Itzcoatl, then at least forty, had long experience of war. Townsend adds that he must also have had ambition and a subtle mind, since others with good records were passed over.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-third-partner",
+      "prompt": "From 1428 onward, the kings of which three cities ruled the Valley of Mexico together as the “Triple Alliance”?",
+      "answer": "Tenochtitlan, Texcoco and Tlacopan",
+      "distractors": [
+        "Tenochtitlan, Texcoco and Chalco",
+        "Tenochtitlan, Xochimilco and Culhuacan",
+        "Tenochtitlan, Tlaxcala and Cholula"
+      ],
+      "explanation": "Nezahualcoyotl's Texcoco became the second partner and Tlacopan, the Tepanec royal house that Maxtla had ousted, the junior third. Gillingham's Introduction names Tlatelolco rather than Tlacopan, but Tlatelolco was Tenochtitlan's twin city on the same island and lost its own kingship to it in 1473.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p3-tlacopan"
+    },
+    {
+      "id": "triple-alliance-tepanecs",
+      "prompt": "Which Nahuatl-speaking people of the western shore of the great lake had Azcapotzalco as their capital?",
+      "answer": "The Tepanecs",
+      "distractors": [
+        "The Acolhua",
+        "The Chalca",
+        "The Xochimilca"
+      ],
+      "explanation": "Under Tezozomoc of Azcapotzalco, who ruled from 1370 to 1426, the Tepanecs were the leading power of the valley and the Mexica their favoured clients. After 1428 Tlacopan led the surviving Tepanec towns as the junior member of the alliance.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-azcapotzalco"
+    },
+    {
+      "id": "triple-alliance-wife-signal",
+      "prompt": "Around 1470 Moquihuixtli, king of Tlatelolco, signalled that he would no longer back Tenochtitlan unconditionally. How?",
+      "answer": "He demoted his Tenochca wife and her heirs",
+      "distractors": [
+        "He refused to attend Axayacatl's installation",
+        "He closed the great market to the Tenochca",
+        "He renamed his city's patron god"
+      ],
+      "explanation": "A Nahua king's choice of principal wife announced which allied city his heirs would lean towards, so spurning Axayacatl's sister was a public political statement. Texcoco's king had made the same kind of move against Azcapotzalco before 1428, and war between the twin cities followed in 1473.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-nezahualcoyotl-name",
+      "prompt": "What does the name Nezahualcoyotl mean?",
+      "answer": "Hungry Coyote",
+      "distractors": [
+        "Obsidian Snake",
+        "Fistful of Reeds",
+        "Flamingo Snake"
+      ],
+      "explanation": "The name fitted the years he spent as a fugitive. His son and successor was called Nezahualpilli, Hungry Prince, a name that echoes his father's.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-maxtla-fate",
+      "prompt": "According to Townsend, what became of the Tepanec king of Azcapotzalco after the allies defeated him in the war of 1428?",
+      "answer": "He fled and vanished, in 1431",
+      "distractors": [
+        "He ruled on as a vassal of the allies",
+        "He was handed over to the Tlaxcalans",
+        "He was made lord of Tlatelolco"
+      ],
+      "explanation": "The sources differ by a year or two: most date the fall of Azcapotzalco to 1428, and Townsend has Maxtla flee and disappear in 1431. Some other accounts say he was killed.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-azcapotzalco"
+    },
+    {
+      "id": "triple-alliance-half-brothers-killed",
+      "prompt": "After Nezahualcoyotl became tlatoani of Texcoco, what did he and Itzcoatl do about his half brothers born of Azcapotzalcan mothers?",
+      "answer": "Hunted them down and killed them",
+      "distractors": [
+        "Gave them lands in the Toluca valley",
+        "Made them governors of the Chalca",
+        "Held them as hostages in Tlacopan"
+      ],
+      "explanation": "Tezozomoc had made his own grandsons, Nezahualcoyotl's half brothers, rulers of most Acolhua towns. Within a year or so the allies had killed them and the husbands of Nezahualcoyotl's Azcapotzalcan half sisters, clearing the way for his rule.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-texcoco"
+    },
+    {
+      "id": "triple-alliance-book-burning",
+      "prompt": "Why, in Townsend's account, did Itzcoatl have the old painted histories of the Mexica burned around 1430?",
+      "answer": "They implied that others were destined to rule",
+      "distractors": [
+        "They recorded debts owed to Azcapotzalco",
+        "They praised gods whose cults he meant to replace",
+        "They had been painted by Tepanec scribes"
+      ],
+      "explanation": "The old books suggested that Huitzilihuitl's sons should rule and that Tenochtitlan would stay a minor city. New ones were painted that made Itzcoatl's rise and the Mexica's dominance look foreordained, the versions later bards performed.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p3-tenochtitlan"
+    },
+    {
+      "id": "triple-alliance-itzcoatl-death",
+      "prompt": "How did Itzcoatl's reign end, in 1440?",
+      "answer": "He died of what was seen as old age",
+      "distractors": [
+        "He fell in battle against the Chalca",
+        "He was poisoned by a rival faction",
+        "He stood down in favour of his nephew"
+      ],
+      "explanation": "He had reigned for about fourteen years and had perhaps been well over forty when he took power. His successor, Moctezuma I, had been agreed on in advance.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-informal-alliance",
+      "prompt": "What does Townsend stress about the \"Triple Alliance\" that ruled the Valley of Mexico after 1428?",
+      "answer": "It was a real arrangement but never a formal league",
+      "distractors": [
+        "It was sealed by a written treaty in 1428",
+        "It was run by a council of the three high priests",
+        "Each city took the lead in turn for a year"
+      ],
+      "explanation": "Nobody at the time spoke of a Triple Alliance; later generations named it. But in practice the three kings ruled the valley as a triumvirate, fought together and divided the tribute between them.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p3-growth-itzcoatl"
+    },
+    {
+      "id": "triple-alliance-tribute-share",
+      "prompt": "According to Townsend, which partner in the alliance took the largest share of the tribute won together?",
+      "answer": "Tenochtitlan",
+      "distractors": [
+        "Texcoco",
+        "Tlacopan",
+        "Tlatelolco"
+      ],
+      "explanation": "The Mexica had the largest population and had done most of the fighting, but Townsend notes they took care not to take so much that their partners resented it. Colonial sources give Tenochtitlan and Texcoco two-fifths each and Tlacopan one-fifth.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-tlacopan"
+    },
+    {
+      "id": "triple-alliance-local-rule",
+      "prompt": "Under the alliance, who governed most of the altepetl it conquered?",
+      "answer": "Their own rulers, chosen as before",
+      "distractors": [
+        "Mexica governors sent from the capital",
+        "Officers of the three allied armies",
+        "Merchant councils from Tlatelolco"
+      ],
+      "explanation": "Each altepetl kept choosing its own tlatoani and running its own affairs, so long as it paid tribute on time, sent warriors and worked on public projects. Chalco, whose kings were deposed in 1465, was an exception, and Moctezuma II later tightened control.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-obligations",
+      "prompt": "Besides paying tribute on time, what did the alliance demand of the altepetl it conquered?",
+      "answer": "Warriors for its wars and labour for its works",
+      "distractors": [
+        "Adoption of Nahuatl and Mexica law",
+        "Resettlement of their people in the valley",
+        "Worship of Huitzilopochtli above all"
+      ],
+      "explanation": "Subject towns fought alongside the allies when called and helped build roads and great temples. The allies had no interest in changing their language or customs.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-no-rome",
+      "prompt": "Townsend quotes the historian Inga Clendinnen's verdict that the Mexica state \"was no Rome\". What did she mean?",
+      "answer": "It made no effort to assimilate the conquered",
+      "distractors": [
+        "It built no roads or bridges",
+        "It kept no records of its conquests",
+        "It had no professional priesthood"
+      ],
+      "explanation": "Rome spread its language, citizenship and institutions. The Mexica did not try to teach subjects Nahuatl or draw them into the capital or the army's hierarchy; they wanted tribute, warriors and obedience.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-calendars",
+      "prompt": "How did the alliance's tribute collection change the calendars of the altepetl it conquered?",
+      "answer": "It pushed them into closer agreement",
+      "distractors": [
+        "It replaced them with a solar calendar",
+        "It restarted their year count from 1428",
+        "It made them count from Tenochtitlan's founding"
+      ],
+      "explanation": "Different towns had adopted the calendar at different times, so one town's year One Reed might be another's Two Rabbit. Collectors came on fixed dates, so towns had to synchronise their counts, though they never matched perfectly.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-captive-tribute",
+      "prompt": "Why did a conquered ruler dread being told to send people for sacrifice as part of his tribute?",
+      "answer": "He would have to make constant war on neighbours",
+      "distractors": [
+        "His temples would pass to Mexica priests",
+        "Priests would come to choose his heir",
+        "It cost him far more than all his tribute in goods"
+      ],
+      "explanation": "A ruler who did not want to send his own people's children to the sacrificial stone had to capture others. Townsend argues that the prospect made many chiefs think twice before resisting the alliance at all.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-child-insult",
+      "prompt": "In Nahua political thought, a good chief avoided battles he was likely to lose. What could a rash chief be called as an insult?",
+      "answer": "A child",
+      "distractors": [
+        "A slave",
+        "A dog",
+        "A Chichimec"
+      ],
+      "explanation": "Rulers were taught that their first duty was to keep their people alive so that the altepetl would go on. Calling an impetuous ruler a child marked him as irresponsible.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-huaxtec-lesson",
+      "prompt": "Townsend quotes Diego Durán on the fate of Huaxtec (Huastec) towns that fought the alliance hard and lost. What happened to them?",
+      "answer": "Their people were slaughtered, young and old",
+      "distractors": [
+        "Their people were resettled in the valley",
+        "Their tribute was doubled for ever after",
+        "Their royal family was exiled to the capital"
+      ],
+      "explanation": "The allied armies burned the temple, sacked the town and tried to wipe out its people. Townsend sees the massacre as a deliberate lesson to other altepetl that resistance would cost them everything.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p3-huasteca"
+    },
+    {
+      "id": "triple-alliance-xochimilca-causeway",
+      "prompt": "Which conquered people were made to build the great causeway from Tenochtitlan to the southern shore of the lake, along which captives were later marched?",
+      "answer": "The Xochimilca",
+      "distractors": [
+        "The Chalca",
+        "The Matlatzinca",
+        "The Acolhua"
+      ],
+      "explanation": "The Xochimilca, chinampa farmers of the southern lake whom the Mexica had once copied, were conquered under Itzcoatl. Their causeway became the main southern road into the city.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-southern-causeway"
+    },
+    {
+      "id": "triple-alliance-captor-temple",
+      "prompt": "Where was a prisoner taken in battle by a particular Mexica warrior usually sacrificed?",
+      "answer": "At the temple of the captor's own neighbourhood",
+      "distractors": [
+        "At the frontier fort where he was taken",
+        "In the market square of Tlatelolco",
+        "At a shrine in his own home town"
+      ],
+      "explanation": "Most prisoners were shared out among the nobility, and some went to the twin temples of the city centre. A warrior's own captive went to his neighbourhood temple for a local festival; a young woman might instead go to his household.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-slave-market",
+      "prompt": "Captives who were not needed in the temples were sold. Where was the great slave market of the valley?",
+      "answer": "Azcapotzalco",
+      "distractors": [
+        "Xochimilco",
+        "Chalco",
+        "Culhuacan"
+      ],
+      "explanation": "Even after its defeat in 1428 the old Tepanec capital kept its huge slave market. Neighbourhoods bought sacrificial victims there, and men sometimes bought women as concubines.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-azcapotzalco"
+    },
+    {
+      "id": "triple-alliance-sacrifice-mood",
+      "prompt": "How does Townsend think human sacrifice in early Tenochtitlan looked to those who watched it?",
+      "answer": "Grave, quiet and spellbinding",
+      "distractors": [
+        "A frenzied, screaming spectacle",
+        "A drunken feast for the whole city",
+        "A secret rite closed to commoners"
+      ],
+      "explanation": "She rejects the image, common in novels and films, of crowds shrieking while hundreds climbed the steps. Onlookers had fasted and held sacred flowers, and in the city's early decades only a few people died on each monthly festival.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-captor-relics",
+      "prompt": "What did a warrior keep at home after the sacrifice of a captive he had taken?",
+      "answer": "The hair and regalia, in a reed chest",
+      "distractors": [
+        "The skull, set high above his doorway",
+        "The heart, burned on his hearth",
+        "The name, taken as his own"
+      ],
+      "explanation": "The remains were kept in a place of honour for the rest of his life. The sacrificed captive was treated as holy, and his death brought his captor lasting prestige.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-handprint",
+      "prompt": "In one annual festival, what did a captive girl do at her captor's house before she was sacrificed?",
+      "answer": "Left a blue handprint on the door lintel",
+      "distractors": [
+        "Wove a cloak for his principal wife",
+        "Lit a new fire on his hearth",
+        "Planted maize in his house garden"
+      ],
+      "explanation": "The print stayed for years as a holy mark of the life she gave. Most victims were men taken in war, but not all.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-why-sacrifice",
+      "prompt": "Why did the Nahuas believe the gods required sacrifices, mostly of their own blood but sometimes of human life?",
+      "answer": "Without them the fragile world might end",
+      "distractors": [
+        "To win the gods' help in long-distance trade",
+        "To purify the dead for the journey to Mictlan",
+        "To atone for crimes committed by their kings"
+      ],
+      "explanation": "They held that they owed everything to the gods and lived under the Fifth Sun, after earlier worlds had ended in disaster. Most offerings were people's own blood, drawn by bloodletting.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-sacrifice-shift",
+      "prompt": "How did Mexica human sacrifice change as they became the dominant power of the valley?",
+      "answer": "Ever more war captives died, not their own people",
+      "distractors": [
+        "It gave way to offerings of animals and blood",
+        "It was limited to one great festival a year",
+        "It was handed over to Texcocan priests"
+      ],
+      "explanation": "Once the Mexica were nearly always the winners, the victims were enemies, and their numbers grew with the wars. Townsend argues that politics and the outcome of campaigns, not religion alone, set how many died.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-gods-hidden",
+      "prompt": "Why, according to Townsend, do we understand the Nahua gods less well than Nahua history?",
+      "answer": "After the conquest it was dangerous to write about them",
+      "distractors": [
+        "No temples of the gods survived the conquest",
+        "The priests' books were all written in a script now lost",
+        "Each town gave the same gods different names"
+      ],
+      "explanation": "Nahua writers of the colonial era could record their history fairly openly, but not their religion. Much of what we know of the gods comes from friars' questioning and from archaeology.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-quetzalcoatl",
+      "prompt": "Which Nahua god, a wind god at home on earth and in the sky and a crosser of boundaries, was the special protector of priests?",
+      "answer": "Quetzalcoatl",
+      "distractors": [
+        "Tezcatlipoca",
+        "Huitzilopochtli",
+        "Tlaloc"
+      ],
+      "explanation": "His name means Feathered Serpent. Each Nahua people had its own patron god, Huitzilopochtli for the Mexica, but all of them honoured a shared range of gods, much as the Greek cities did.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-ridge",
+      "prompt": "What image did Mexica parents use to warn their children that life was dangerous?",
+      "answer": "A narrow ridge with an abyss on each side",
+      "distractors": [
+        "A small canoe crossing a stormy lake at night",
+        "A road that splits at a crossroads",
+        "A steep stair up the side of a pyramid"
+      ],
+      "explanation": "Only by keeping to the middle, they said, could one live. Townsend uses such teachings to show mothers who loved their children dearly and yet prepared them for a world of war.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-bird-image",
+      "prompt": "The Mexica often pictured their society as a bird, with the nobles as its head. What were the commoners?",
+      "answer": "The tail and the wings",
+      "distractors": [
+        "The heart and the lungs",
+        "The feet and the claws",
+        "The feathers of its crest"
+      ],
+      "explanation": "No bird could fly without them. The image expressed the ideal that every rank had an essential part to play, an ideal that priests repeated even when praying for starving commoners in the famine of the 1450s.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-commoner-marriage",
+      "prompt": "How did married life among most Nahua commoners differ from that of rich noble families?",
+      "answer": "One husband lived with one wife",
+      "distractors": [
+        "Wives and husbands lived in separate houses",
+        "Brothers often shared a single wife",
+        "Men did not marry until about thirty"
+      ],
+      "explanation": "Only nobles, and commoners made rich by war, could afford several wives and captive women. A commoner couple were married in a ceremony in which their cloaks were tied together.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-womens-work",
+      "prompt": "How, according to Townsend, did the Nahuas regard women's household work such as cooking, weaving and raising children?",
+      "answer": "As essential, and complementary to men's work",
+      "distractors": [
+        "As a lesser task, fit mainly for slaves",
+        "As a duty that noblewomen were spared",
+        "As work owed to the husband's family"
+      ],
+      "explanation": "She finds no sign of disrespect for women's work in the Nahua sources. The four-walled house, the calli, was itself a symbol of the universe.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-own-hearth",
+      "prompt": "In a Mexica household where several women lived, such as co-wives or a mother-in-law and her sons' wives, what did each woman have of her own?",
+      "answer": "Her own hearth and her own household gear",
+      "distractors": [
+        "Her own chinampa garden by the lake",
+        "Her own servants and her own share of tribute",
+        "Her own doorway onto the street"
+      ],
+      "explanation": "Each kept her cihuatlatqui, \"woman's gear\": spindles and looms, grinding stones, pots, brooms and clothes, in orderly baskets. Men hung their weapons and war mementos on the wall.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-house-furniture",
+      "prompt": "How were ordinary homes in Tenochtitlan furnished?",
+      "answer": "None; people sat and slept on mats",
+      "distractors": [
+        "With low wooden benches and tables",
+        "With hammocks slung from the beams",
+        "With stone sleeping platforms and hides"
+      ],
+      "explanation": "Households were adobe rooms around a courtyard, with flat roofs that held gardens and storerooms. People sat and slept on thick mats and cushions.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-cellular",
+      "prompt": "Townsend borrows James Lockhart's phrase \"cellular principle\" for Nahua politics. What does it describe?",
+      "answer": "Nested parts that share duties in rotation",
+      "distractors": [
+        "A single lineage ruling every town",
+        "Colonists planted to hold newly conquered lands",
+        "A rigid ladder of ranks fixed by birth"
+      ],
+      "explanation": "Families made up calpolli, calpolli made up an altepetl, and altepetl joined in greater altepetl. Unpleasant tasks, and even the chieftainship, passed from part to part so that no part felt slighted.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-four-quarters",
+      "prompt": "Moyotlan, Atzacualco, Cuepopan and Zoquiapan were what?",
+      "answer": "The four quarters of Tenochtitlan",
+      "distractors": [
+        "The four kingdoms of Tlaxcala",
+        "The four altepetl of Chalco",
+        "Four temples of the sacred precinct"
+      ],
+      "explanation": "Each quarter was a sub-altepetl, divided into calpolli. As in other compound altepetl, each placed its finest buildings where the four met, at the ceremonial centre.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-tenochtitlan"
+    },
+    {
+      "id": "triple-alliance-tecpan",
+      "prompt": "What was a tecpan?",
+      "answer": "A lord's palace compound",
+      "distractors": [
+        "A neighbourhood temple",
+        "A merchants' lodging house",
+        "A raised garden in the lake"
+      ],
+      "explanation": "The word means \"place where the lord is\". Itzcoatl's mother was one of the women of such a palace; after the conquest the word came to mean the building where the town council met.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-jade",
+      "prompt": "Why did chalchihuitl, the precious greenstone usually translated as \"jade\", appear so often in Nahua speech and names?",
+      "answer": "It stood for whatever was most beloved",
+      "distractors": [
+        "It was the coin used in every Nahua market",
+        "It was sacred only to the war god",
+        "It marked a person as a slave"
+      ],
+      "explanation": "Mothers called children precious as polished gems, and princesses bore names such as Chalchiuhnenetzin, Jade Doll. Chalco's name is thought to come from the same word.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-adultery-law",
+      "prompt": "How did Nahua law define adultery differently for married men and married women?",
+      "answer": "A man was guilty only with a married woman",
+      "distractors": [
+        "Only women could ever be charged",
+        "Only commoners were ever punished",
+        "Men were fined, but women were executed"
+      ],
+      "explanation": "A married woman could have no relations outside her marriage. For everyone found guilty the penalty was death by stoning or strangling.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-debt-slavery",
+      "prompt": "What right did Nahua custom give a young person whom an indebted parent had sold into slavery?",
+      "answer": "To buy his or her freedom back",
+      "distractors": [
+        "To go free after seven years",
+        "To be adopted by the master",
+        "To be paid a wage in cloaks"
+      ],
+      "explanation": "Such slaves had protections that, in theory, held everywhere. In practice those sold to merchants bound for the eastern lowlands could rarely be traced or redeemed.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-unwritten-law",
+      "prompt": "How were the laws that judges enforced in Moctezuma II's Tenochtitlan recorded?",
+      "answer": "They were not written down at all",
+      "distractors": [
+        "They were carved on stones in the market",
+        "They were painted in a code kept by judges",
+        "They were inscribed on the palace walls"
+      ],
+      "explanation": "Townsend notes that the principles were nonetheless understood by many thousands of people, so the idea of a fixed law existed without a written code.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-tlacxitlan",
+      "prompt": "What was the tlacxitlan in Tenochtitlan?",
+      "answer": "A high court over nobles' and commoners' courts",
+      "distractors": [
+        "The school where priests were trained",
+        "The house kept for visiting singers",
+        "The council of four royal kinsmen"
+      ],
+      "explanation": "Its name means \"place at the foot\", that is, at the ruler's feet. Each calpolli also had officials who stored tribute, organised public works and settled disputes.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-market-women",
+      "prompt": "Why were some of the officials who policed Tenochtitlan's markets women?",
+      "answer": "Women were a large share of buyers and sellers",
+      "distractors": [
+        "Most men were away at war through the dry season",
+        "The market goddess had only female servants",
+        "Men were barred from handling cacao money"
+      ],
+      "explanation": "They carried staffs of office and punished thieves, cheats and brawlers. The markets, from small calpolli markets to the great one at Tlatelolco, answered ultimately to Moctezuma and his council.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-prepared-food",
+      "prompt": "What set the food section of the great market at Tlatelolco apart from neighbourhood markets?",
+      "answer": "Ready-made food and whole cooked meals",
+      "distractors": [
+        "Only nobles were allowed to shop there",
+        "The tlatoani fixed every price there",
+        "Food could be bought only with gold"
+      ],
+      "explanation": "Busy townspeople could buy tortillas, cut squash, smoked chillies and ground cacao, or eat at a stand. Townsend says it was the food section that most struck people seeing the market for the first time.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-tlatelolco"
+    },
+    {
+      "id": "triple-alliance-urine",
+      "prompt": "Why was urine collected from households across Tenochtitlan and taken by canoe to the Tlatelolco market?",
+      "answer": "Tanners and salt-makers needed it",
+      "distractors": [
+        "It was mixed into lime plaster",
+        "It was an offering to Tlaloc",
+        "It was used to preserve fish"
+      ],
+      "explanation": "The ammonia it contained was needed to tan hides and make salt crystals. Collecting it in one place also helped keep the city remarkably clean.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-healers",
+      "prompt": "Spanish friars split Nahua healers into honest herbalists and superstitious ritualists. Why does Townsend reject the distinction?",
+      "answer": "The same healers did both",
+      "distractors": [
+        "None of the healers used herbs",
+        "Only women used herbal remedies",
+        "Only priests performed cures"
+      ],
+      "explanation": "Healers, both men and women, sold herbs in the market for many ailments, cast stones to find a cure and performed ceremonies to drive harm from the body. The friars drew the line to save some healers' reputation in European eyes.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-chocolate",
+      "prompt": "What drink always ended a meal at the Mexica king's palace?",
+      "answer": "Chocolate",
+      "distractors": [
+        "Pulque",
+        "Atole",
+        "Honey water"
+      ],
+      "explanation": "Ground cacao was steeped in hot water and flavoured with honey, vanilla or dried flowers, then served in carved or painted gourds. Cacao came from the hot lowlands as tribute and trade.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-gardens",
+      "prompt": "What did visitors to Tenochtitlan remember first, according to Townsend?",
+      "answer": "Its beauty, above all its gardens",
+      "distractors": [
+        "Its smell of incense and of blood",
+        "Its high walls and guarded gates",
+        "Its noise and its crowded streets"
+      ],
+      "explanation": "Flowers spilled over ordinary people's flat roofs as well as the king's gardens, where caged birds from the tropical lowlands flew among the trees.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-tenochtitlan"
+    },
+    {
+      "id": "triple-alliance-planned-city",
+      "prompt": "Why, according to Townsend, did Tenochtitlan have straight, orderly streets, unlike old European cities such as Paris or London?",
+      "answer": "It grew fast and was planned from the start",
+      "distractors": [
+        "Its Toltec founders had left it a street grid",
+        "Spanish builders later straightened it",
+        "Floods cleared the old lanes in 1449"
+      ],
+      "explanation": "The city grew in a few generations from a marshy town into a capital, so its builders laid it out deliberately, with canals beside the streets.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-tenochtitlan"
+    },
+    {
+      "id": "triple-alliance-island-population",
+      "prompt": "By Townsend's estimate, how many people lived on Tenochtitlan's island in the 1470s and 1480s?",
+      "answer": "At most about 50,000",
+      "distractors": [
+        "At most about 5,000",
+        "At most about 15,000",
+        "At least about 500,000"
+      ],
+      "explanation": "She argues that a much higher figure could not fit on an island of about 5.5 square miles of mostly single-storey houses, and counts perhaps 100,000 with the lakeshore towns. Other scholars, and Gillingham, put the city far higher by 1519, around 200,000 or more.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true,
+      "feature": "p3-tenochtitlan"
+    },
+    {
+      "id": "triple-alliance-valley-population",
+      "prompt": "Roughly how many people lived in the Valley of Mexico in the 1470s and 1480s, by Townsend's figure?",
+      "answer": "About 1.5 million",
+      "distractors": [
+        "About 150,000",
+        "About 15 million",
+        "About 40 million"
+      ],
+      "explanation": "Most were farmers. Tenochtitlan grew faster than the rest because its wealth drew migrants and war brought captive women to the city.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-feeding-city",
+      "prompt": "How did Tenochtitlan feed far more people than its own chinampas could support?",
+      "answer": "Food tribute, and trade with the lakeshore towns",
+      "distractors": [
+        "Fishing, hunting and gathering on the lake alone",
+        "Maize carried up by porters from the Gulf coast",
+        "Granaries filled by the Tlaxcalans"
+      ],
+      "explanation": "Conquests let the Mexica demand more food as tribute, and the city's growing population made it worth farmers' while to bring food to sell for the city's crafts. The island became the hub of trade around the lake.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-pendulum",
+      "prompt": "What arrangement did Itzcoatl and Moctezuma I make about the Mexica succession?",
+      "answer": "Rule would alternate between their two lines",
+      "distractors": [
+        "Each king's eldest son would follow him",
+        "The king of Texcoco would choose each new heir",
+        "The Cihuacoatl would rule between kings"
+      ],
+      "explanation": "Moctezuma, of Huitzilihuitl's line, would rule next, but his sons would not; the throne would then pass to Itzcoatl's grandsons, ideally through a marriage that joined the two families. Townsend sees this handling of the family rivalry as perhaps the cleverest political move the Mexica made.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-tezozomoc-passed-over",
+      "prompt": "Why could Itzcoatl's son Tezozomoc not be presented as the next tlatoani?",
+      "answer": "His mother came from Azcapotzalco",
+      "distractors": [
+        "He had once been captured in battle",
+        "His mother was a slave of the palace",
+        "He was too young to lead an army"
+      ],
+      "explanation": "After the war to the death against Azcapotzalco, a half-Tepanec king was impossible. Tezozomoc stood aside, accepting lands and tribute payers at Ecatepec, and his sons became candidates in the next generation.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-cihuacoatl",
+      "prompt": "What title did Tlacaelel hold as the tlatoani's second-in-command, in charge of affairs inside the city?",
+      "answer": "Cihuacoatl",
+      "distractors": [
+        "Tlacateccatl",
+        "Tlacochcalcatl",
+        "Quauhpilli"
+      ],
+      "explanation": "Tlacaelel, a son of Huitzilihuitl born in the 1390s, held the office for decades and advised four kings. He led the council of four royal kinsmen who worked with every tlatoani.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-cihuacoatl-name",
+      "prompt": "The title of the Mexica king's chief aide, meaning Woman Snake, was also the name of what?",
+      "answer": "A goddess sacred to midwives",
+      "distractors": [
+        "The rain god's consort",
+        "A legendary Toltec founder-king",
+        "The first Mexica priest"
+      ],
+      "explanation": "The goddess often carried a shield and spear, for she helped mothers in childbirth seize a new life from the cosmos. Her name became the title of the \"inside chief\" of the Mexica state.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-tlacaelel-claims",
+      "prompt": "What does Townsend conclude about the claim that Tlacaelel was the real power behind Itzcoatl?",
+      "answer": "It is overstated, coming mostly from his heirs",
+      "distractors": [
+        "It is confirmed by all the surviving annals",
+        "It was invented by the Spanish friars",
+        "It was spread by Itzcoatl himself"
+      ],
+      "explanation": "Accounts from Tlacaelel's line credited him with defeating Maxtla and guiding Itzcoatl. Read against all the annals, that strains belief: had he been so powerful, he would have become tlatoani himself. He was nonetheless a major figure for decades.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-royal-council",
+      "prompt": "How many men of the royal family sat on the council that worked closely with each Mexica tlatoani?",
+      "answer": "Four",
+      "distractors": [
+        "Two",
+        "Twelve",
+        "Twenty"
+      ],
+      "explanation": "The Cihuacoatl was its chief. Under Ahuitzotl, when Tlacaelel died and a son of his replaced him, the council carried on without a break, a sign of how settled the institution had become.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-moctezuma-i-reign",
+      "prompt": "For how long did Moctezuma I (Moctezuma the Elder) rule the Mexica?",
+      "answer": "Twenty-nine years",
+      "distractors": [
+        "Thirty-eight years",
+        "Five years",
+        "Forty-two years"
+      ],
+      "explanation": "He ruled from 1440 to 1469, expanding the alliance's territory dramatically and reconquering towns that had rebelled. He was an ancestor of the Moctezuma who met Cortés.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-growth-moctezuma-i"
+    },
+    {
+      "id": "triple-alliance-succession-order",
+      "prompt": "In what order did the Mexica tlatoani reign between 1440 and 1502?",
+      "answer": "Moctezuma I, Axayacatl, Tizoc, Ahuitzotl",
+      "distractors": [
+        "Moctezuma I, Tizoc, Ahuitzotl, Axayacatl",
+        "Axayacatl, Moctezuma I, Ahuitzotl, Tizoc",
+        "Moctezuma I, Ahuitzotl, Axayacatl, Tizoc"
+      ],
+      "explanation": "Moctezuma I ruled 1440–69, then three grandsons of Itzcoatl, sons of Tezozomoc: the youngest, Axayacatl (1469–81), and then his older half brothers Tizoc (1481–c. 1486) and Ahuitzotl (c. 1486–1502).",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-one-rabbit",
+      "prompt": "The great famine of Moctezuma I's reign is remembered by the calendar name of its worst year. What was it?",
+      "answer": "One Rabbit",
+      "distractors": [
+        "One Reed",
+        "Two Rabbit",
+        "Two Reed"
+      ],
+      "explanation": "Drought, frost and locusts ruined harvests in the early 1450s, worst of all in One Rabbit, 1454. Townsend has the failures run on for four more years; most other accounts end them by 1455. She notes that the annals link One Rabbit years with disaster, perhaps partly because of this famine.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p3-famine-one-rabbit"
+    },
+    {
+      "id": "triple-alliance-famine-children",
+      "prompt": "During the famine of the 1450s, what did some desperate families in Tenochtitlan do?",
+      "answer": "Sold children to merchants bound for the coast",
+      "distractors": [
+        "Moved their whole households into Tlaxcala",
+        "Raided the royal granaries of Texcoco and Chalco",
+        "Planted new chinampas along the great dike"
+      ],
+      "explanation": "In the Totonac and Maya lowlands to the east the drought was less severe, and buyers took children cheaply; parents told themselves that slaves at least would eat. The Mexica swore never to be so vulnerable again.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-famine-one-rabbit"
+    },
+    {
+      "id": "triple-alliance-chalco-war",
+      "prompt": "What happened to Chalco when Moctezuma I finally defeated it?",
+      "answer": "Its royal lines were ousted and outsiders ruled",
+      "distractors": [
+        "It joined the alliance as a fourth partner",
+        "Its whole population was resettled",
+        "Its kings became Mexica governors"
+      ],
+      "explanation": "The Chalca confederation, south-east of the lake, had grown restive during the famine. Moctezuma declared it would be ruled by his decrees; Tlacaelel took a Chalca princess as his chief wife and handed out its lordships to men chosen by the Mexica.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p3-chalco"
+    },
+    {
+      "id": "triple-alliance-chalco-dates",
+      "prompt": "According to Townsend, when did Moctezuma I's war against Chalco begin in earnest, after years of skirmishing?",
+      "answer": "1455",
+      "distractors": [
+        "1428",
+        "1440",
+        "1473"
+      ],
+      "explanation": "Townsend dates the main war 1455–65; some annals begin the fighting in the 1440s. The war came soon after the famine, as the Mexica restored their grip on towns that had rebelled.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-chalco"
+    },
+    {
+      "id": "triple-alliance-flower-wars-origin",
+      "prompt": "How does Townsend explain the origin of the \"Flower Wars\" between the Mexica and Tlaxcala?",
+      "answer": "Early attacks stalled, and the stalemate was ritualised",
+      "distractors": [
+        "Tlaxcala's kings challenged the Mexica to a trial",
+        "A truce ended a war over salt and cotton",
+        "Tlaxcala was held sacred as a gods' birthplace"
+      ],
+      "explanation": "Conquering Tlaxcala, secure in its own valley, would have cost too much. Periodic ritual battles kept young warriors in training and explained to the world why Tlaxcala paid no tribute. Townsend notes the idea deserves fresh study from Nahuatl sources.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p3-flower-war-states"
+    },
+    {
+      "id": "triple-alliance-tlaxcala-name",
+      "prompt": "What does the name Tlaxcala mean?",
+      "answer": "Place of the tortillas",
+      "distractors": [
+        "Place of the reeds",
+        "Place of the cactus fruit",
+        "By the jade waters"
+      ],
+      "explanation": "A wealthy greater altepetl of four united kingdoms, Tlaxcala lay just east of the basin. Its people were Nahuas who had arrived about the same time as the Mexica.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-flower-war-states"
+    },
+    {
+      "id": "triple-alliance-neutral-ports",
+      "prompt": "Why did the Nahuas accept certain neutral trading towns along the coasts and the rivers leading inland?",
+      "answer": "So that peoples at war could still trade",
+      "distractors": [
+        "So that pilgrims could reach coastal shrines",
+        "So that tribute could be stored by the sea",
+        "So that captives could be ransomed there"
+      ],
+      "explanation": "With war always threatening, few would come to deal with the Mexica directly. Neutral ports let Nahua merchants buy lowland goods and sell the capital's crafts; Townsend names Xicallanco, on the edge of the Maya lands, and the island of Cozumel.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p3-xicallanco"
+    },
+    {
+      "id": "triple-alliance-xicallanco-goods",
+      "prompt": "Besides the crafts of Tenochtitlan, what did Nahua merchants sell at the neutral ports on the edge of the Maya lands?",
+      "answer": "Enslaved war captives, mostly women and children",
+      "distractors": [
+        "Maize and beans from the valley's tribute stores",
+        "Pulque brewed from the maguey of the highlands",
+        "Salt panned on the shores of Lake Texcoco"
+      ],
+      "explanation": "The women and children were captives who had not been sacrificed but were handed over to the long-distance merchants. In return the merchants bought cloth, cacao, shells and the feathers of rare birds, and later the live birds too.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-xicallanco"
+    },
+    {
+      "id": "triple-alliance-chalca-song",
+      "prompt": "What did the Chalca musician Quecholcohuatl perform before Axayacatl in 1479?",
+      "answer": "The Chalca Woman's Song",
+      "distractors": [
+        "The Song of the Seven Caves",
+        "A lament for fallen Azcapotzalco",
+        "The great hymn to Huitzilopochtli"
+      ],
+      "explanation": "He stepped in when the lead singer fainted with fear. The song became a hit for decades and made his home altepetl, Amaquemecan, famous.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true,
+      "feature": "p3-amaquemecan"
+    },
+    {
+      "id": "triple-alliance-song-voice",
+      "prompt": "In whose voice did Quecholcohuatl sing the song he performed before Axayacatl in 1479?",
+      "answer": "A captive concubine of the king",
+      "distractors": [
+        "A widowed Chalca queen",
+        "A warrior facing sacrifice",
+        "A merchant far from home"
+      ],
+      "explanation": "Everyone understood the parallel between a captive woman and a conquered altepetl. She flirts, mourns the honoured marriage she had expected and, at last, offers to live with her new master in peace if she is treated with respect.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-amaquemecan"
+    },
+    {
+      "id": "triple-alliance-song-message",
+      "prompt": "What political message did the Chalca nobles carry to Axayacatl with the song they performed for him in 1479?",
+      "answer": "A plea for respect for conquered Chalco",
+      "distractors": [
+        "A call for Chalco to rise in revolt",
+        "Thanks for Mexica grain during the famine",
+        "A claim to the throne of Texcoco"
+      ],
+      "explanation": "A new generation that did not remember the war wanted a place at the council table and its old royal lines back. The song made the protest in a form the king could enjoy.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-amaquemecan"
+    },
+    {
+      "id": "triple-alliance-song-outcome",
+      "prompt": "What eventually followed Quecholcohuatl's performance before Axayacatl in 1479?",
+      "answer": "Chalco's four royal lines were restored",
+      "distractors": [
+        "Chalco was freed of all its tribute",
+        "The Chalca singers were burned alive as rebels",
+        "Chalco went over to the Tlaxcalans"
+      ],
+      "explanation": "Axayacatl was delighted, took the singer to bed and sent him out in the king's own jade-embroidered clothes, gifts that everyone read as a political signal. Talks followed, and the Chalca dynasties returned. Townsend places this under Axayacatl; one annal's count of twenty-one years of outside rule after 1465 would put it around 1486.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true,
+      "feature": "p3-chalco"
+    },
+    {
+      "id": "triple-alliance-chimalpahin",
+      "prompt": "Which Nahua historian of the early 1600s recorded the story of Quecholcohuatl's performance for Axayacatl, learned through his grandmother, who had known the singer?",
+      "answer": "Chimalpahin",
+      "distractors": [
+        "Diego Durán",
+        "Fernando de Alva Ixtlilxochitl",
+        "Bernardino de Sahagún"
+      ],
+      "explanation": "Domingo de San Antón Muñón Chimalpahin came from a noble family of Chalco and wrote annals in Nahuatl in Mexico City. Townsend trusts the gist of his account because it fits many other sources.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-same-sex",
+      "prompt": "What does Townsend conclude about sex between men in Nahua society before the conquest?",
+      "answer": "Not a fixed identity, but not unusual either",
+      "distractors": [
+        "Practised only by priests in the temples",
+        "Confined to slaves and to captives taken in war",
+        "Unknown until the Spaniards arrived"
+      ],
+      "explanation": "Sources written for the friars condemn it, but Nahuatl sources produced beyond their reach suggest that many men sometimes chose it, especially at festivals. Axayacatl, a famous warrior with many children, was drawn to the singer Quecholcohuatl.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-axayacatl-name",
+      "prompt": "What does the name of the Mexica king Axayacatl mean?",
+      "answer": "Water Beetle",
+      "distractors": [
+        "Obsidian Snake",
+        "Hummingbird Feather",
+        "Fistful of Reeds"
+      ],
+      "explanation": "Townsend notes that the athletic young king did indeed skim about the lake in his war canoe like a water beetle.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-axayacatl-why",
+      "prompt": "Why did Moctezuma I want Axayacatl, the youngest son of Itzcoatl's son Tezozomoc, to succeed him?",
+      "answer": "His mother was Moctezuma's daughter or granddaughter",
+      "distractors": [
+        "He had saved Moctezuma's life in battle",
+        "He was the eldest son of Tezozomoc's principal wife",
+        "He had been raised in Tlacaelel's household as his ward"
+      ],
+      "explanation": "His mother, Atotoztli, joined the two royal lines, just as the pendulum agreement intended. Moctezuma bribed, threatened and showed the boy off to make sure the royal council chose him in 1469.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-axayacatl-mocked",
+      "prompt": "At the council that chose Axayacatl in 1469, what did his older half brothers claim about his record as a warrior?",
+      "answer": "His captives were slaves he had bought",
+      "distractors": [
+        "He had never left the island to fight",
+        "He had fled from a Chalca army",
+        "He had once been captured and ransomed"
+      ],
+      "explanation": "The two brothers, Tizoc and Ahuitzotl, let the matter drop in return for high military titles and rich incomes, on the understanding that they would be considered next. Both later ruled.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-tlatelolco-origin",
+      "prompt": "How had Tlatelolco, on the north of the island, come to have its own king apart from Tenochtitlan?",
+      "answer": "A dissident group split off early on",
+      "distractors": [
+        "Azcapotzalco set it up as a rival in 1428",
+        "Itzcoatl granted it to a younger son",
+        "Its founders came later from Culhuacan"
+      ],
+      "explanation": "Soon after the Mexica settled the island, a breakaway group founded Tlatelolco and its great market. Its people remained Mexica, fought beside Tenochtitlan against Azcapotzalco and for fifty years acted as its junior partner.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-tlatelolco"
+    },
+    {
+      "id": "triple-alliance-tlatelolco-grievance",
+      "prompt": "Why had the people of Tlatelolco grown resentful of Tenochtitlan by about 1470?",
+      "answer": "They thought their share of the spoils too small",
+      "distractors": [
+        "Tenochtitlan had taken over their great market",
+        "Axayacatl had raised their tribute in slaves",
+        "Their god had been taken to Tenochtitlan"
+      ],
+      "explanation": "They believed their warriors had made the Tenochca rise possible, and some of Axayacatl's passed-over half brothers had Tlatelolcan mothers. A half-Tlatelolcan king might have rewarded them better.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-tlatelolco"
+    },
+    {
+      "id": "triple-alliance-jade-doll",
+      "prompt": "What did Axayacatl's sister Chalchiuhnenetzin do after her husband, Moquihuixtli of Tlatelolco, humiliated her?",
+      "answer": "Escaped and warned her brother of his plans",
+      "distractors": [
+        "Poisoned her husband at a feast for his allies",
+        "Led the women of Tlatelolco against her husband",
+        "Took refuge in the temple of Tlaloc"
+      ],
+      "explanation": "Stripped of her fine clothes and made to sleep among the grinding stones, she escaped disguised as a servant and told Axayacatl that Moquihuixtli was arming allies and planning to destroy the Tenochca.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-tlatelolco"
+    },
+    {
+      "id": "triple-alliance-tlatelolco-1473",
+      "prompt": "What happened to the kingship of Tlatelolco after Axayacatl's victory in 1473?",
+      "answer": "It was abolished",
+      "distractors": [
+        "It passed to Axayacatl's son",
+        "It was shared with Texcoco",
+        "It was restored after a year"
+      ],
+      "explanation": "From then on Tlatelolco had no tlatoani of its own and was ruled from Tenochtitlan, though its market went on to amaze the Spaniards in 1519.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true,
+      "feature": "p3-tlatelolco"
+    },
+    {
+      "id": "triple-alliance-moquihuixtli-death",
+      "prompt": "How did Moquihuixtli, king of Tlatelolco, die when Axayacatl's warriors took the city in 1473?",
+      "answer": "In a fall from his temple pyramid",
+      "distractors": [
+        "Strangled in Axayacatl's palace",
+        "Drowned while fleeing in the marshes",
+        "Sacrificed at the Templo Mayor"
+      ],
+      "explanation": "The annals could not agree whether he was thrown or leapt. His fall became a famous image, drawn in the Codex Mendoza.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-tlatelolco"
+    },
+    {
+      "id": "triple-alliance-ducks",
+      "prompt": "After the war of 1473, what could anyone call a Tlatelolcan to taunt him?",
+      "answer": "A duck",
+      "distractors": [
+        "A frog",
+        "A turkey",
+        "A dog"
+      ],
+      "explanation": "The Tenochca drove the last Tlatelolcan warriors off the north end of the island into the marshes and hunted them through the reeds, making them \"quack like ducks\".",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-tlatelolco"
+    },
+    {
+      "id": "triple-alliance-nezahualcoyotl-death",
+      "prompt": "In what year did Nezahualcoyotl of Texcoco, Itzcoatl's partner in the war of the late 1420s, die?",
+      "answer": "1472",
+      "distractors": [
+        "1440",
+        "1458",
+        "1486"
+      ],
+      "explanation": "His death marked the end of an era. Townsend notes that the Tenochca king Axayacatl stepped in at once to settle the Texcocan succession.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-texcoco"
+    },
+    {
+      "id": "triple-alliance-texcoco-heirs",
+      "prompt": "Why was the succession to Nezahualcoyotl at Texcoco in 1472 so dangerous?",
+      "answer": "He left about sixty sons, many wanting to rule",
+      "distractors": [
+        "He left no legitimate son to succeed him",
+        "His chosen heir had been killed in the Flower Wars",
+        "Tlacopan claimed Texcoco's throne for itself"
+      ],
+      "explanation": "By one count he had 60 sons and 57 daughters. Spaniards later imagined he had only one legitimate heir, a notion Townsend says would have amused people in the polygynous Nahua world.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true,
+      "feature": "p3-texcoco"
+    },
+    {
+      "id": "triple-alliance-nezahualpilli-age",
+      "prompt": "About how old was Nezahualpilli when Axayacatl backed him for the throne of Texcoco in 1472?",
+      "answer": "Seven to nine",
+      "distractors": [
+        "About fifteen",
+        "About twenty-five",
+        "About forty"
+      ],
+      "explanation": "Axayacatl wanted a son of his own close kinswoman as king. He used warriors and bribes; most of the older brothers took a buyout, and Axayacatl paid the losers in lands and titles.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-texcoco"
+    },
+    {
+      "id": "triple-alliance-not-all-terror",
+      "prompt": "What does Townsend's account of Axayacatl's dealings with Texcoco and Chalco show about Mexica rule?",
+      "answer": "It used bargaining and bribes as well as force",
+      "distractors": [
+        "It rested on terror alone, even among allies",
+        "It left its allies entirely to themselves",
+        "It was run by Texcocan advisers in Tenochtitlan"
+      ],
+      "explanation": "Among their friends the Mexica bought off rivals, paid losers generously and sometimes let local people have their way, as with the restored Chalca dynasties. Their aim inside the valley was stability.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-tizoc",
+      "prompt": "How did the annals remember Tizoc, who ruled for only about five years after Axayacatl?",
+      "answer": "As a coward, despite near-constant warfare",
+      "distractors": [
+        "As the alliance's greatest conqueror",
+        "As a poet-king and lawgiver",
+        "As the builder of the great dike"
+      ],
+      "explanation": "Townsend thinks he never had enough support among the royal clan. People said openly that a rival faction had probably poisoned him.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-growth-axayacatl"
+    },
+    {
+      "id": "triple-alliance-tizoc-death",
+      "prompt": "How was Tizoc widely believed to have died, around 1486?",
+      "answer": "Poisoned by an enemy faction",
+      "distractors": [
+        "Killed in battle by the Tarascans",
+        "Drowned in a flood",
+        "Killed in a revolt in Tlatelolco"
+      ],
+      "explanation": "The sources give his reign as four, five or six years. His brother Ahuitzotl succeeded him.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-cihuacoatl-succession",
+      "prompt": "When Tlacaelel died during Ahuitzotl's reign, what happened to his office as the king's second-in-command?",
+      "answer": "It passed to one of his sons",
+      "distractors": [
+        "It was abolished by Ahuitzotl",
+        "It went to Ahuitzotl's brother",
+        "It went to the king of Texcoco"
+      ],
+      "explanation": "The council of royal kinsmen kept meeting without a break, a sign that Mexica government no longer depended on one man.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-ahuitzotl-death",
+      "prompt": "What story was later told of how Ahuitzotl died in 1502?",
+      "answer": "He struck his head on a doorway lintel",
+      "distractors": [
+        "He fell from the steps of the Templo Mayor",
+        "He was killed by a Tarascan arrow",
+        "He was trampled during a festival dance"
+      ],
+      "explanation": "Gillingham finds the story suspicious: Ahuitzotl was blamed for a failure of the city's water system that caused a catastrophic flood, reason enough for a discreet murder. Other accounts link his death to a head injury suffered in that flood.",
+      "book": "gillingham",
+      "chapter": 1,
+      "feature": "p3-acuecuexcatl-flood"
+    },
+    {
+      "id": "triple-alliance-moctezuma-ii-image",
+      "prompt": "How do early Nahuatl sources portray Moctezuma II, elected in 1502, compared with his later image as fearful and weak?",
+      "answer": "As a tough, charismatic ruler with firm aims",
+      "distractors": [
+        "As a mystic obsessed with omens and signs",
+        "As a scholar who disliked war and display",
+        "As a figurehead controlled by his royal council"
+      ],
+      "explanation": "Townsend notes that the image of a timid, foolish Moctezuma was concocted late in the sixteenth century. The royal clan elected him overwhelmingly as a young and charismatic leader.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true,
+      "feature": "p3-growth-moctezuma-ii"
+    },
+    {
+      "id": "triple-alliance-moctezuma-ii-state",
+      "prompt": "What was Moctezuma II's political aim, as Townsend describes it?",
+      "answer": "To build a true state with more direct control",
+      "distractors": [
+        "To give Texcoco back an equal partnership",
+        "To hand power back to local kings",
+        "To end the sacrifice of captives"
+      ],
+      "explanation": "With the valley quiet, he set out to tighten the hold over the several hundred altepetl beyond it, which had mostly been left alone as long as they paid.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true,
+      "feature": "p3-growth-moctezuma-ii"
+    },
+    {
+      "id": "triple-alliance-provinces",
+      "prompt": "How many administrative provinces does Townsend say Moctezuma II first set up, each with its own officials?",
+      "answer": "Thirty-eight, later fifty-five",
+      "distractors": [
+        "Twelve, later twenty",
+        "Four, one per quarter",
+        "Ninety, later a hundred"
+      ],
+      "explanation": "Representatives of his government lived in each, with garrisons at key points and a recorded chain of command. Other scholars count thirty-eight tribute provinces in the Codex Mendoza, built up over several reigns, plus about twenty strategic provinces.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-growth-moctezuma-ii"
+    },
+    {
+      "id": "triple-alliance-provincial-officials",
+      "prompt": "Besides collecting tribute, what did Moctezuma II's officials in the provinces do?",
+      "answer": "Judged land disputes and backed merchants",
+      "distractors": [
+        "Taught Nahuatl in the local schools",
+        "Ran the local temples' sacrifices",
+        "Collected boys to serve in the capital's army"
+      ],
+      "explanation": "Local rulers still shared out land among their own people, but disputes, especially between altepetl, went to Tenochca judges. Families were still resentful of some decisions long after the conquest.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-toluca-wards",
+      "prompt": "What evidence from a town in the Toluca valley does Townsend cite for Moctezuma II's tighter rule?",
+      "answer": "Wards named for temple lords, merchants and Mexica",
+      "distractors": [
+        "A fortress wall built around the whole town",
+        "A stone listing every household's tribute",
+        "A school where children learned Nahuatl"
+      ],
+      "explanation": "Mexica representatives lived there in neighbourhoods called \"Place of the Temple Lords\", \"Place of the Merchants\", \"Place of the Rulers\" and \"Place of the Mexica\". Apparent descendants of the settlers still lived there in the seventeenth century.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-toluca-valley"
+    },
+    {
+      "id": "triple-alliance-countryside",
+      "prompt": "What has archaeology shown about life in the countryside outside the basin under the alliance?",
+      "answer": "Most people went on prospering",
+      "distractors": [
+        "Villages were emptied by tribute",
+        "Markets were banned outside the capital",
+        "Towns were rebuilt on a Mexica plan"
+      ],
+      "explanation": "The alliance encouraged trade between regions, and local markets sold goods such as copper needles, salt and small bronze bells. Townsend cites the archaeologist Michael Smith's work on ordinary villages.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-scouts",
+      "prompt": "Besides trading, what did Moctezuma II send merchants to do?",
+      "answer": "Report on lands not yet conquered",
+      "distractors": [
+        "Collect tribute in the far provinces",
+        "Judge disputes between altepetl",
+        "Carry his orders to the garrisons"
+      ],
+      "explanation": "They recorded the business done and the resources available in independent regions. Merchants depended on Mexica backing, since far from home they were at the mercy of local people.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-merchant-schooling",
+      "prompt": "How were the sons of merchant families in Tenochtitlan educated?",
+      "answer": "In their own group, for long journeys",
+      "distractors": [
+        "In the calmecac, alongside the future priests",
+        "As warriors, like all other boys",
+        "As pages and runners at the tlatoani's court"
+      ],
+      "explanation": "Merchants formed a tight-knit group of their own and prepared their children for long treks across unknown country. Like priests' sons, they were spared ordinary warrior training.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-noble-growth",
+      "prompt": "What did Moctezuma I conclude about his many children, saying that not all of them would rule?",
+      "answer": "They should support themselves as elite artisans",
+      "distractors": [
+        "They should all train for the priesthood",
+        "They should settle as lords in new conquests",
+        "They should be married into Tlaxcalan houses"
+      ],
+      "explanation": "Captive women meant more children for the nobility, more than commoners' tribute could support. Moctezuma's sons were to become lapidaries, sculptors and scribes.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-male-line",
+      "prompt": "With noble families multiplying, how did the Mexica nobility limit who counted as a noble?",
+      "answer": "Status had to pass through the father's line",
+      "distractors": [
+        "Only first wives' children were nobles",
+        "Each noble could take only four wives",
+        "Noble titles had to be bought from the tlatoani"
+      ],
+      "explanation": "An old woman of Texcoco remembered countless noble houses in her girlhood. Insisting on descent through the male line roughly halved the number of claimants.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-sacrifice-scale",
+      "prompt": "Why, according to Townsend, did Moctezuma II no longer go to war in person?",
+      "answer": "Ceremonies took up too much of his time",
+      "distractors": [
+        "An old wound had left him lame",
+        "His royal council forbade it after about 1515",
+        "He feared being captured in battle"
+      ],
+      "explanation": "By the end of his reign so many people were sacrificed each month that many priests worked full time at it, and the king took part at key moments in many of the monthly ceremonies.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-skull-racks",
+      "prompt": "What did Tenochtitlan's priests do with the skulls of sacrificed victims?",
+      "answer": "Plastered them into great skull racks",
+      "distractors": [
+        "Ground them into lime for plaster",
+        "Returned them to the victims' home towns",
+        "Set them into the causeway walls"
+      ],
+      "explanation": "These were the tzompantli. Townsend notes the discovery in Mexico City of the largest skull rack ever found, with two skull towers; it probably took decades to fill.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-templo-mayor"
+    },
+    {
+      "id": "triple-alliance-watchers",
+      "prompt": "What did the Mexica do with men seized from peoples at the edge of the empire whom they wanted to bring into it?",
+      "answer": "Made them watch sacrifices secretly, then freed them",
+      "distractors": [
+        "Married them to noblewomen of Tenochtitlan as hostages",
+        "Trained them as merchants and spies for later campaigns",
+        "Sacrificed them before their own envoys"
+      ],
+      "explanation": "The men carried home word of what awaited those who resisted. Townsend sees this as evidence that some of the elite took a cynical view of sacrifice as a tool of terror.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-gladiatorial",
+      "prompt": "In which monthly festival were captured warriors made to fight for their lives before being killed anyway, a ceremony Moctezuma II liked to show to foreign visitors?",
+      "answer": "Tlacaxipehualiztli",
+      "distractors": [
+        "Toxcatl",
+        "Panquetzaliztli",
+        "Ochpaniztli"
+      ],
+      "explanation": "Townsend spells the month Tlacaxipeualtli. The victim was tied to a round stone and given mock weapons against fully armed Mexica warriors.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-schools",
+      "prompt": "Who attended Tenochtitlan's temple-run schools by Moctezuma II's time?",
+      "answer": "Almost all children, girls and boys alike",
+      "distractors": [
+        "Only the sons of noble and merchant families",
+        "Only boys picked out to become priests",
+        "Only the children of merchants"
+      ],
+      "explanation": "Children entered these boarding schools at about thirteen and stayed a few years, spending adolescence away from home, rather like European apprentices.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-girls-lesson",
+      "prompt": "What hard lesson about adult life did teachers press on Mexica girls?",
+      "answer": "They would get little sleep and must not resent it",
+      "distractors": [
+        "They must never speak or sing in public",
+        "They must always obey their mothers-in-law",
+        "They could never inherit land or goods"
+      ],
+      "explanation": "Girls learned prayers, spinning, weaving and embroidery, and their duties as wives and mothers, who would be up in the night with small children and still rise early to haul water and light the fire.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-burden-bearer",
+      "prompt": "What fate could face a Mexica youth who proved unable to fight at all?",
+      "answer": "Life as a burden bearer",
+      "distractors": [
+        "Sacrifice at the next festival",
+        "Exile from the altepetl",
+        "Service as a temple cook"
+      ],
+      "explanation": "By about twenty a young man was expected to take captives on his own or live in shame. One who could not fight might spend his life carrying loads, for instance paddling vats of fresh water around the town.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-quauhpilli",
+      "prompt": "What was a quauhpilli, an \"eagle lord\"?",
+      "answer": "A commoner made noble for valour in war",
+      "distractors": [
+        "A noble by birth of the royal line",
+        "The captain of a merchant caravan",
+        "A judge of the market court"
+      ],
+      "explanation": "Slaves and loot from battle made such a man rich; he could take several wives like a born noble and often held an official post.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-calmecac-punishment",
+      "prompt": "How did calmecac priests punish a student caught drinking?",
+      "answer": "By nearly drowning him in the water",
+      "distractors": [
+        "By sending him to a frontier fort",
+        "By branding him on the forehead",
+        "By shutting him in a dark cell to fast"
+      ],
+      "explanation": "They dragged him through the water by the hair and kicked him until he reached the shore half dead. Parents who feared their son could not swim might bribe the priests with a turkey.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-calmecac-learning",
+      "prompt": "What did students at the calmecac, the priests' school, learn more of than other boys?",
+      "answer": "The calendar and the pictographic writing",
+      "distractors": [
+        "Long-distance trade and accounting",
+        "Feather-working and goldsmithing",
+        "Hunting and the use of the spear-thrower"
+      ],
+      "explanation": "Priests had to keep the ritual calendar and read and paint the books. Ordinary boys learned a craft at home and trained as warriors from about thirteen.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-jade-doll-1498",
+      "prompt": "In 1498 Nezahualpilli of Texcoco had his Mexica wife, a daughter of Axayacatl, put to death. On what charge?",
+      "answer": "Adultery",
+      "distractors": [
+        "Treason with Tlaxcala",
+        "Witchcraft",
+        "Poisoning a rival wife"
+      ],
+      "explanation": "Townsend doubts that the charge settles anything: rivals at court wanted another woman as principal wife, and Ahuitzotl, who had never forgiven Axayacatl's election, now ruled in Tenochtitlan. Daughters of leading families were brought to watch, as a lesson in obedience.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-texcoco"
+    },
+    {
+      "id": "triple-alliance-bancroft",
+      "prompt": "In which Nahuatl collection of formal speeches, written down in Texcoco in the 1570s, does an old woman recall the executions of 1498?",
+      "answer": "The Bancroft Dialogues",
+      "distractors": [
+        "The Annals of Tlatelolco",
+        "The Codex Aubin",
+        "The Codex Mendoza"
+      ],
+      "explanation": "She remembered that people came from all around to watch, even enemies from Tlaxcala, Huexotzinco and Atlixco, and that Nezahualpilli then gave a feast greater than any the Mexica had held.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-huexotzincatzin",
+      "prompt": "Why was Huexotzincatzin, Nezahualpilli's eldest son by a favoured wife, strangled on Moctezuma II's insistence?",
+      "answer": "For composing songs to his father's woman",
+      "distractors": [
+        "For plotting with the lords of Tlaxcala",
+        "For losing a battle at Atlixco",
+        "For refusing to send tribute to Tenochtitlan"
+      ],
+      "explanation": "His songs with the poet known as the Lady of Tula gave Moctezuma a pretext. Moctezuma wanted his own nephew Cacama as Texcoco's heir, and argued that there could be no order if nobles flouted the law.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true,
+      "feature": "p3-texcoco"
+    },
+    {
+      "id": "triple-alliance-lady-of-tula",
+      "prompt": "What made the woman remembered only as the \"Lady of Tula\", in Nezahualpilli's household, famous?",
+      "answer": "Her skill at composing poems as songs",
+      "distractors": [
+        "Her descent from the ancient Toltec kings",
+        "Her beauty, unmatched in Texcoco",
+        "Her command of Texcoco's armies"
+      ],
+      "explanation": "She was a merchant's daughter, not a noble, so the bards did not record her name. Women poets and singers were rare but not unknown; she almost certainly died along with Huexotzincatzin.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-nezahualpilli-death",
+      "prompt": "About when did Nezahualpilli of Texcoco die, reopening the fight over his succession?",
+      "answer": "About 1515",
+      "distractors": [
+        "About 1498",
+        "About 1502",
+        "About 1520"
+      ],
+      "explanation": "Some of Huexotzincatzin's younger brothers pressed their claims and had to be bought off with a large share of the kingdom, leaving Texcoco divided on the eve of the Spanish arrival.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-texcoco"
+    },
+    {
+      "id": "triple-alliance-huexotzinco-refugees",
+      "prompt": "In the 1510s Moctezuma II had to take in many refugees from which altepetl, after it lost a war against Tlaxcala that he had incited?",
+      "answer": "Huexotzinco",
+      "distractors": [
+        "Tepeaca",
+        "Chalco",
+        "Cuauhtinchan"
+      ],
+      "explanation": "Huexotzinco, across the volcanoes from the Valley of Mexico, had long been a Flower War enemy of the Mexica and a rival of Tlaxcala. The war came while Moctezuma was also busy with the disputed succession in Texcoco after about 1515.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-huexotzinco"
+    },
+    {
+      "id": "triple-alliance-1518-observers",
+      "prompt": "How did the observers whom Moctezuma II sent to the coast record what they saw of the strangers and their great ships?",
+      "answer": "In painted glyphs",
+      "distractors": [
+        "In a long song learned by heart",
+        "In knotted and coloured cords",
+        "In notches cut on wooden tallies"
+      ],
+      "explanation": "In 1518 he sent them to watch newcomers who had appeared off the Maya coast. From hiding they noted the men, their metal armour and their ships driven by cloth hung from poles, then hurried back to the capital.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-banderas-1518"
+    },
+    {
+      "id": "triple-alliance-twin-temples",
+      "prompt": "To which two gods were the twin temples atop Tenochtitlan's great pyramid, the Templo Mayor, dedicated?",
+      "answer": "Huitzilopochtli and Tlaloc",
+      "distractors": [
+        "Quetzalcoatl and Tezcatlipoca",
+        "Tlaloc and Quetzalcoatl",
+        "Huitzilopochtli and Cihuacoatl"
+      ],
+      "explanation": "Huitzilopochtli was the Mexica's own protector god, whose relics they had carried from Aztlan; Tlaloc was the rain god. Axayacatl's palace stood directly behind the two temples.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true,
+      "feature": "p3-templo-mayor"
+    },
+    {
+      "id": "triple-alliance-temple-start",
+      "prompt": "Which tlatoani began turning the simple shrine at the centre of the island into an ornate temple on a broad stone platform?",
+      "answer": "Itzcoatl",
+      "distractors": [
+        "Axayacatl",
+        "Ahuitzotl",
+        "Moctezuma II"
+      ],
+      "explanation": "Later kings added building stage after stage, each grander, by encasing the older pyramid. The city's builders, paid by the tlatoani, never rested.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-templo-mayor"
+    },
+    {
+      "id": "triple-alliance-flood-1449",
+      "prompt": "What happened to Tenochtitlan's first aqueduct in 1449, just before the great famine?",
+      "answer": "A flood brought it down",
+      "distractors": [
+        "An earthquake cracked it",
+        "Tepanec raiders cut it",
+        "Ash from Popocatépetl choked it"
+      ],
+      "explanation": "Flooding was a constant danger on the lake. After the flood of 1449 Moctezuma I had the great dike of Nezahualcoyotl built to hold back the rising eastern waters.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-dike-nezahualcoyotl"
+    },
+    {
+      "id": "triple-alliance-two-troughs",
+      "prompt": "Why was Tenochtitlan's rebuilt aqueduct given two water channels?",
+      "answer": "So one could be cleaned while the other flowed",
+      "distractors": [
+        "One for the palace, one for commoners",
+        "One fresh, one salt for the tanners",
+        "One to bring in water, one to drain off floods"
+      ],
+      "explanation": "The aqueduct brought spring water from Chapultepec along a causeway to the palaces. Townsend dates the higher two-trough rebuilding to Axayacatl's reign; Durán and others place it about 1466 under Moctezuma I.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-chapultepec-aqueduct"
+    },
+    {
+      "id": "triple-alliance-aqueduct-source",
+      "prompt": "Where did the aqueduct that fed Axayacatl's palace get its water?",
+      "answer": "From a hill on the western shore",
+      "distractors": [
+        "From springs in Texcoco to the east",
+        "From snowmelt on Popocatépetl",
+        "From the river at Cuauhtitlan"
+      ],
+      "explanation": "The springs of Chapultepec fed a channel that crossed to the island on a causeway, part of a system of dikes, sluices, causeways and aqueducts that let a large city live in a lake.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-chapultepec-aqueduct"
+    },
+    {
+      "id": "triple-alliance-song-theme",
+      "prompt": "Which theme runs through many of the Nahua song-poems that Townsend quotes?",
+      "answer": "How brief and fragile earthly joys are",
+      "distractors": [
+        "The rewards that await in the afterlife",
+        "The glory of farming the land",
+        "The love of a single creator god"
+      ],
+      "explanation": "\"We are not born twice,\" one song laments; flowers that fade are a favourite image. Performers reworked old songs and answered one another, and Townsend argues the poets of Moctezuma II's day experimented freely.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-cantares",
+      "prompt": "In which collection, written down in the 1560s at the prompting of the friar Bernardino de Sahagún, do many Nahua song lyrics survive?",
+      "answer": "The Cantares Mexicanos",
+      "distractors": [
+        "The Florentine Codex",
+        "The Codex Mendoza",
+        "The Annals of Cuauhtitlan"
+      ],
+      "explanation": "Sahagún probably wanted the songs written down so that missionaries could study them and undermine the old religion, but Townsend finds in them a wider range of old Nahuatl forms than in any other surviving text.",
+      "book": "townsend",
+      "chapter": 10
+    },
+    {
+      "id": "triple-alliance-songs-recycled",
+      "prompt": "Why do a few Nahua song-poems written down in the sixteenth century mention God, the Virgin Mary or a Spaniard, according to Townsend?",
+      "answer": "Old songs were reused with new names put in",
+      "distractors": [
+        "The friars rewrote them all as Christian hymns",
+        "Sahagún inserted the names himself",
+        "They were translated from Spanish verse"
+      ],
+      "explanation": "Chimalpahin explains that a familiar song was revived with new names when its theme fitted a new event. Townsend therefore rejects the view that the songs show deep Christian influence.",
+      "book": "townsend",
+      "chapter": 10
+    },
+    {
+      "id": "triple-alliance-black-and-red",
+      "prompt": "What did the Nahuatl phrase in tlilli in tlapalli, \"the black and the red\", stand for?",
+      "answer": "Painted books and writing",
+      "distractors": [
+        "Blood and ash from sacrifice",
+        "Night and day",
+        "War and peace"
+      ],
+      "explanation": "The scribes' texts were folded like accordions or rolled and stored in wooden bins and reed chests near the palace.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-business-records",
+      "prompt": "What were most of the painted documents stored near the palaces of Tenochtitlan?",
+      "answer": "Records of tribute, lineages and boundaries",
+      "distractors": [
+        "Histories painted for public performance by bards",
+        "Ritual almanacs used by the temple priests",
+        "Songs to be sung at royal feasts"
+      ],
+      "explanation": "A few were history timelines that performers used to remember their stories, but most were the working records of government: boundary decisions, chains of authority, noble descent and tribute due.",
+      "book": "townsend",
+      "chapter": 3
+    },
+    {
+      "id": "triple-alliance-townsend-method",
+      "prompt": "For the century before 1519, which sources does Townsend deliberately leave out of her narrative?",
+      "answer": "Accounts written by Spaniards",
+      "distractors": [
+        "Nahuatl annals written by Indigenous authors",
+        "The findings of archaeologists",
+        "Accounts written in Texcoco or Chalco"
+      ],
+      "explanation": "She argues that Spanish-derived sources bring in a foreign vision, and that the Nahuatl annals written within about eighty years of the conquest agree on the core points; where most of them agree, she treats the event as real. She does quote the friar Durán once, on the Huaxtec war, for violence the annals only imply.",
+      "book": "townsend",
+      "chapter": 10,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-codex-mendoza",
+      "prompt": "What does the second section of the Codex Mendoza, painted in the 1540s or 1550s, show?",
+      "answer": "The tribute due from each conquered region",
+      "distractors": [
+        "The calendar of monthly festivals",
+        "A map of Tenochtitlan's four quarters",
+        "The family tree of Texcoco's kings"
+      ],
+      "explanation": "Its first section is in effect annals, with each king beside the glyphs of the towns he conquered; its third describes categories of people. The tribute pages are the best-known picture of what the alliance collected.",
+      "book": "townsend",
+      "chapter": 10,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-florentine",
+      "prompt": "Which twelve-book encyclopedia of Nahua life did the friar Bernardino de Sahagún compile with Nahua assistants from the 1550s?",
+      "answer": "The Florentine Codex",
+      "distractors": [
+        "The Codex Mendoza",
+        "The Codex Xolotl",
+        "The Codex Telleriano-Remensis"
+      ],
+      "explanation": "Townsend calls it invaluable if used with care: it was shaped by Sahagún's questions and editing, yet it records many details that no European could have thought to ask about.",
+      "book": "townsend",
+      "chapter": 10
+    },
+    {
+      "id": "triple-alliance-two-truths",
+      "prompt": "On whether people of the distant past can be understood, what position does Townsend take?",
+      "answer": "Both very unlike us and much like us",
+      "distractors": [
+        "They are unknowably remote from us",
+        "They thought essentially as we do",
+        "Only their rulers can be known at all"
+      ],
+      "explanation": "She takes both schools of thought to be right and says good history explores the tension. Since readers are used to fearing the Aztecs, she reminds them that the Aztecs loved a good laugh too.",
+      "book": "townsend",
+      "chapter": 10
+    },
+    {
+      "id": "triple-alliance-election",
+      "prompt": "How was a new Mexica tlatoani chosen?",
+      "answer": "By a council of the royal clan",
+      "distractors": [
+        "By the dying king's own decree",
+        "By priests reading the omens",
+        "By the eldest son's automatic right"
+      ],
+      "explanation": "Townsend describes a customary council of the royal family that chose among the eligible princes. Candidates and their backers lobbied hard: Moctezuma I bribed and threatened to secure Axayacatl's election, and the clan expected power to swing between the two family lines.",
+      "book": "townsend",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "triple-alliance-huey-tlatoani",
+      "prompt": "Once his war against Maxtla was won, what title did Itzcoatl implicitly hold as overlord of the other kings of the valley?",
+      "answer": "Huey tlatoani",
+      "distractors": [
+        "Cihuacoatl",
+        "Teuctli",
+        "Tlacateccatl"
+      ],
+      "explanation": "A tlatoani, \"one who speaks\", was the dynastic ruler of any altepetl. Itzcoatl was tlatoani of the Mexica and, with his allies, overlord of the other kings of the valley.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "triple-alliance-rise-flair",
+      "prompt": "To what does Gillingham credit the Mexica's rise from mercenaries to masters of the Valley of Mexico?",
+      "answer": "Skill at dynastic scheming, engineering and war",
+      "distractors": [
+        "A monopoly of the obsidian and salt trades",
+        "Superior farming, writing and astronomy",
+        "Alliances sealed by a shared new religion"
+      ],
+      "explanation": "Dominance of the valley gave them the tax revenues and soldiers of the Nahuatl-speaking peoples around it, which became the raw material for rapid expansion.",
+      "book": "gillingham",
+      "chapter": 0
+    },
+    {
+      "id": "triple-alliance-enveloped",
+      "prompt": "According to Gillingham, which two peoples did the Mexica empire surround but never conquer, thanks to their armies and their mountains?",
+      "answer": "The Purépecha and the Zapotecs",
+      "distractors": [
+        "The Purépecha and the Totonacs",
+        "The Huastecs and the Zapotecs",
+        "The Chalca and the Matlatzinca"
+      ],
+      "explanation": "The Purépecha (Tarascans) of Michoacán crushed the alliance's invasion of 1478–79. In Oaxaca the alliance held the central valley through a garrison, but the Zapotec kingdom of Tehuantepec stayed independent.",
+      "book": "gillingham",
+      "chapter": 1,
+      "core": true,
+      "feature": "p3-tarascan-state"
+    },
+    {
+      "id": "triple-alliance-maya-barrier",
+      "prompt": "According to Gillingham, what marked the limit of Mexica power on the Maya frontier before 1519?",
+      "answer": "Maya garrisons that only merchants could pass",
+      "distractors": [
+        "A treaty dividing the trade routes",
+        "The fevers and floods of the southern lowlands",
+        "Tribute the Maya paid to stay free"
+      ],
+      "explanation": "The Maya, though centuries past their Classic golden age, were still skilled traders and warriors in easily defended forest and highland country. Only the pochteca went beyond their line of forts.",
+      "book": "gillingham",
+      "chapter": 1
+    },
+    {
+      "id": "triple-alliance-mexica-extent",
+      "prompt": "By the early sixteenth century, how far did the Mexica empire reach, according to Gillingham?",
+      "answer": "East to the Gulf, nearly south to Guatemala",
+      "distractors": [
+        "West to the Pacific coast of Jalisco",
+        "North to the deserts of the Great Chichimeca",
+        "South-east through Yucatán to Honduras"
+      ],
+      "explanation": "It was a patchwork of recently conquered and resentful city-states. Ahuitzotl's armies had reached Xoconochco (Soconusco), on the Pacific coast of Chiapas next to modern Guatemala.",
+      "book": "gillingham",
+      "chapter": 1,
+      "feature": "p3-growth-ahuitzotl"
+    },
+    {
+      "id": "triple-alliance-chalco-where",
+      "kind": "where",
+      "prompt": "Where was Chalco, the Nahua confederation that Moctezuma I conquered?",
+      "answer": "Chalco, on the south-eastern shore of the lakes",
+      "explanation": "The Chalca altepetl spread from the shore of Lake Chalco up to the foot of the volcanoes, on the route east out of the basin.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p3-chalco",
+      "tolerance_km": 15
+    },
+    {
+      "id": "triple-alliance-amaquemecan-where",
+      "kind": "where",
+      "prompt": "Where was Amaquemecan (Amecameca), the Chalca altepetl made famous by the singer Quecholcohuatl?",
+      "answer": "Amaquemecan, below Popocatépetl and Iztaccíhuatl, south-east of the lakes",
+      "explanation": "It was one of the four Chalca altepetl, on the road that climbs to the pass between the two volcanoes. Chimalpahin, who told the story of the Chalca Woman's Song, came from a noble family there.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-amaquemecan",
+      "tolerance_km": 15
+    },
+    {
+      "id": "triple-alliance-toluca-where",
+      "kind": "where",
+      "prompt": "Where was the Toluca valley, home of the Matlatzinca, which the alliance conquered in the 1470s?",
+      "answer": "The Toluca valley, just west of the Basin of Mexico",
+      "explanation": "Home to Matlatzinca, Mazahua and Otomí speakers, it was conquered under Axayacatl in the 1470s and carried the frontier west towards the Tarascan kingdom.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-toluca-valley",
+      "tolerance_km": 30
+    },
+    {
+      "id": "triple-alliance-tarascan-defeat-where",
+      "kind": "where",
+      "prompt": "Where did the Purépecha (Tarascans) rout the Triple Alliance's army in 1478–79, its worst defeat?",
+      "answer": "Near Taximaroa (Ciudad Hidalgo), in eastern Michoacán",
+      "explanation": "The battle was fought on the frontier, on the road towards the Tarascan capital at Tzintzuntzan. Afterwards both powers fortified the border with lines of facing garrisons.",
+      "book": "gillingham",
+      "chapter": 1,
+      "feature": "p3-tarascan-defeat",
+      "tolerance_km": 60
+    },
+    {
+      "id": "triple-alliance-guiengola-where",
+      "kind": "where",
+      "prompt": "Where was Tehuantepec, seat of the Isthmus Zapotec kingdom that kept its independence from the Mexica?",
+      "answer": "Tehuantepec, on the Isthmus of Tehuantepec in south-eastern Oaxaca",
+      "explanation": "In the 1490s the Zapotec king Cosijoeza held the mountain fortress of Guiengola above the town against Ahuitzotl's armies; by later tradition a marriage alliance ended the war. Gillingham counts the Zapotecs among the peoples the empire surrounded but did not conquer, though the Valley of Oaxaca itself was garrisoned.",
+      "book": "gillingham",
+      "chapter": 1,
+      "feature": "p3-tehuantepec",
+      "tolerance_km": 75
+    },
+    {
+      "id": "triple-alliance-xoconochco-where",
+      "kind": "where",
+      "prompt": "Where was Xoconochco (Soconusco), the cacao-rich province that was the alliance's most distant conquest?",
+      "answer": "Xoconochco, on the Pacific coast of Chiapas, near Guatemala",
+      "explanation": "Ahuitzotl's armies reached it around 1500, crossing the Isthmus. Gillingham notes that by the sixteenth century the empire stretched nearly as far south as Guatemala.",
+      "book": "gillingham",
+      "chapter": 1,
+      "feature": "p3-xoconochco"
+    },
+    {
+      "id": "triple-alliance-atlixco-where",
+      "kind": "where",
+      "prompt": "Where was Atlixco, the town against which, Gillingham says, the Mexica fought their first major war of the sixteenth century?",
+      "answer": "Atlixco, just beyond Popocatépetl, south-west of Puebla",
+      "explanation": "Its plain, on the far side of the volcano from the Valley of Mexico, was a customary Flower War battlefield. People from Atlixco came, though enemies, to watch the executions at Texcoco in 1498.",
+      "book": "gillingham",
+      "chapter": 1,
+      "feature": "p3-atlixco",
+      "tolerance_km": 15
+    },
+    {
+      "id": "triple-alliance-huexotzinco-where",
+      "kind": "where",
+      "prompt": "Where was Huexotzinco, one of the Nahua altepetl that fought the Mexica in the Flower Wars?",
+      "answer": "Huexotzinco, on the eastern slopes of Iztaccíhuatl, west of Puebla",
+      "explanation": "It lay just across the volcanoes from the Valley of Mexico, north-west of Cholula and south-west of Tlaxcala. In the 1510s it lost a war with Tlaxcala and many of its people fled to Tenochtitlan.",
+      "book": "townsend",
+      "chapter": 3,
+      "feature": "p3-huexotzinco",
+      "tolerance_km": 15
+    }
+  ]
+}

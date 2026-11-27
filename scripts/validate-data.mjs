@@ -17,15 +17,25 @@ const err = (where, msg) => errors.push(`${where}: ${msg}`);
 const warn = (where, msg) => warnings.push(`${where}: ${msg}`);
 
 const eras = JSON.parse(readFileSync('data/eras.json', 'utf8'));
+const books = JSON.parse(readFileSync('data/books.json', 'utf8'));
 const eraIds = new Set();
 for (const era of eras) {
   for (const k of ['id', 'title', 'start', 'end', 'bbox']) if (era[k] === undefined) err(`eras.json ${era.id ?? '?'}`, `missing ${k}`);
+  if (!(era.start < era.end)) err(`eras.json ${era.id}`, 'start must be before end (years BCE are negative)');
+  if (era.reading !== undefined && !(Array.isArray(era.reading) && era.reading.every((r) => books[r.book] && typeof r.chapters === 'string'))) {
+    err(`eras.json ${era.id}`, `"reading" must be a list of { "book": one of ${Object.keys(books).join(', ')}, "chapters": "…" }`);
+  }
   if (eraIds.has(era.id)) err('eras.json', `duplicate era id ${era.id}`);
   eraIds.add(era.id);
   if (era.file && !readdirSync('data/eras').includes(era.file)) err(`eras.json ${era.id}`, `file ${era.file} not found in data/eras/`);
 }
 
-const yearOf = (d) => (d ? Number(d.split('-')[0]) : null);
+const yearOf = (d) => (d ? Number(/^-?\d+/.exec(d)?.[0]) : null);
+/** A date string as a comparable number (years BCE are negative, so strings will not do). */
+const dateKey = (d) => {
+  const [, y, m = '1', day = '1'] = /^(-?\d+)(?:-(\d+)(?:-(\d+))?)?$/.exec(d) ?? [];
+  return Number(y) + (Number(m) - 1) / 12 + (Number(day) - 1) / 372;
+};
 const ids = new Map();
 const allFeatures = [];
 
@@ -59,7 +69,7 @@ for (const file of readdirSync('data/eras').filter((f) => f.endsWith('.geojson')
     if (p.confidence && !CONFIDENCE.includes(p.confidence)) err(where, `confidence "${p.confidence}" must be one of ${CONFIDENCE.join(', ')}`);
     if (!p.date && !p.start) err(where, 'needs "date" or "start"');
     for (const k of ['date', 'start', 'end']) if (p[k] && !DATE.test(p[k])) err(where, `${k} "${p[k]}" must look like 1519, 1519-11 or 1519-11-08`);
-    if (p.start && p.end && p.end < p.start && yearOf(p.end) <= yearOf(p.start)) err(where, `end ${p.end} is before start ${p.start}`);
+    if (p.start && p.end && DATE.test(p.start) && DATE.test(p.end) && dateKey(p.end) < dateKey(p.start)) err(where, `end ${p.end} is before start ${p.start}`);
     if (era) {
       const y = yearOf(p.date ?? p.start);
       if (y !== null && (y < era.start - 1 || y > era.end + 1)) warn(where, `date ${p.date ?? p.start} falls outside the era (${era.start}–${era.end})`);
@@ -101,10 +111,9 @@ for (const { f, where } of allFeatures) {
 // The flashcards study every card; each quiz draws a sample of them.
 const QUIZ_LENGTH = 10;
 const CARD_KEYS = {
-  fact: ['id', 'kind', 'prompt', 'answer', 'distractors', 'explanation', 'chapter', 'feature', 'core'],
-  where: ['id', 'kind', 'prompt', 'answer', 'explanation', 'chapter', 'feature', 'core', 'tolerance_km'],
+  fact: ['id', 'kind', 'prompt', 'answer', 'distractors', 'explanation', 'book', 'chapter', 'feature', 'core'],
+  where: ['id', 'kind', 'prompt', 'answer', 'explanation', 'book', 'chapter', 'feature', 'core', 'tolerance_km'],
 };
-const LAST_CHAPTER = 22; // 0 is the Introduction, 22 the Epilogue
 const featureById = new Map(allFeatures.map(({ f }) => [f.properties?.id, f]));
 const cardIds = new Set();
 let cardCount = 0;
@@ -146,7 +155,9 @@ for (const era of eras.filter((e) => e.file)) {
     }
     if (/click the map/i.test(c.prompt ?? '')) err(where, 'the prompt should not say "click the map"; the quiz says it');
     if (typeof c.answer === 'string' && c.answer.length > 120) warn(where, 'answer is long for a flashcard');
-    if (c.chapter !== undefined && !(Number.isInteger(c.chapter) && c.chapter >= 0 && c.chapter <= LAST_CHAPTER)) err(where, `"chapter" must be a whole number from 0 (Introduction) to ${LAST_CHAPTER} (Epilogue)`);
+    const book = books[c.book ?? 'gillingham'];
+    if (!book) err(where, `book "${c.book}" must be one of ${Object.keys(books).join(', ')} (data/books.json)`);
+    else if (c.chapter !== undefined && !(Number.isInteger(c.chapter) && c.chapter >= 0 && c.chapter <= book.lastChapter)) err(where, `"chapter" must be a whole number from 0 to ${book.lastChapter} for ${book.short}`);
     if (c.core !== undefined && typeof c.core !== 'boolean') err(where, '"core" must be true or false');
     const f = c.feature === undefined ? undefined : featureById.get(c.feature);
     if (kind === 'where' && c.feature === undefined) err(where, 'a map card needs a "feature"');

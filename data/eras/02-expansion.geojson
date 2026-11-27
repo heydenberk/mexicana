@@ -1826,6 +1826,200 @@
         ]
       },
       "geometry": {"type":"Point","coordinates":[-96.1384,19.2003]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "expansion",
+        "id": "e2-cuauhtinchan",
+        "title": "Cuauhtinchan: don Alonso Chimalpopoca and the Historia Tolteca-Chichimeca",
+        "label": "Cuauhtinchan",
+        "start": "1546",
+        "end": "1560",
+        "type": "political",
+        "description": "Cuauhtinchan, an altepetl south-east of Puebla, was led through the conquest and its aftermath by Chimalpopoca, baptised don Alonso de Castañeda, one of the few Nahuas born before 1519 who left a record of his own. In 1546 he took the neighbouring town of Tepeaca to the high court in Mexico City over lands emptied by the epidemic, and, struck by how the court's alphabetic records could read a man's words back exactly, he then had the young men of his family write down his people's history in Nahuatl, alongside painted maps and glyphs. The result, the Historia Tolteca-Chichimeca, is among the earliest and finest of the Nahuatl annals.",
+        "confidence": "precise",
+        "note": "Marked at the modern town of Cuautinchán, Puebla. The manuscript is usually dated to the late 1540s and 1550s; Townsend (ch. 6) has don Alonso begin it after the lawsuit of 1546. The original is in the Bibliothèque nationale de France, Paris.",
+        "modern_place": "Cuautinchán, Puebla",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 6."
+          },
+          {
+            "citation": "Camilla Townsend, Annals of Native America: How the Nahuas of Colonial Mexico Kept Their History Alive (Oxford University Press, 2016)."
+          },
+          {
+            "citation": "Dana Leibsohn, Script and Glyph: Pre-Hispanic History, Colonial Bookmaking and the Historia Tolteca-Chichimeca (Dumbarton Oaks, 2009)."
+          },
+          {
+            "citation": "Paul Kirchhoff, Lina Odena Güemes and Luis Reyes García, eds., Historia tolteca-chichimeca (INAH, 1976)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.0175,18.9575]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "expansion",
+        "id": "e2-amozoc-congregacion",
+        "title": "Amozoc burned out in the congregación",
+        "label": "Amozoc burned",
+        "date": "1559",
+        "type": "political",
+        "description": "Amozoc was a village founded in 1531 on Cuauhtinchan land by nineteen refugee families, Nahua, Otomí and Pinome, who had fled worse conditions elsewhere. When the Franciscans ordered the scattered hamlets of the area gathered into the town of Cuauhtinchan, where they could be taught, taxed and watched more easily, the people of Amozoc refused to leave, and riders sent by the local Franciscan prior set their houses on fire. The burning is a stark example of how the congregación policy was carried out.",
+        "confidence": "approximate",
+        "note": "Marked at the modern town of Amozoc de Mota, Puebla, which may not be on the exact site of the sixteenth-century village. Townsend gives the year as 1559 at the opening of ch. 6 and as 1558 later in the same chapter; her source is the Cuauhtinchan annals published as the Libro de los guardianes y gobernadores de Cuauhtinchan.",
+        "modern_place": "Amozoc de Mota, Puebla, Mexico",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 6."
+          },
+          {
+            "citation": "Camilla Townsend, Annals of Native America: How the Nahuas of Colonial Mexico Kept Their History Alive (Oxford University Press, 2016)."
+          },
+          {
+            "citation": "Constantino Medina Lima, ed., Libro de los guardianes y gobernadores de Cuauhtinchan (1519–1640) (CIESAS, 1995)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.0441,19.0446]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "expansion",
+        "id": "e2-olutla",
+        "title": "Olutla: Malintzin's encomienda",
+        "label": "Olutla",
+        "date": "1524",
+        "type": "political",
+        "description": "On the march to Honduras in 1524 Malintzin, Cortés's interpreter and the mother of his son Martín, married his lieutenant Juan Jaramillo, which gave her the legal standing of a Spanish wife, and received her home village of Olutla, near Coatzacoalcos, as an encomienda. Townsend argues that she bargained for both in return for her indispensable service on the expedition. A few days later she met her own family again, before the column moved on into the Maya lowlands.",
+        "confidence": "approximate",
+        "note": "Marked at the modern town of Oluta, Veracruz. Townsend (ch. 6, after her Malintzin's Choices) takes Olutla to be Malintzin's birthplace; other sources name other villages of the Coatzacoalcos region, such as Painala. The legal papers of the grant were lost on the expedition.",
+        "modern_place": "Oluta, Veracruz, Mexico",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 6."
+          },
+          {
+            "citation": "Camilla Townsend, Malintzin's Choices: An Indian Woman in the Conquest of Mexico (University of New Mexico Press, 2006)."
+          },
+          {
+            "citation": "Bernal Díaz del Castillo, Historia verdadera de la conquista de la Nueva España (written c. 1568; first published 1632)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-94.8958,17.9291]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "expansion",
+        "id": "e2-tlacopan-isabel",
+        "title": "Tlacopan: the encomienda of Isabel Moctezuma",
+        "label": "Tlacopan (Tacuba)",
+        "date": "1526",
+        "type": "political",
+        "description": "Cortés gave Tecuichpotzin, Moctezuma's daughter and Cuauhtémoc's widow, baptised Isabel, the large encomienda of Tlacopan (Tacuba), one of the three cities of the old Triple Alliance and a town where she had maternal kin. The grant was meant to show that the Spaniards recognised the Mexica royal line and that it in turn accepted Spanish rule; it passed with her through marriages to three Spaniards, Alonso de Grado, Pedro Gallego and Juan Cano. She gave much of its income to the Augustinians and freed the Indigenous slaves of her household in her will.",
+        "confidence": "approximate",
+        "note": "Marked at Tacuba, now a district of Mexico City, on the western shore of the former Lake Texcoco. The grant is usually dated 1526, after Cortés's return from Honduras.",
+        "modern_place": "Tacuba, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 6."
+          },
+          {
+            "citation": "Donald E. Chipman, Moctezuma's Children: Aztec Royalty under Spanish Rule, 1520–1700 (University of Texas Press, 2005)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.1871,19.4589]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "expansion",
+        "id": "e2-tribute-riot-1564",
+        "title": "The tribute riot at the tecpan of Mexico Tenochtitlan",
+        "label": "Tribute riot 1564",
+        "date": "1564-07-13",
+        "type": "uprising",
+        "description": "In 1564, pressed by the royal inspector Jerónimo de Valderrama, the viceroy made the Indigenous people of Mexico City, who had until then served with unpaid labour rather than tribute, pay 14,000 pesos a year to the Crown. When the Indigenous governor, don Luis de Santa María Cipac, announced the first payment at the tecpan, the seat of the Indigenous council, a crowd of craftsmen, market people and women attacked the officials until Spaniards drove them off with swords; 46 people were flogged and sold into servitude. The Nahua annals that record it show the Mexica arguing among themselves and with the Spaniards, and the fear the riot left among the Spaniards helps explain the ferocity of the conspiracy trials of 1566–68.",
+        "confidence": "approximate",
+        "note": "Marked in the barrio of San Juan Moyotlan, the ward that gave the Indigenous city government its name (San Juan Tenochtitlan), south-west of the main plaza; the tecpan's exact site in 1564 is uncertain. Townsend (ch. 7) puts the meeting on the Thursday after Monday 10 July, that is 13 July 1564. The main source is the Nahuatl Annals of Juan Bautista.",
+        "modern_place": "Plaza de San Juan, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 7."
+          },
+          {
+            "citation": "Camilla Townsend, Annals of Native America: How the Nahuas of Colonial Mexico Kept Their History Alive (Oxford University Press, 2016)."
+          },
+          {
+            "citation": "Luis Reyes García, ed., ¿Cómo te confundes? ¿Acaso no somos conquistados? Anales de Juan Bautista (CIESAS, 2001)."
+          },
+          {
+            "citation": "Charles Gibson, The Aztecs under Spanish Rule: A History of the Indians of the Valley of Mexico, 1519–1810 (Stanford University Press, 1964)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.1436,19.4301]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "expansion",
+        "id": "e2-amaquemecan",
+        "title": "Amaquemecan, home of Chimalpahin",
+        "label": "Amaquemecan",
+        "start": "1547",
+        "end": "1593",
+        "type": "city",
+        "description": "Amaquemecan (Amecameca), at the foot of the volcanoes, was one of the altepetl of Chalco, conquered by the Mexica in the 1460s. In 1547 its five sub-altepetl, disputing which should supply the ruler, gave their remembered histories one after another before a judge sent by the viceroy, and a young scribe, don Rodrigo de Rosas Huecatzin, wrote the speeches down; that record later reached Chimalpahin, born here in 1579. He left for Mexico City as a boy, but wrote the history of Chalco and its kings from the materials of his home town.",
+        "confidence": "precise",
+        "note": "Marked at the modern town of Amecameca, State of Mexico. Chimalpahin's family belonged to the sub-altepetl of Tzacualtitlan Tenanco; he was born on 26 May 1579 and entered the church of San Antonio Abad in Mexico City in 1593.",
+        "modern_place": "Amecameca, México, Mexico",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 8."
+          },
+          {
+            "citation": "Susan Schroeder, Chimalpahin and the Kingdoms of Chalco (University of Arizona Press, 1991)."
+          },
+          {
+            "citation": "Domingo de San Antón Muñón Chimalpahin Cuauhtlehuanitzin, Las ocho relaciones y el memorial de Colhuacan, ed. Rafael Tena (CONACULTA, 1998)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.7665,19.1249]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "expansion",
+        "id": "e2-nojpeten-1525",
+        "title": "Cortés meets the Itza ruler Kanek' at Nojpetén",
+        "label": "Nojpetén 1525",
+        "date": "1525-03",
+        "type": "political",
+        "description": "On his march to Honduras Cortés reached Lake Petén Itzá and visited the island capital of the Itza, Nojpetén (Tayasal), where the ruler Kanek' received him peacefully. Cortés left behind a lame horse, which the Itza promised to look after; it later died, and a stone image of it was venerated as a god. The Itza kingdom, ruling much of the central Petén, then stayed out of Spanish hands for another 170 years.",
+        "confidence": "precise",
+        "note": "Marked at Flores, Petén, Guatemala, the island town on the site of Nojpetén. Stuart (ch. 12) dates the visit 1524 in the text but 1525 in his timeline; the chronology of the march in Cortés's Fifth Letter, as reconstructed by Jones (1998), puts it in March 1525. Stuart calls the Itza capital Tayasal; most historians reserve that name for the Classic ruins on the peninsula opposite and call the island capital Nojpetén.",
+        "modern_place": "Flores, Petén, Guatemala",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12."
+          },
+          {
+            "citation": "Hernán Cortés, Fifth Letter to Charles V (3 Sept 1526), in Letters from Mexico, trans. and ed. Anthony Pagden (Yale University Press, 1986)."
+          },
+          {
+            "citation": "Grant D. Jones, The Conquest of the Last Maya Kingdom (Stanford University Press, 1998)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.8916,16.9298]}
     }
   ]
 }

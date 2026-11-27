@@ -1,0 +1,1804 @@
+{
+  "era": "postclassic",
+  "cards": [
+    {
+      "id": "postclassic-tonina-last-long-count",
+      "prompt": "Which Maya kingdom erected the last known monument dated in the Long Count?",
+      "answer": "Tonina, in the highlands of Chiapas",
+      "distractors": [
+        "Palenque, on the edge of the Tabasco plain",
+        "Tikal, in the central Petén",
+        "Copán, in western Honduras"
+      ],
+      "explanation": "Tonina outlasted most lowland courts, including its old enemy Palenque. Stuart treats its k'atun-ending monument as close to the \"last breath\" of the Classic period, just as a new order was taking shape at Chichen Itza in the north.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-tonina"
+    },
+    {
+      "id": "postclassic-last-long-count-year",
+      "prompt": "In what year was the last known Maya monument with a Long Count date set up?",
+      "answer": "909",
+      "distractors": [
+        "830",
+        "987",
+        "1050"
+      ],
+      "explanation": "It marked the k'atun ending 10.4.0.0.0, which falls in January 909. The last dated monument of the central lowlands, Xultun Stela 10, is ten years older (899). Stuart takes 909 as the end of the Classic era.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-tonina"
+    },
+    {
+      "id": "postclassic-tonina-after",
+      "prompt": "What happened at Tonina once the Classic order there came to an end?",
+      "answer": "People stayed, but turned away from Classic Maya culture",
+      "distractors": [
+        "The city was abandoned and swallowed by the forest",
+        "Palenque's army sacked it and deported its people",
+        "It became the southern capital of Chichen Itza"
+      ],
+      "explanation": "Inscriptions stopped, the pottery turned toward highland and southern traditions, and many sculptures of kings and captives seem to have been deliberately smashed. Stuart reads this as a drastic rejection of the old order, not a desertion of the valley.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-tonina"
+    },
+    {
+      "id": "postclassic-rome-jerusalem",
+      "prompt": "A Spanish historian wrote in 1601 that the Maya revered two pilgrimage places as Christians revered Rome and Jerusalem. Which two?",
+      "answer": "The temples of Cozumel and the well of Chichen Itza",
+      "distractors": [
+        "The temples of Mayapan and the shrine at Tulum",
+        "The palace of Uxmal and the caves of Loltun",
+        "The island of Tayasal and the lake of Petén"
+      ],
+      "explanation": "Antonio de Herrera added that those who had made the pilgrimage were thought sanctified, and those who could not go sent offerings. The cenote kept drawing pilgrims long after Chichen's political power ended.",
+      "book": "stuart",
+      "chapter": 10,
+      "feature": "p2-cozumel"
+    },
+    {
+      "id": "postclassic-ek-balam-coba",
+      "prompt": "Which two older dynastic centres of northern Yucatán fell silent as Chichen Itza rose?",
+      "answer": "Ek Balam and Coba",
+      "distractors": [
+        "Mayapan and Tulum",
+        "Tayasal and Motul",
+        "Tonina and Palenque"
+      ],
+      "explanation": "An Ek Balam lord, K'inich Junpiktok', even appears in Chichen's own texts as an associate of its leading noble. Uxmal, the great western power, was eclipsed somewhat later.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-chichen-domain"
+    },
+    {
+      "id": "postclassic-old-new-chichen",
+      "prompt": "Archaeologists once split Chichen Itza into a Maya \"Old Chichen\" and a later Toltec \"New Chichen\". What has newer dating shown?",
+      "answer": "The two were largely in use at the same time",
+      "distractors": [
+        "The \"Toltec\" buildings were the older of the two",
+        "The Maya buildings were deserted two centuries earlier",
+        "The \"Toltec\" buildings were added after 1300"
+      ],
+      "explanation": "The model, championed by Alfred Tozzer, rested partly on Cehpech and Sotuta pottery being successive phases; the two wares turn out to overlap. The dated Puuc-style shrines (the later 800s) are earlier, but most of the site was in use concurrently between about 900 and 1100.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-chichen-itza"
+    },
+    {
+      "id": "postclassic-chichen-compressed",
+      "prompt": "Over roughly how long was almost all of Chichen Itza's visible architecture built?",
+      "answer": "About 250 to 300 years",
+      "distractors": [
+        "About 50 to 60 years",
+        "About 600 to 700 years",
+        "About 1,000 years or more"
+      ],
+      "explanation": "Stuart gives 250 years in one place and 300 in another, with nearly everything built before 1100; he puts the city's whole career at 800–1200 at most, far shorter than that of Tikal or Copán. The compression is part of why its chronology is so hard to untangle.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-chichen-itza"
+    },
+    {
+      "id": "postclassic-osario-998",
+      "prompt": "The last dated inscription at Chichen Itza, on the Osario temple, corresponds to which year?",
+      "answer": "998",
+      "distractors": [
+        "869",
+        "1124",
+        "1227"
+      ],
+      "explanation": "The date falls well into the period of intense \"Mexican\" presence at the city. The Osario resembles the great Temple of K'uk'ulkan but looks a little later in style, which helps Stuart order the major buildings.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-chichen-itza"
+    },
+    {
+      "id": "postclassic-warrior-labels",
+      "prompt": "What is unusual about the hieroglyphic name labels beside the foreign-looking warriors carved at Chichen Itza?",
+      "answer": "They use a non-Maya script, like later Aztec writing",
+      "distractors": [
+        "They are the last texts in Classic Maya glyphs",
+        "They give each warrior's death as a Long Count date",
+        "They are painted in a Chontal Maya alphabet"
+      ],
+      "explanation": "The warriors carry atlatls and foreign regalia on the Great Ballcourt and the Temple of the Warriors. Their script, like the new imagery, may have its roots in central Mexico or the Gulf Coast, and their names clearly mattered.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "postclassic-great-ballcourt",
+      "prompt": "Chichen Itza's Great Ballcourt is the largest in Mesoamerica. What does Stuart suspect it was mainly used for?",
+      "answer": "Gladiatorial shows and executions",
+      "distractors": [
+        "Watching the sun at the solstices",
+        "Markets and the delivery of tribute",
+        "Crowning the lords of the Itza"
+      ],
+      "explanation": "Its vast scale and the skull-rack platform beside it suggest a \"symbolic ballcourt\", a stage for gladiatorial performance and the killing of prisoners. Stuart reads it as a monument to the violent politics in which the new order was forged.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-chichen-itza"
+    },
+    {
+      "id": "postclassic-tzompantli",
+      "prompt": "Beside Chichen Itza's Great Ballcourt stands a platform carved with skulls on poles. What did it probably support?",
+      "answer": "A rack showing the skulls of executed prisoners",
+      "distractors": [
+        "A shrine for the bones of the city's founders",
+        "An altar for the k'atun-ending stones",
+        "A stand for the ballgame's great drums"
+      ],
+      "explanation": "The Aztecs later called such a rack a tzompantli. At Chichen it belonged to the same display of military might as the warrior sculptures nearby.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "postclassic-kukulkan-quetzalcoatl",
+      "prompt": "What was the Maya name of the Feathered Serpent honoured by Chichen Itza's great pyramid?",
+      "answer": "K'uk'ulkan",
+      "distractors": [
+        "Itzamna",
+        "K'awil",
+        "Chahk"
+      ],
+      "explanation": "Central Mexicans called the same being Quetzalcoatl. The pyramid's stair balustrades and temple columns are carved as descending feathered serpents; Stuart sees the cult as an old Teotihuacan symbol, related to the Maya Water Serpent, revived after 900 under a new military regime.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-chichen-itza"
+    },
+    {
+      "id": "postclassic-castillo-name",
+      "prompt": "Why is the great pyramid of Chichen Itza also called El Castillo, \"the Castle\"?",
+      "answer": "Spanish soldiers used it as a lookout and fortress",
+      "distractors": [
+        "Cortés named it on his march to Honduras",
+        "It held a prison in colonial times",
+        "Battlements once crowned its nine terraces"
+      ],
+      "explanation": "The city was already in ruins, a place of legend, when the Spaniards arrived. Diego de Landa visited its overgrown buildings in the mid-1500s and still heard the pyramid called the Temple of K'uk'ulkan.",
+      "book": "stuart",
+      "chapter": 10,
+      "feature": "p2-chichen-itza"
+    },
+    {
+      "id": "postclassic-not-toltec",
+      "prompt": "Why does Stuart hesitate to call the foreign-styled newcomers at Chichen Itza \"Toltecs\"?",
+      "answer": "Some \"Toltec\" art at Chichen may be older than Tula's",
+      "distractors": [
+        "No warrior imagery of any kind has been found at Tula",
+        "Tula shows no feathered serpents at all",
+        "Tula was founded only after Chichen fell"
+      ],
+      "explanation": "The two cities share colonnaded halls, warrior columns and feathered serpents, so Tula was long taken for the newcomers' homeland. Stuart notes that influence may have run the other way, from the Maya region to highland Mexico.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-twin-tollans"
+    },
+    {
+      "id": "postclassic-gulf-coast-origin",
+      "prompt": "Following Simon Martin, where does Stuart suggest the foreign lords at Chichen Itza may have come from?",
+      "answer": "The Gulf Coast lowlands of Tabasco and Veracruz",
+      "distractors": [
+        "The lake country of Michoacán",
+        "The Pacific coast of Guatemala",
+        "The valley of Oaxaca, around Monte Albán"
+      ],
+      "explanation": "This western edge of the Maya world was among the first regions to fall into instability, and its people may be linked to the foreign-styled lords seen in the late Petén after 830. On this view the newcomers were not so far removed from Maya culture. Older accounts looked instead to Tula, in the central highlands.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-chontal-lowlands"
+    },
+    {
+      "id": "postclassic-putun-chontal",
+      "prompt": "Eric Thompson's \"Putun Maya\", coastal traders and later power brokers, are usually equated with speakers of which Mayan language?",
+      "answer": "Chontal",
+      "distractors": [
+        "K'iche'",
+        "Yucatec",
+        "Tzotzil"
+      ],
+      "explanation": "Archaeology and colonial records show them as merchants with connections across Mesoamerica by the end of the Classic. Stuart calls the label problematic today but thinks the idea behind it still helps explain the foreign presence in the north.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-chontal-lowlands"
+    },
+    {
+      "id": "postclassic-conquest-state",
+      "prompt": "How does Stuart characterise Chichen Itza at its height in the tenth and eleventh centuries?",
+      "answer": "A centralised conquest state ruling much of Yucatán",
+      "distractors": [
+        "A shrine town of pilgrims with no army of its own",
+        "A small dependency of the kings of Uxmal",
+        "A trading colony founded from Teotihuacan"
+      ],
+      "explanation": "Its art is crowded with warriors and captives, and Stuart calls it an imperial capital. He also calls it a radical experiment, built to express a new ideology of warfare, sacrifice and sacred water.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-chichen-domain"
+    },
+    {
+      "id": "postclassic-new-teotihuacan",
+      "prompt": "What does Stuart suggest Chichen Itza's builders may have consciously been trying to create?",
+      "answer": "A new Teotihuacan",
+      "distractors": [
+        "A northern copy of Tikal's royal acropolis",
+        "A Maya rival to the power of Tenochtitlan",
+        "A fortress against invaders from Tula"
+      ],
+      "explanation": "After the Classic courts collapsed, the Maya world needed a new centre of religious and political authority. Chichen's \"Lord of Fire\" title and much of its symbolism were tied to Teotihuacan's legacy. On this view Chichen was less a foreign novelty than the re-creation of an older tradition of militarism and religion.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-chichen-itza"
+    },
+    {
+      "id": "postclassic-tollan-meaning",
+      "prompt": "What does Tollan, the Nahuatl name for an idealised city of origin and authority, mean?",
+      "answer": "Place of reeds (or bulrushes)",
+      "distractors": [
+        "Place of the white heron",
+        "Place of the smoking hill",
+        "Place of the feathered serpent"
+      ],
+      "explanation": "\"Tula\" is a shortened form. Aztec and later Maya histories cited Tollan as the place where ruling lineages got their authority, and from it comes the word Toltec, \"a person of Tollan\".",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-tula"
+    },
+    {
+      "id": "postclassic-tollans",
+      "prompt": "Besides Tula itself, which central Mexican cities did the Aztecs regard as a Tollan, according to Stuart?",
+      "answer": "Teotihuacan and Cholula",
+      "distractors": [
+        "Tenochtitlan and Texcoco",
+        "Azcapotzalco and Culhuacan",
+        "Monte Albán and Mitla"
+      ],
+      "explanation": "Teotihuacan was probably the \"original\" Tollan; Cholula was another very ancient city, with a pyramid dedicated to Quetzalcoatl. Several scholars think Chichen Itza was conceived as a Tollan in its own day.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-cholula"
+    },
+    {
+      "id": "postclassic-toltec-meaning",
+      "prompt": "In Nahuatl usage, what did the word \"Toltec\" mean?",
+      "answer": "A skilled, cultured person, heir to an old past",
+      "distractors": [
+        "A wandering hunter from the northern deserts",
+        "A merchant licensed for long-distance trade",
+        "A warrior who had taken four captives"
+      ],
+      "explanation": "Literally \"a person of Tollan\", it meant a learned artisan or any civilised person; Townsend notes it covered all the long-settled artisan peoples of central Mexico. Early twentieth-century archaeologists narrowed it to a label for the culture of Tula, a source of lasting confusion.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "postclassic-sun-stone",
+      "prompt": "Stuart traces the form of the Aztec Sun Stone of Tenochtitlan back to what?",
+      "answer": "Solar discs at Chichen Itza, from older Maya models",
+      "distractors": [
+        "Turquoise mosaics traded from the far north",
+        "The round k'atun stones in Mayapan's plaza",
+        "Olmec altars of the southern Gulf Coast"
+      ],
+      "explanation": "Classic Maya motifs such as the solar disc and the sky band passed through Chichen Itza into central Mexican art. Ideas and images, Stuart stresses, moved back and forth across Mesoamerica for centuries.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "postclassic-chichen-end",
+      "prompt": "When did Chichen Itza's domination of Yucatán end, by Stuart's estimate?",
+      "answer": "Around 1100 or 1200, perhaps earlier",
+      "distractors": [
+        "Around 900, with the Classic collapse",
+        "Around 1441, with the fall of Mayapan",
+        "In the 1540s, with the Spanish conquest"
+      ],
+      "explanation": "Its later history is lost, and the chronicles' accounts of it are garbled and contradictory. The city was in ruins when the Spaniards arrived.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-chichen-itza"
+    },
+    {
+      "id": "postclassic-cenote-after",
+      "prompt": "What became of Chichen Itza's great cenote after the city lost its power?",
+      "answer": "It remained a major pilgrimage site",
+      "distractors": [
+        "Mayapan's lords had it filled with rubble",
+        "It dried up in a centuries-long drought",
+        "It became the water supply of a Spanish town"
+      ],
+      "explanation": "Incense burners and other offerings from the Late Postclassic, some probably from after the conquest, lie in its depths. The sacred place outlasted the political orders around it.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-sacred-cenote"
+    },
+    {
+      "id": "postclassic-three-brothers",
+      "prompt": "According to traditions Landa recorded, who founded Chichen Itza?",
+      "answer": "Three brothers who came from the west",
+      "distractors": [
+        "Four lords sent by the king of Tula",
+        "A queen of the Itza who came from the Petén",
+        "Twin gods who rose up out of the cenote"
+      ],
+      "explanation": "Some accounts add that the brothers ruled jointly and later fought one another. The western origin fits the city's \"Mexican\" art, Stuart notes, though the stories are garbled.",
+      "book": "stuart",
+      "chapter": 10,
+      "feature": "p2-chichen-itza"
+    },
+    {
+      "id": "postclassic-chilam-balam",
+      "prompt": "Apart from archaeology, what are the main sources for the history of Yucatán after Chichen Itza's decline?",
+      "answer": "The Books of Chilam Balam",
+      "distractors": [
+        "The Popol Vuh and other K'iche' histories",
+        "The Codex Mendoza's tribute lists",
+        "The carved stelae of Mayapan"
+      ],
+      "explanation": "These Indigenous chronicles, compiled in several versions after the Spanish invasion, centre on the great lineages of Postclassic Yucatán. They give a framework but are inconsistent, sometimes contradictory, and say little about the Classic past.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true
+    },
+    {
+      "id": "postclassic-katun-cycles",
+      "prompt": "Why are the k'atun histories in the Yucatec Maya chronicles hard to use as a timeline?",
+      "answer": "They follow a repeating cycle, not a line",
+      "distractors": [
+        "They count years in a lost Spanish calendar",
+        "They were written in Nahuatl rather than Maya",
+        "They give only the reigns of the Cocom kings"
+      ],
+      "explanation": "The \"Remembrance of the K'atuns\" divides history into twenty-year periods within a repeating cycle of thirteen, so events from different times and places can fall in the same k'atun. Time may be more compressed than it looks.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "postclassic-itza-broken-language",
+      "prompt": "How do the Yucatec chronicles describe the Itza lineage?",
+      "answer": "As foreigners who spoke Maya brokenly",
+      "distractors": [
+        "As the ancient kings of Uxmal",
+        "As Toltec priests sent from Tula",
+        "As the first farmers of Yucatán"
+      ],
+      "explanation": "Many scholars read this as proof that the Itza were \"Toltec\" or Gulf Coast outsiders. Stuart argues they were thoroughly Maya, with roots far to the south.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-itza-move-north"
+    },
+    {
+      "id": "postclassic-itza-homeland",
+      "prompt": "Where does Stuart place the original homeland of the Itza?",
+      "answer": "Around Lake Petén Itzá, in the central Petén",
+      "distractors": [
+        "Around Lake Atitlán, in the Guatemalan highlands",
+        "In the Valley of Oaxaca, around Monte Albán",
+        "On the island of Cozumel, off Yucatán"
+      ],
+      "explanation": "The lake still bears their name. On his reading a faction of the Itza moved north into Yucatán during the Postclassic, perhaps only then lending its name to Chichen Itza, and the Itza went home to the lake after Mayapan fell. Many earlier scholars took them for outsiders from central Mexico or the Gulf Coast.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-itza-move-north"
+    },
+    {
+      "id": "postclassic-itza-ajaw-400",
+      "prompt": "What is the earliest evidence Stuart cites for the Itza name?",
+      "answer": "An \"Itza lord\" on a Petén vase of about 400 CE",
+      "distractors": [
+        "Itza kings listed in the pages of the Dresden Codex",
+        "An Itza emblem glyph on Mayapan's Stela 1",
+        "Landa's list of the three founders of Chichen Itza"
+      ],
+      "explanation": "The vessel spells the title Itza' ajaw clearly in syllables. Stuart wonders whether the name is related to Ik'a', the Classic kingdom on the great lake of the central Petén.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "postclassic-ika",
+      "prompt": "Ik'a', a Classic Maya kingdom that Stuart links to the Itza, has a name meaning what?",
+      "answer": "Windy Waters",
+      "distractors": [
+        "Edge of the Sea",
+        "Smoking Mirror",
+        "White Heron"
+      ],
+      "explanation": "Ik'a' was probably the name of the lake itself. Stuart places the kingdom's seat at the ruins now called Tayasal, rather than at Motul de San José, where its emblem glyph is usually placed.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-tayasal"
+    },
+    {
+      "id": "postclassic-cocom",
+      "prompt": "Which lineage emerged as the most powerful in Yucatán after Chichen Itza's decline, and pressed other noble families into a new joint capital?",
+      "answer": "The Cocom",
+      "distractors": [
+        "The Xiu",
+        "The Itza",
+        "The Kanul"
+      ],
+      "explanation": "The Cocom name already appears among nobles in Chichen Itza's ninth-century texts, which may have lent them pedigree. Their capital, Mayapan, is often called a confederacy.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-mayapan"
+    },
+    {
+      "id": "postclassic-mayapan-name",
+      "prompt": "The name Mayapan mixes Maya and Nahuatl. What does Stuart say it means?",
+      "answer": "Wall of Maya",
+      "distractors": [
+        "Well of the Maya",
+        "Hill of the Maya",
+        "Lake of the Maya"
+      ],
+      "explanation": "It refers to the defensive wall around the city; \"Maya\" was then a name for the region of Yucatán, the source of the word's modern use. Others read the name as \"banner\" or \"standard of the Maya\".",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-mayapan"
+    },
+    {
+      "id": "postclassic-nahuatl-lingua-franca",
+      "prompt": "What role had Nahuatl taken on beyond central Mexico by the time Mayapan was founded?",
+      "answer": "A common tongue of elites across Mesoamerica",
+      "distractors": [
+        "The sacred language of the Maya priests of Yucatán",
+        "A pidgin spoken only by coastal traders",
+        "The written language of the Maya codices"
+      ],
+      "explanation": "That is why Mayapan's name could mix Maya and Nahuatl, and why the Xiu lineage may have carried a Nahuatl name. By the Spanish arrival Nahuatl was the politically dominant tongue of central Mexico and a lingua franca well beyond.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "postclassic-mayapan-revival",
+      "prompt": "Stuart sees Mayapan as an idealised revival of which older city?",
+      "answer": "Chichen Itza",
+      "distractors": [
+        "Uxmal",
+        "Teotihuacan",
+        "Tenochtitlan"
+      ],
+      "explanation": "Mayapan took on Chichen's role as the political and religious centre of Yucatán, down to a central temple with radiating stairways copying the Temple of K'uk'ulkan. Stuart calls it the last large-scale political movement of the Maya in Yucatán.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-mayapan"
+    },
+    {
+      "id": "postclassic-kanul",
+      "prompt": "Stuart suggests the Kanul lineage at Mayapan may have descended from the Classic dynasty of which kingdom?",
+      "answer": "Dzibanche and Calakmul",
+      "distractors": [
+        "Tikal and Dos Pilas",
+        "Piedras Negras and Yaxchilan",
+        "Palenque and Tonina"
+      ],
+      "explanation": "Like the Itza, the Kanul were said to be old outsiders from the south. Both may have migrated north after the Classic kingdoms fell, keeping a conscious memory of the older order.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-mayapan-league"
+    },
+    {
+      "id": "postclassic-xiu",
+      "prompt": "Which Mayapan lineage claimed strong roots in Uxmal and the Puuc region?",
+      "answer": "The Xiu",
+      "distractors": [
+        "The Cocom",
+        "The Itza",
+        "The Kanul"
+      ],
+      "explanation": "Their name probably comes from Nahuatl xihuitl, suggesting outsiders with central Mexican ties. Like other ruling families, they grounded their authority in connections to distant places, real or imagined.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-uxmal"
+    },
+    {
+      "id": "postclassic-mayapan-founded",
+      "prompt": "Around when does Stuart's timeline date the rise of Mayapan?",
+      "answer": "About 1200",
+      "distractors": [
+        "About 800",
+        "About 1000",
+        "About 1450"
+      ],
+      "explanation": "The Books of Chilam Balam put its founding in the 1300s, but excavations suggest it began soon after Chichen Itza's decline.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-mayapan"
+    },
+    {
+      "id": "postclassic-stela1-paris",
+      "prompt": "Mayapan's only surviving stela closely resembles a \"k'atun page\" in which Maya book?",
+      "answer": "The Paris Codex",
+      "distractors": [
+        "The Dresden Codex",
+        "The Madrid Codex",
+        "The Codex Borgia"
+      ],
+      "explanation": "Below its now illegible text sits an enthroned \"lord of the k'atun\" labelled 10 Ahau, most likely the k'atun ending of April 1441. That puts it near Mayapan's height, shortly before its fall.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-mayapan"
+    },
+    {
+      "id": "postclassic-mayapan-fall",
+      "prompt": "What do the chronicles say brought down Mayapan?",
+      "answer": "The Xiu rose up against the Cocom",
+      "distractors": [
+        "Itza invaders from the Petén sacked it",
+        "A great hurricane and the famine after it",
+        "The armies of the Triple Alliance"
+      ],
+      "explanation": "Quarrels within the alliance led to the city's abandonment, which Stuart's timeline puts in 1441. Once again, fraught politics among ruling families lay at the heart of a collapse.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true,
+      "feature": "p2-mayapan"
+    },
+    {
+      "id": "postclassic-cocom-sotuta",
+      "prompt": "When Mayapan broke apart, the Xiu withdrew to Mani. Where did the Cocom go?",
+      "answer": "Sotuta",
+      "distractors": [
+        "Izamal",
+        "Champotón",
+        "Tulum"
+      ],
+      "explanation": "Each faction of the old confederacy retreated to its own home centre, and the Itza went back south to the Petén. The provinces the Spaniards met in the 1500s descend from this break-up.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-mayapan-league"
+    },
+    {
+      "id": "postclassic-decadent",
+      "prompt": "How does Stuart answer earlier scholars who called the Postclassic Maya \"decadent\"?",
+      "answer": "A reshaping of Maya culture, not a decline",
+      "distractors": [
+        "He agrees, blaming a turn to militarism",
+        "He agrees, and blames invaders from Toltec Tula",
+        "He says it was decadent only in Yucatán"
+      ],
+      "explanation": "Proskouriakoff spoke of \"cultural decay\" and Thompson of a fall into militarism and secularism. Stuart notes that the Classic Maya were plenty warlike, and Mayapan's countless temples and incense burners hardly suggest a secular society.",
+      "book": "stuart",
+      "chapter": 12,
+      "core": true
+    },
+    {
+      "id": "postclassic-classic-names",
+      "prompt": "What assumption, Stuart notes, is built into the very names \"Classic\" and \"Postclassic\"?",
+      "answer": "A long decline after a golden age",
+      "distractors": [
+        "A sudden conquest by outsiders",
+        "A move from the coast to the highlands",
+        "A shift from writing to oral memory"
+      ],
+      "explanation": "Postclassic sites were smaller, public buildings less monumental, and stone inscriptions ceased, so early archaeologists saw a down-gradient. Stuart sees instead a culture always adapting and negotiating with outsiders.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "postclassic-kiche-tulan",
+      "prompt": "According to the Popol Vuh, where did the founders of the K'iche' and Kaqchikel ruling lineages come from?",
+      "answer": "Tulan, an idealised city in the east",
+      "distractors": [
+        "Aztlan, an island in a northern lake",
+        "Xibalba, the realm of the dead",
+        "Mayapan, the walled city of Yucatán"
+      ],
+      "explanation": "Four founders carried their patron gods from Tulan (or Tulan Zuyua) and saw the first dawn. Tulan is the Nahuatl Tollan, and most scholars place it in the wetlands near the Gulf of Mexico.",
+      "book": "stuart",
+      "chapter": 13,
+      "feature": "p2-qumarkaj"
+    },
+    {
+      "id": "postclassic-cattail-glyph",
+      "prompt": "In Classic Maya inscriptions at Tikal and Copán, what place did a cattail hieroglyph refer to?",
+      "answer": "Teotihuacan",
+      "distractors": [
+        "Tula",
+        "Chichen Itza",
+        "Cholula"
+      ],
+      "explanation": "The cattail stood for Tollan, \"among the cattails\", the primordial city of high culture. The idea outlived Teotihuacan itself: Aztecs and highland Maya alike traced authority to a Tollan.",
+      "book": "stuart",
+      "chapter": 13,
+      "feature": "p2-teotihuacan"
+    },
+    {
+      "id": "postclassic-mexica-name",
+      "prompt": "What did the people now usually called the Aztecs call themselves?",
+      "answer": "Mexica",
+      "distractors": [
+        "Tepaneca",
+        "Acolhua",
+        "Culhua"
+      ],
+      "explanation": "Townsend uses Mexica for the ethnic group that ruled from Tenochtitlan, whose people were the Tenochca. \"Aztec\", from Aztlan, the legendary homeland, became the usual name only long after the conquest.",
+      "book": "townsend",
+      "chapter": 0,
+      "core": true
+    },
+    {
+      "id": "postclassic-mexica-last",
+      "prompt": "Where did the Mexica come in the long sequence of Nahua migrants who entered the central basin?",
+      "answer": "They were among the last to arrive",
+      "distractors": [
+        "They were the first, and founded Teotihuacan",
+        "They came with Xolotl's first war bands",
+        "They arrived together with the Tepanecs"
+      ],
+      "explanation": "Finding the best land taken, they hired themselves out as mercenaries and lived as underdogs, a past they later took pride in. Townsend thinks their late arrival made them the scrappiest people of the valley.",
+      "book": "townsend",
+      "chapter": 0,
+      "core": true,
+      "feature": "p2-mexica-migration"
+    },
+    {
+      "id": "postclassic-chimalpahin",
+      "prompt": "Who was don Domingo Chimalpahin?",
+      "answer": "A Nahua historian from Chalco, writing in Nahuatl",
+      "distractors": [
+        "A Spanish friar who taught Nahua boys the Roman alphabet",
+        "The last independent tlatoani of Chalco",
+        "A grandson of Moctezuma who wrote in Spanish"
+      ],
+      "explanation": "Working by day for a church in Mexico City and writing by night in the early 1600s, he filled hundreds of pages from older papers and from performances he transcribed. He is the most prolific of the Indigenous historians on whom Townsend relies.",
+      "book": "townsend",
+      "chapter": 0,
+      "core": true
+    },
+    {
+      "id": "postclassic-xiuhpohualli",
+      "prompt": "What was the xiuhpohualli, the Nahua genre on which Townsend builds her history?",
+      "answer": "A \"year count\": history told year by year",
+      "distractors": [
+        "A \"flower song\": poetry of love and war",
+        "A \"book of days\": a priest's almanac",
+        "A \"tribute roll\": painted lists of goods"
+      ],
+      "explanation": "Western historians call these accounts annals. Before the conquest trained speakers performed them in public; afterwards Nahuas who had learned the Roman alphabet wrote them down, often in private, away from Spanish eyes.",
+      "book": "townsend",
+      "chapter": 0,
+      "core": true
+    },
+    {
+      "id": "postclassic-annals-performance",
+      "prompt": "How were Nahua histories performed before the conquest?",
+      "answer": "Speakers took turns retelling the same years",
+      "distractors": [
+        "A single priest chanted them aloud once every year",
+        "Dancers mimed them without words",
+        "They were sung only at royal funerals"
+      ],
+      "explanation": "At dramatic moments different speakers stepped forward to cover the same period from their own side, sometimes acting out leaders' lines in the present tense. Townsend sees in this the rotating, reciprocal pattern of Nahua life.",
+      "book": "townsend",
+      "chapter": 0
+    },
+    {
+      "id": "postclassic-annals-linear",
+      "prompt": "How, according to Townsend, did the Nahua annals present history?",
+      "answer": "As a linear chain of cause and effect",
+      "distractors": [
+        "As events repeating every 52 years",
+        "As the deeds of gods rather than of people",
+        "As lists of rulers without any dates"
+      ],
+      "explanation": "The year-by-year format undercuts the stereotype that Native Americans necessarily thought cyclically. The annals explained how the people had reached the present and what they needed to know to move forward.",
+      "book": "townsend",
+      "chapter": 0
+    },
+    {
+      "id": "postclassic-pictographic-books",
+      "prompt": "What kind of books did the Nahuas keep before the conquest?",
+      "answer": "Pictographic screenfold books",
+      "distractors": [
+        "Knotted cords like the Andean khipu",
+        "Carved stone tablets kept in temples",
+        "Bark scrolls in a phonetic Maya script"
+      ],
+      "explanation": "Priests used them for divination and officials for tribute and land records. None survived the bonfires of the conquest, but the Nahuas' familiarity with writing helped them grasp at once the value of the Roman alphabet.",
+      "book": "townsend",
+      "chapter": 0
+    },
+    {
+      "id": "postclassic-alphabet",
+      "prompt": "Why did Spanish friars first teach young Nahuas the Roman alphabet?",
+      "answer": "To read Scripture and help spread Christianity",
+      "distractors": [
+        "To keep tribute accounts for the encomenderos",
+        "To copy the old painted books into Spanish",
+        "To write down the histories of their towns"
+      ],
+      "explanation": "The students did not limit themselves to religion: they used the new tool to write down their own language, and above all their history.",
+      "book": "townsend",
+      "chapter": 0
+    },
+    {
+      "id": "postclassic-nahuatl-speakers",
+      "prompt": "About how many people speak Nahuatl today, according to Townsend?",
+      "answer": "About 1.5 million",
+      "distractors": [
+        "About 15,000",
+        "About 150,000",
+        "About 6.5 million"
+      ],
+      "explanation": "The language of the Mexica is still alive, and many more Mexicans count themselves as the Aztecs' heirs. For Townsend the conquest was neither an origin story nor an absolute ending.",
+      "book": "townsend",
+      "chapter": 0
+    },
+    {
+      "id": "postclassic-first-revelation",
+      "prompt": "Townsend's first \"revelation\" concerns Aztec war. What do the annals say drove most of their wars?",
+      "answer": "Feuds among rival sons of different wives",
+      "distractors": [
+        "Disputes over hunting grounds in the hills",
+        "Hunger after a long run of failed harvests",
+        "Feuds between the priests of rival gods"
+      ],
+      "explanation": "In a world of polygynous rulers, factions formed around the sons of different mothers, and a losing faction in one city might ally with one in another to topple a dynasty. Captives sacrificed were mostly collateral damage; mass sacrifice as public terror came only late.",
+      "book": "townsend",
+      "chapter": 0,
+      "core": true
+    },
+    {
+      "id": "postclassic-sources-bias",
+      "prompt": "Which kinds of evidence does Townsend say have shaped, and distorted, the usual picture of the Aztecs?",
+      "answer": "Archaeological finds and Spanish writings",
+      "distractors": [
+        "Nahuatl annals and song texts",
+        "Maya inscriptions and codices",
+        "Oral traditions recorded among modern Nahuas"
+      ],
+      "explanation": "She compares it to studying medieval France from a few dozen digs and a hundred texts in English. Her book instead listens to the Nahuatl annals, in which the Aztecs talked about their own past.",
+      "book": "townsend",
+      "chapter": 0
+    },
+    {
+      "id": "postclassic-fifth-sun",
+      "prompt": "In the Nahua creation story, who leapt into the fire at Teotihuacan to become the Fifth Sun?",
+      "answer": "Nanahuatzin, a humble and ordinary god",
+      "distractors": [
+        "Tecuciztecatl, a proud and splendid god",
+        "Tlaloc, the god of rain and storms",
+        "Xolotl, the Chichimec war leader"
+      ],
+      "explanation": "The proud volunteer lost his nerve at the flames; Nanahuatzin, given only paper and reeds, shut his eyes and jumped. Townsend tells it as the Aztecs told their grandchildren: the story of an ordinary man's courage.",
+      "book": "townsend",
+      "chapter": 1,
+      "core": true,
+      "feature": "p2-teotihuacan"
+    },
+    {
+      "id": "postclassic-moon",
+      "prompt": "In the Nahua story of the Fifth Sun, what did the god Tecuciztecatl become?",
+      "answer": "The moon",
+      "distractors": [
+        "The morning star",
+        "The first jaguar",
+        "Lord of the land of the dead"
+      ],
+      "explanation": "He had volunteered first but lost his nerve at the flames; shamed by Nanahuatzin's leap, he jumped in after him. An eagle and a jaguar then threw themselves in too, proving themselves great warriors.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-four-suns",
+      "prompt": "Why did the Aztecs say they lived under a \"Fifth Sun\"?",
+      "answer": "Four earlier worlds and their suns had ended",
+      "distractors": [
+        "The sun rose five times before it held its course",
+        "Five peoples came out of the Seven Caves",
+        "They were the fifth people to rule the valley"
+      ],
+      "explanation": "After the four imperfect worlds and their creatures had been destroyed, the gods met in darkness at Teotihuacan to make a new dawn. The Aztecs believed the universe had collapsed four times before.",
+      "book": "townsend",
+      "chapter": 0
+    },
+    {
+      "id": "postclassic-teosinte",
+      "prompt": "What was teosinte, from which Mexico's farmers bred maize?",
+      "answer": "A wild grass with a tiny tuft of kernels",
+      "distractors": [
+        "A wild bean that climbed the corn stalks",
+        "A root crop of the Gulf lowlands",
+        "A cactus whose seeds were ground into flour"
+      ],
+      "explanation": "Townsend credits thousands of years of selection, much of it by women, with turning it into recognisable ears of corn. Unlike early wheat, it started out far less nourishing, which slowed the shift to full-time farming.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-corn-beans",
+      "prompt": "Why did eating beans together with corn matter so much in Mesoamerica?",
+      "answer": "Together they supplied a complete protein",
+      "distractors": [
+        "Beans stopped stored corn from rotting",
+        "Corn alone could not be ground into dough",
+        "Beans were needed to ferment the corn"
+      ],
+      "explanation": "Corn lacks amino acids that beans supply, which farmers learned by experience. By 3500 BCE some groups were farming corn in earnest, and by 1800 BCE many more.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-farming-delay",
+      "prompt": "Why does Townsend think the late start of full-time farming in the Americas mattered so much?",
+      "answer": "It left them weaker when the Spaniards came",
+      "distractors": [
+        "It caused the fall of Teotihuacan",
+        "It kept central Mexico from building cities",
+        "It stopped the Maya from inventing writing"
+      ],
+      "explanation": "Lacking plants as rich as wheat and peas, Mesoamericans stayed part-time farmers for millennia longer than the Old World. The gap in population, tools and weapons that resulted would decide much when the two worlds met.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-olmecs",
+      "prompt": "Which people, from about 1500 BCE, first gathered in towns living mainly on corn and beans near the southern Gulf coast?",
+      "answer": "The Olmecs",
+      "distractors": [
+        "The Maya",
+        "The Zapotecs",
+        "The Toltecs"
+      ],
+      "explanation": "They built storehouses, developed a calendar and carved colossal heads, and their descendants created a form of writing. Townsend sees their culture spreading east to the Maya and west to Monte Albán and central Mexico.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-cuicuilco",
+      "prompt": "What destroyed Cuicuilco, the leading city of the central basin before Teotihuacan?",
+      "answer": "An eruption of the volcano Xitle",
+      "distractors": [
+        "A conquest by the armies of Teotihuacan",
+        "A flood from the rising lake",
+        "A revolt of its farmers and slaves"
+      ],
+      "explanation": "Lava buried the town so thoroughly that archaeologists had to use dynamite to reach part of it. Its fall left a power vacuum that Teotihuacan filled.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-teotihuacan-name",
+      "prompt": "How does Townsend translate the name Teotihuacan?",
+      "answer": "The place of those who had great gods",
+      "distractors": [
+        "The place of reeds and rushes",
+        "The city of the feathered serpent",
+        "The mountain where the sun rose"
+      ],
+      "explanation": "The name was given by the first Nahua migrants, long after the city fell. The usual rendering is \"where the gods were made\" or \"where people become gods\"; Townsend argues that the grammar favours her reading.",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-teotihuacan"
+    },
+    {
+      "id": "postclassic-teotihuacan-obsidian",
+      "prompt": "Which craftsmen occupied Teotihuacan's largest neighbourhood?",
+      "answer": "Obsidian workers",
+      "distractors": [
+        "Turquoise workers",
+        "Jade carvers",
+        "Weavers"
+      ],
+      "explanation": "The city was founded near an obsidian mine, and its blades, mirrors and jewellery travelled hundreds of miles. Enclaves of foreign merchants lived in the city as well.",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-teotihuacan"
+    },
+    {
+      "id": "postclassic-teotihuacan-fall",
+      "prompt": "What brought Teotihuacan down, in Townsend's account?",
+      "answer": "An uprising of its own people",
+      "distractors": [
+        "A war with the Maya kingdom of Tikal",
+        "An earthquake that felled its temples",
+        "A flood that wrecked its fields"
+      ],
+      "explanation": "Rebels, perhaps farmers or enslaved captives, burned the palaces and temples but left ordinary apartments untouched, the mark of a revolt rather than a foreign attack, and a drought probably made things worse. Townsend dates it around 650; archaeologists put the burning anywhere from about 550 to 650. The fall opened central Mexico to migrants from the north.",
+      "book": "townsend",
+      "chapter": 1,
+      "core": true,
+      "feature": "p2-teotihuacan"
+    },
+    {
+      "id": "postclassic-trade-north",
+      "prompt": "How far north did Mesoamerican trade reach, according to Townsend?",
+      "answer": "Into today's New Mexico and Arizona",
+      "distractors": [
+        "No farther than Zacatecas",
+        "To the Pacific coast of Oregon",
+        "Across the Great Plains to Canada"
+      ],
+      "explanation": "Mexican goods, among them tropical feathers, reached the great house of Pueblo Bonito in Chaco Canyon, and turquoise came south. When Chaco collapsed, more migrants moved toward the legendary lands of the south.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-bow",
+      "prompt": "What new weapon gave the northern migrants who invaded central Mexico after Teotihuacan's fall their edge?",
+      "answer": "The bow and arrow",
+      "distractors": [
+        "The atlatl, or spear thrower",
+        "The obsidian-edged war club",
+        "The sling and stone"
+      ],
+      "explanation": "It had reached northern Mexico by about 500 CE. Little better than the atlatl for hunting, it killed from farther away and allowed stealth, which counted in war between people.",
+      "book": "townsend",
+      "chapter": 1,
+      "core": true,
+      "feature": "p2-nahua-migrations"
+    },
+    {
+      "id": "postclassic-xolotl",
+      "prompt": "Which legendary migrant war leader does Townsend call \"a sort of Genghis Khan on foot\"?",
+      "answer": "Xolotl",
+      "distractors": [
+        "Huemac",
+        "Coxcox",
+        "Tezozomoc"
+      ],
+      "explanation": "His nickname, \"Little servant boy\", was meant ironically. The Acolhua rulers of Texcoco traced their descent from him.",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-texcoco"
+    },
+    {
+      "id": "postclassic-mongol-analogy",
+      "prompt": "What did the Nahua migrants have in common with the Mongols in China, according to Townsend?",
+      "answer": "Conquerors absorbed by the older culture",
+      "distractors": [
+        "Both rode horses into battle against farmers",
+        "Both razed the cities they conquered",
+        "Both stayed nomads after their conquests"
+      ],
+      "explanation": "Their descendants settled down, became corn farmers and mastered the old calendar of central Mexico. There were no horses in the Americas, so the conquests were made on foot.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-writing-logographic",
+      "prompt": "How did writing in central Mexico differ from Maya writing?",
+      "answer": "Mostly pictorial, with little sound-spelling",
+      "distractors": [
+        "Fully alphabetic, much like Spanish",
+        "Carved in stone, and never painted",
+        "Recorded on knotted and coloured cords, like the khipu"
+      ],
+      "explanation": "Phonetic writing spread east from the isthmus into the Maya world but hardly at all westward. What did spread to nearly every village of central Mexico was the calendar.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-year-names",
+      "prompt": "Which four signs, combined with the numbers 1 to 13, named the years of the Nahua calendar?",
+      "answer": "Reed, Flint-knife, House and Rabbit",
+      "distractors": [
+        "Eagle, Jaguar, Serpent and Coyote",
+        "Rain, Wind, Earth and Fire",
+        "Flower, Death, Water and Deer"
+      ],
+      "explanation": "Four signs times thirteen numbers give the 52 year names of a cycle, so 1299 was a year Two Reed. Different towns started the count in different years, which is one reason the annals' dates disagree.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-ballgame",
+      "prompt": "How did players mainly move the rubber ball in the Mesoamerican ballgame?",
+      "answer": "With their hips",
+      "distractors": [
+        "With wooden bats",
+        "With their hands",
+        "With their feet"
+      ],
+      "explanation": "Courts had sloping side walls and often a stone ring on each side, which only the most skilful could send the ball through. Townsend stresses that the thrill of the game, not the rare match played to the death, explains why it lasted so long.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-seven-caves",
+      "prompt": "Almost all the Nahua migrants said they had come from Chicomoztoc. What does the name mean?",
+      "answer": "Place of the Seven Caves",
+      "distractors": [
+        "Place of the White Heron",
+        "Place of the Painted Books",
+        "Place of the Hummingbird"
+      ],
+      "explanation": "Some groups named their specific origin as Aztlan. Neither place can be found on a map: both were communal memories of homes abandoned long before.",
+      "book": "townsend",
+      "chapter": 1,
+      "core": true,
+      "feature": "p2-nahua-migrations"
+    },
+    {
+      "id": "postclassic-aztlan",
+      "prompt": "Where was Aztlan, the homeland some Nahua groups claimed?",
+      "answer": "Unknown: probably a mythical name",
+      "distractors": [
+        "On an island in Lake Chapala, in Jalisco",
+        "In the canyon country of today's Utah",
+        "Among the ruins of Chaco Canyon"
+      ],
+      "explanation": "Townsend thinks the name, which probably meant \"Place of the White Heron\", masked the fact that the ancestors had migrated more than once. No one in Shield Flower's day remembered a childhood there.",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-nahua-migrations"
+    },
+    {
+      "id": "postclassic-uto-aztecan",
+      "prompt": "To which language family does Nahuatl belong?",
+      "answer": "Uto-Aztecan",
+      "distractors": [
+        "Mayan",
+        "Oto-Manguean",
+        "Mixe-Zoquean"
+      ],
+      "explanation": "The family stretches from the Ute language of the Great Basin through Hopi down to Nahuatl. Townsend takes this as a sign that some migrants came from as far as Utah and others from northern Mexico, though no one made the whole journey.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-tula-symbol",
+      "prompt": "In Nahua migration stories, what did a crisis at \"Tula\" usually stand for, according to Townsend?",
+      "answer": "A group's first troubled settling among locals",
+      "distractors": [
+        "The fall of Teotihuacan to its rebels",
+        "The birth of the god Huitzilopochtli",
+        "The conquest of all central Mexico by Toltec kings"
+      ],
+      "explanation": "The real Tula rose about three centuries after Teotihuacan fell, was never nearly as grand and was powerful only briefly, and few Nahua groups lived there. Yet almost every history opens with a crisis there, because \"Tula\" was a way of speaking of a nomadic group's first alliances with settled people.",
+      "book": "townsend",
+      "chapter": 1,
+      "core": true,
+      "feature": "p2-tula"
+    },
+    {
+      "id": "postclassic-huemac",
+      "prompt": "In the Historia Tolteca-Chichimeca, what broke the alliance between the Tolteca-Chichimeca and the Nonohualca at Tula?",
+      "answer": "Huemac sacrificed women the Nonohualca had given him",
+      "distractors": [
+        "The Nonohualca stole the Chichimecs' god bundle",
+        "A drought ruined the fields they shared",
+        "The Chichimecs refused to learn the calendar"
+      ],
+      "explanation": "Huemac, a foundling raised by the Chichimecs, demanded women of the Nonohualca and then sacrificed them rather than keep them as wives, the worst insult to a subject people. After a ruinous war the Nonohualca left in the night.",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-tula"
+    },
+    {
+      "id": "postclassic-borrowed-weapons",
+      "prompt": "In the Tolteca-Chichimeca story, how did the downtrodden Chichimecs arm themselves to win their freedom?",
+      "answer": "They borrowed old weapons, supposedly for a dance",
+      "distractors": [
+        "They stole their masters' arrows at night",
+        "They traded their maize for obsidian blades",
+        "They forged copper weapons in secret"
+      ],
+      "explanation": "Mocked as they gathered cast-off shields and clubs, they repaired them night after night until they were ready. Townsend reads such stories as teaching that her subjects' ancestors deserved to survive because they fought for life.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-1299-defeat",
+      "prompt": "Who led the coalition that crushed the Mexica after their chief declared himself an independent tlatoani?",
+      "answer": "Coxcox, king of Culhuacan",
+      "distractors": [
+        "Tezozomoc, king of Azcapotzalco",
+        "Xolotl, lord of the Chichimecs",
+        "Huemac, ruler of Tula"
+      ],
+      "explanation": "Warriors from six towns killed without mercy, divided the young women as concubines, and took the chief, Huitzilihuitl, and his daughter captive to Culhuacan. By claiming the title, he had declared that his people would no longer pay tribute or fight for others.",
+      "book": "townsend",
+      "chapter": 1,
+      "core": true,
+      "feature": "p2-chapultepec-1299"
+    },
+    {
+      "id": "postclassic-1299-year",
+      "prompt": "In what year did the Mexica suffer the defeat in which their chief's daughter Shield Flower was taken captive?",
+      "answer": "1299",
+      "distractors": [
+        "1325",
+        "1376",
+        "1428"
+      ],
+      "explanation": "Most tellers placed it in a year Two Reed. Townsend opens her history with this disaster; she does not say where it happened, but the Mexica annals set the Mexica camp at Chapultepec.",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-chapultepec-1299"
+    },
+    {
+      "id": "postclassic-one-rabbit",
+      "prompt": "One teller insisted that the Mexica's great early defeat happened in a year One Rabbit, not Two Reed. What did such a year signify?",
+      "answer": "Disaster and ill fortune",
+      "distractors": [
+        "A plentiful harvest",
+        "The birth of a new sun",
+        "The end of a 52-year cycle"
+      ],
+      "explanation": "An old saying, \"we were really one rabbited\", meant something like \"we were really in trouble\". Tellers sometimes shifted the year of an event to make it resonate with their audience.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-shield-flower",
+      "prompt": "What did the captive Mexica princess Chimalxochitl (Shield Flower) demand of her captors?",
+      "answer": "That they sacrifice her at once",
+      "distractors": [
+        "That they set her father free",
+        "That they give her clothes to wear",
+        "That they let her marry Coxcox's son"
+      ],
+      "explanation": "Painted with chalk and charcoal in the ancient way, she cried that her people's descendants would become great warriors. Townsend describes hearing a captive princess like her demand her own sacrifice in Chimalpahin's Nahuatl, and realising that these people had to be heard in their own words.",
+      "book": "townsend",
+      "chapter": 1,
+      "core": true,
+      "feature": "p2-shield-flower"
+    },
+    {
+      "id": "postclassic-shield-flower-true",
+      "prompt": "The tellers disagreed on Shield Flower's name, and on whether she was the chief's daughter or sister. Why does Townsend still trust the story's essentials?",
+      "answer": "Archaeology and many annals agree on the outline",
+      "distractors": [
+        "A Spanish friar saw it written in a Mexica codex",
+        "Her tomb was found at Culhuacan in the 1900s",
+        "It was carved on a monument in Tenochtitlan"
+      ],
+      "explanation": "The evidence agrees that the Aztecs' ancestors came south over centuries, that the last to arrive had no land, and that noble girls were raised to be stoical. Her story, Townsend writes, would have been that of more than one young woman.",
+      "book": "townsend",
+      "chapter": 1
+    },
+    {
+      "id": "postclassic-impossible-tasks",
+      "prompt": "As servants of Culhuacan, the Mexica were sent to defeat an enemy without weapons. What did they bring back as proof?",
+      "answer": "A basket of their enemies' left ears",
+      "distractors": [
+        "The enemy chief's feather shield",
+        "Their enemies' heads on a pole",
+        "The sacred bundle of their enemies' god"
+      ],
+      "explanation": "The king set them impossible tasks, such as moving a chinampa or catching a deer without piercing its hide, and each time they succeeded. The ears were those of Xochimilca warriors, and the Culhua could only ask, \"Who are these Mexica?!\"",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-xochimilco"
+    },
+    {
+      "id": "postclassic-banished",
+      "prompt": "In the Mexica story, why did their overlord banish them instead of destroying them?",
+      "answer": "An eagle alighted on their temple",
+      "distractors": [
+        "Their warriors had beaten his army in battle",
+        "Tezozomoc of Azcapotzalco demanded it",
+        "They paid him a heavy ransom in jade"
+      ],
+      "explanation": "He had let them build a temple to their god, meaning to attack them during its dedication, but the sky howled and an eagle settled on the roof as if nesting there. Knowing they had a powerful god's blessing, he sent them away to wander again.",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-culhuacan"
+    },
+    {
+      "id": "postclassic-tenochtitlan-island",
+      "prompt": "Why was the island where the Mexica built Tenochtitlan still free for them to settle?",
+      "answer": "It was marshy ground no one else wanted",
+      "distractors": [
+        "Its people had died in an epidemic",
+        "The Tepanecs granted it as a reward",
+        "It was sacred ground no one dared live on"
+      ],
+      "explanation": "Prickly pear cactus grew there, and the lake offered fish, waterfowl and algae. The Mexica settled where, they said, an eagle had alighted, and decided the place could be made to work.",
+      "book": "townsend",
+      "chapter": 1,
+      "core": true,
+      "feature": "p2-tenochtitlan"
+    },
+    {
+      "id": "postclassic-tenochtitlan-when",
+      "prompt": "When did the Mexica found Tenochtitlan?",
+      "answer": "In the mid-1300s, traditionally in 1325",
+      "distractors": [
+        "In the late 1100s, soon after Tula fell",
+        "In 1376, when they got their first king",
+        "In the 1420s, under the king Itzcoatl"
+      ],
+      "explanation": "Townsend says only \"not so many years after 1299, in the mid-1300s\"; the Codex Mendoza's year Two House, 1325, is the conventional date. It was a generation or two after Shield Flower's death.",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-tenochtitlan"
+    },
+    {
+      "id": "postclassic-tenochtitlan-name",
+      "prompt": "What is the probable root of the name Tenochtitlan, according to Townsend?",
+      "answer": "Nochtli, the fruit of the prickly pear cactus",
+      "distractors": [
+        "Atl, \"water\", for the lake around it",
+        "Tochtli, \"rabbit\", for the year of its founding",
+        "Tlalli, \"land\", for its garden plots"
+      ],
+      "explanation": "She notes that every proposed etymology has grammatical problems, so it cannot be certain. The prickly pear appears in the city's emblem, an eagle perched on a cactus.",
+      "book": "townsend",
+      "chapter": 1,
+      "feature": "p2-tenochtitlan"
+    },
+    {
+      "id": "postclassic-acamapichtli",
+      "prompt": "What does the name of Acamapichtli, the first tlatoani of Tenochtitlan, mean?",
+      "answer": "Fistful of Reeds",
+      "distractors": [
+        "Smoking Shield",
+        "Hummingbird Feather",
+        "Corn Flower Gem"
+      ],
+      "explanation": "The name suited the first king of a town in a reedy swamp. Townsend puts his installation in the mid-1300s; the usual king lists give 1372 or 1375–76. With a recognised king of their own, the Mexica had arrived.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p2-acamapichtli"
+    },
+    {
+      "id": "postclassic-why-acamapichtli",
+      "prompt": "Why did the Mexica ask for a son of a Culhua noblewoman as their first king?",
+      "answer": "To bind themselves to powerful Culhuacan",
+      "distractors": [
+        "He had led their victory over Culhuacan",
+        "The Tepanecs of Azcapotzalco required it",
+        "He was the eldest grandson of Shield Flower"
+      ],
+      "explanation": "His father was Mexica and his mother a Culhua woman of rank; the Mexica had made peace with their on-again, off-again enemies. He also took a noble Culhua primary wife, sometimes named Ilancueitl.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-culhuacan"
+    },
+    {
+      "id": "postclassic-altepetl",
+      "prompt": "What does the Nahuatl word altepetl literally mean?",
+      "answer": "Water-mountain",
+      "distractors": [
+        "Place of reeds",
+        "Great house",
+        "Land of the eagle"
+      ],
+      "explanation": "An altepetl was a self-governing city-state: any community with its own tlatoani. The Nahuas nearly always settled where they had both a hill to defend and a source of water.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "postclassic-calpolli",
+      "prompt": "What was a calpolli in a Nahua altepetl?",
+      "answer": "A ward of kin under its leading families",
+      "distractors": [
+        "A council of the king's high priests",
+        "A school for training young warriors",
+        "A market held every five days"
+      ],
+      "explanation": "The name means \"great house\". Each calpolli organised labour and war parties for the ruler; Townsend compares it to a political ward and parish combined.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "postclassic-macehualli",
+      "prompt": "In Nahua society, who were the macehualtin?",
+      "answer": "Commoners: those \"deserving of land\"",
+      "distractors": [
+        "Nobles of the royal lineage",
+        "War captives held as slaves",
+        "Long-distance merchants"
+      ],
+      "explanation": "Nobles were pipiltin (singular pilli). Townsend notes that macehualli meant more than low rank: it implied a right to land and a place in the community.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "postclassic-mexica-food",
+      "prompt": "Besides crops from their chinampas, how did the early Mexica on their island mostly feed themselves?",
+      "answer": "Fish, birds' eggs, insects and lake algae",
+      "distractors": [
+        "Maize paid as tribute by subject towns",
+        "Deer and peccary hunted in the hills",
+        "Cacao and cotton traded from the coast"
+      ],
+      "explanation": "Itzcoatl spent his boyhood foraging from a canoe. This life on the water, Townsend argues, made the Mexica poorer than their neighbours but also unusually mobile warriors.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-tenochtitlan"
+    },
+    {
+      "id": "postclassic-templo-mayor-origin",
+      "prompt": "Where did the Mexica begin building the pyramid that became the Templo Mayor?",
+      "answer": "On their first shrine, where the eagle had landed",
+      "distractors": [
+        "On the ruins of an older Toltec temple",
+        "On a hill on the lakeshore, outside the town's limits",
+        "Over the tomb of their first king"
+      ],
+      "explanation": "They covered the original adobe shrine with a layer of gravel to make a platform strong enough to build on. The priests who tended it began to paint books for posterity.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-tenochtitlan"
+    },
+    {
+      "id": "postclassic-primary-wife",
+      "prompt": "In Nahua royal families, whose sons were expected to rule?",
+      "answer": "Those of the primary wife",
+      "distractors": [
+        "Those of the first wife he married",
+        "The eldest of all his sons",
+        "Any son the warriors chose"
+      ],
+      "explanation": "There was no primogeniture: among the primary wife's sons, the most capable was groomed as heir and his brothers became priests and war captains. A wife's rank mirrored her hometown's power, so royal marriages were political statements.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "postclassic-itzcoatl-mother",
+      "prompt": "Who was the mother of Itzcoatl, son of the first Mexica king?",
+      "answer": "An enslaved woman from Azcapotzalco",
+      "distractors": [
+        "A Culhua princess, the king's primary wife",
+        "A noblewoman of the Tepanec town of Tlacopan",
+        "A daughter of the king of Cuernavaca"
+      ],
+      "explanation": "People said she had sold vegetables in the street before being given to the king. Itzcoatl grew up expecting to serve his royal half brother, never to rule.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p2-azcapotzalco"
+    },
+    {
+      "id": "postclassic-slave-children",
+      "prompt": "What was the status of children born to enslaved women throughout Mesoamerica?",
+      "answer": "They were born free: slavery was not inherited",
+      "distractors": [
+        "They were slaves, like their mothers",
+        "They were given to the temples as servants",
+        "They were sold to merchants as children"
+      ],
+      "explanation": "Making slavery hereditary would soon have left towns with more slaves than free people. Itzcoatl's mother could expect her sons by the king to be privileged, though not to rule.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "postclassic-huitzilihuitl-reign",
+      "prompt": "How long did Huitzilihuitl, Tenochtitlan's second king, reign, according to Townsend?",
+      "answer": "Twenty-four years",
+      "distractors": [
+        "Four years",
+        "Thirty-seven years",
+        "Fifty-six years"
+      ],
+      "explanation": "He conquered smaller city-states and reduced Xochimilco and even Culhuacan to subordinate status, turning the new town into a small city. The Codex Mendoza gives him a shorter reign, 21 years (1396–1417); other chronologies give 1391–1415.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-xochimilco"
+    },
+    {
+      "id": "postclassic-huitzilopochtli",
+      "prompt": "What does the name of the Mexica patron god Huitzilopochtli mean?",
+      "answer": "Left-footed hummingbird",
+      "distractors": [
+        "Smoking mirror",
+        "Our lord the flayed one",
+        "Lady of the jade skirt"
+      ],
+      "explanation": "Townsend renders it \"Left-Footed like a Hummingbird\" (others give \"Hummingbird of the Left\"): left-handedness and the hovering hummingbird both carried power. The Mexica carried his sacred bundle on their migrations, and he was especially tied to the king Huitzilihuitl, \"Hummingbird Feather\".",
+      "book": "townsend",
+      "chapter": 2,
+      "core": false
+    },
+    {
+      "id": "postclassic-cuernavaca-why",
+      "prompt": "What made Cuernavaca, south of the basin, a rich prize for Huitzilihuitl?",
+      "answer": "Its cotton",
+      "distractors": [
+        "Its obsidian mines",
+        "Its salt pans",
+        "Its cacao orchards"
+      ],
+      "explanation": "Cotton would not grow in the cold highlands, so cloth from the warm south was valuable. Its king refused Huitzilihuitl his daughter, mocking him as a marsh-dweller who wore loincloths of reed fibre. A long war followed, though the two peoples later became allies.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-cuernavaca"
+    },
+    {
+      "id": "postclassic-jade-dart",
+      "prompt": "In the tale the Mexica told of Huitzilihuitl's war with Cuernavaca, how did the princess Miyahuaxihuitl come to bear his child?",
+      "answer": "She swallowed a jade from his dart",
+      "distractors": [
+        "He carried her off in a raid on her father's palace",
+        "Her father gave her up as tribute after a defeat",
+        "She ran away by canoe to Tenochtitlan"
+      ],
+      "explanation": "The tellers preferred an old motif, a swallowed stone that makes a girl pregnant, to the carnage of a long war. The joke was on her proud father, but her son would rule the Mexica.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-cuernavaca"
+    },
+    {
+      "id": "postclassic-moctezuma-elder",
+      "prompt": "Who was the son of Huitzilihuitl and Miyahuaxihuitl, the Cuernavacan princess?",
+      "answer": "Moctezuma the Elder",
+      "distractors": [
+        "Chimalpopoca",
+        "Itzcoatl",
+        "Nezahualcoyotl"
+      ],
+      "explanation": "Also called Huey Moctezuma, he would rule Tenochtitlan from 1440. The Nahuatl name, Moteuczoma, means \"Frowns like a Lord\"; Moctezuma is the Spanish form.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-cuernavaca"
+    },
+    {
+      "id": "postclassic-why-mexica-lieutenants",
+      "prompt": "Why does Townsend think the Tepanecs chose the Mexica as their favoured allies in war?",
+      "answer": "They could fight in any season",
+      "distractors": [
+        "They had the only war canoes on the lake",
+        "They alone fought with the bow and arrow",
+        "They paid Azcapotzalco the richest tribute"
+      ],
+      "explanation": "No town had a standing army; men fitted their fighting around planting and harvest. The Mexica, living largely off the lake, were poorer but more mobile, which gave them a kind of power.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "postclassic-tezozomoc",
+      "prompt": "Tezozomoc, the most powerful ruler in the valley before the Mexica rose, reigned during which years, according to Townsend?",
+      "answer": "1370–1426",
+      "distractors": [
+        "1299–1325",
+        "1428–1440",
+        "1440–1469"
+      ],
+      "explanation": "For half a century he personified power in the valley. His death in his bed set his sons against each other and opened the way for the Mexica's rise. Other chronologies differ by a few years.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p2-azcapotzalco"
+    },
+    {
+      "id": "postclassic-tlacopan-wife",
+      "prompt": "According to Townsend, from which town did Huitzilihuitl take his primary wife, the mother of the next king, Chimalpopoca?",
+      "answer": "Tlacopan (Tacuba)",
+      "distractors": [
+        "Coyoacan, on the lake's south-west shore",
+        "Culhuacan, home of the Culhua",
+        "Xochimilco, on the southern lake"
+      ],
+      "explanation": "The Spaniards, who could not pronounce Tlacopan, called it Tacuba. The tie would make Chimalpopoca a target when Tepanec politics split along the lines of the royal mothers. Many other accounts, Durán's among them, make his mother a daughter of Tezozomoc of Azcapotzalco.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-tlacopan"
+    },
+    {
+      "id": "postclassic-first-campaign",
+      "prompt": "What was every new Nahua king expected to do soon after his installation?",
+      "answer": "Lead a first military campaign, and win it",
+      "distractors": [
+        "Marry a princess of his overlord's town",
+        "Rebuild the main temple of his town",
+        "Make a pilgrimage to Teotihuacan"
+      ],
+      "explanation": "At Chimalpopoca's installation a priest fired off questions: would the city be surrounded, abandoned, enslaved? The people roared \"No!\" He returned from his first campaign victorious and ruled about ten years.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "postclassic-maxtla",
+      "prompt": "After Tezozomoc died, which of his sons killed the designated heir and seized the throne?",
+      "answer": "Maxtla",
+      "distractors": [
+        "Chimalpopoca",
+        "Itzcoatl",
+        "Ixtlilxochitl"
+      ],
+      "explanation": "Counting on support from his mother's hometown, he turned on the allies whose royal houses were tied to his murdered half brother's mother's family, the dynasty of Tlacopan. The annals say he had been given Coyoacan to rule before he usurped the throne.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p2-tepanec-crisis"
+    },
+    {
+      "id": "postclassic-chimalpopoca-death",
+      "prompt": "According to Townsend, why did the new ruler of Azcapotzalco turn against Chimalpopoca, the Mexica king?",
+      "answer": "His mother came from Tlacopan",
+      "distractors": [
+        "He had refused to pay Azcapotzalco tribute",
+        "He had claimed the Tepanec throne himself",
+        "He had killed one of Maxtla's brothers"
+      ],
+      "explanation": "Tlacopan's royal house was the family of the half brother Maxtla had murdered, so a king with a Tlacopan mother was an enemy. In one version Maxtla invited him to a feast and had him strangled; in another he died defending the Tlacopan nobles. Townsend dates the murder to 1426; many chronologies give 1427.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-tepanec-crisis"
+    },
+    {
+      "id": "postclassic-fallen-comet",
+      "prompt": "Who ruled Tenochtitlan for only about sixty days after Chimalpopoca's murder?",
+      "answer": "Xihuitl Temoc",
+      "distractors": [
+        "Tizoc",
+        "Axayacatl",
+        "Cuauhtemoc"
+      ],
+      "explanation": "His name means \"Fallen Comet\", which seems too apt: the bards may have given it to him afterwards. He probably fell in a skirmish; it is not known exactly how he died.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-tepanec-crisis"
+    },
+    {
+      "id": "postclassic-itzcoatl-rise",
+      "prompt": "Who became tlatoani of Tenochtitlan after the deaths of Chimalpopoca and his young son?",
+      "answer": "Itzcoatl, Chimalpopoca's uncle",
+      "distractors": [
+        "Tlacaelel, Chimalpopoca's half brother",
+        "Moctezuma, Chimalpopoca's half brother",
+        "Nezahualcoyotl, Chimalpopoca's nephew"
+      ],
+      "explanation": "Itzcoatl was at least forty and a seasoned war leader, while Chimalpopoca's children were young; Townsend thinks charisma, ambition and a subtle mind explain the choice. Some of his people begged him to submit to Maxtla, but he chose to fight.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p2-tepanec-crisis"
+    },
+    {
+      "id": "postclassic-texcoco-paris",
+      "prompt": "Which lakeshore city was sometimes called the \"Paris of ancient Mexico\" for its buildings and art?",
+      "answer": "Texcoco",
+      "distractors": [
+        "Huexotla",
+        "Azcapotzalco",
+        "Culhuacan"
+      ],
+      "explanation": "Texcoco, on the eastern shore, was the leading town of the Acolhua. Like Tenochtitlan it had long depended on Tezozomoc, but as an old, established city-state it chafed more under Azcapotzalco's leadership.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-texcoco"
+    },
+    {
+      "id": "postclassic-blue-green-woman",
+      "prompt": "How did Texcoco's king signal his bid to break free of his Tepanec overlords?",
+      "answer": "He named his Mexica wife's sons as his heirs",
+      "distractors": [
+        "He moved his capital across the lake to Huexotla",
+        "He sacrificed Tepanec envoys at his temple",
+        "He crowned himself lord of all the Chichimecs"
+      ],
+      "explanation": "His primary wife was Tezozomoc's daughter, but he preferred Matlalcihuatl, \"Blue-Green Woman\", a Mexica noblewoman. Changing whose sons would inherit was a public declaration, and Tezozomoc struck.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-texcoco"
+    },
+    {
+      "id": "postclassic-runaway-wife",
+      "prompt": "In the annals' telling, what personal insult did the Tepanecs blame for their war with Texcoco?",
+      "answer": "A Texcocan princess deserted Tezozomoc's son",
+      "distractors": [
+        "Texcocan hunters poached in Tepanec woods",
+        "A Texcocan lord stole Tezozomoc's god bundle",
+        "Texcocan merchants cheated Tepanec buyers"
+      ],
+      "explanation": "Unhappy as a minor wife in Azcapotzalco, she fled home and married War Arrow of Huexotla. Townsend reads her as a figure for \"uppity\" Texcoco; the real cause was its king's move to change the succession.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-huexotla"
+    },
+    {
+      "id": "postclassic-dawn-canoes",
+      "prompt": "How did the Tepanecs open their war on Texcoco, in Townsend's telling?",
+      "answer": "A canoe fleet crossed the lake at dawn",
+      "distractors": [
+        "They poisoned the city's springs",
+        "They lured its king to a feast and killed him",
+        "They cut the causeway that linked it to the shore"
+      ],
+      "explanation": "The warriors rushed ashore and killed without mercy. The Texcocan king later died in a skirmish, around 1418 in the Texcocan chronology, and Tezozomoc installed his own grandsons in most Acolhua towns.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-tepanec-war-texcoco"
+    },
+    {
+      "id": "postclassic-nezahualcoyotl",
+      "prompt": "Where did Nezahualcoyotl, son of the murdered Texcocan king, take refuge?",
+      "answer": "Tlaxcala, to the east",
+      "distractors": [
+        "Cuernavaca, in the warm cotton country",
+        "Xochimilco, on the southern lake",
+        "Tula, among the old Toltec ruins"
+      ],
+      "explanation": "Tlaxcala lay outside Azcapotzalco's reach. Some said he watched his father's death from a tree, others that he hid in a cave, a classic storytelling place of transition. His name means \"Hungry Coyote\", and his mother was a Mexica noblewoman.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p2-nezahualcoyotl-flight"
+    },
+    {
+      "id": "postclassic-alliance-offer",
+      "prompt": "What did the Mexica king offer the exiled Nezahualcoyotl in return for joining his war on Azcapotzalco?",
+      "answer": "Recognition as tlatoani of Texcoco",
+      "distractors": [
+        "The throne of Azcapotzalco itself",
+        "Command of the Mexica army",
+        "Rule over the towns of Tlaxcala"
+      ],
+      "explanation": "The two were kin through Nezahualcoyotl's Mexica mother. Together with Tlacopan's demoted nobles, they formed the alliance that would destroy Azcapotzalco in 1428.",
+      "book": "townsend",
+      "chapter": 2,
+      "core": true,
+      "feature": "p2-nezahualcoyotl-flight"
+    },
+    {
+      "id": "postclassic-children-questioned",
+      "prompt": "According to a story in Alva Ixtlilxochitl, how did Tezozomoc test the loyalty of Acolhua families?",
+      "answer": "He had young children asked about their ruler",
+      "distractors": [
+        "He made their lords swear oaths at Teotihuacan",
+        "He demanded a count of their fighting men",
+        "He had their painted histories burned"
+      ],
+      "explanation": "Children under nine repeated what their parents said at home, and some families were brutally punished. The fear this bred made followers hard to gather, Nezahualcoyotl told Itzcoatl, but it had also bred anger.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "postclassic-tezozomoc-grandsons",
+      "prompt": "After the war on Texcoco, whom did Tezozomoc set over most of the towns of the lake's eastern shore?",
+      "answer": "His own grandsons, by his daughter",
+      "distractors": [
+        "Mexica nobles loyal to Huitzilihuitl",
+        "Tepanec war captains from Azcapotzalco",
+        "Priests of the Tepanec temples"
+      ],
+      "explanation": "His daughter had been the Texcocan king's primary wife, so her sons were both Tezozomoc's grandsons and Nezahualcoyotl's half brothers. Nezahualcoyotl would later hunt down Tezozomoc's descendants wherever they ruled.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-tepanec-domain"
+    },
+    {
+      "id": "postclassic-polygyny-civil-war",
+      "prompt": "Why, in Townsend's analysis, did Tezozomoc's death set off a civil war among his sons?",
+      "answer": "Polygyny had bred rival half brothers",
+      "distractors": [
+        "He died without leaving a male heir of any kind",
+        "He left his throne to a Mexica grandson",
+        "Famine had emptied Azcapotzalco's stores"
+      ],
+      "explanation": "The system worked only while everyone agreed which wife was primary; when they did not, factions of half brothers fought, often with an ethnic edge, since the wives came from different city-states. The annals record such wars breaking out again and again.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "postclassic-place-unknown",
+      "prompt": "In Mexica songs, what was the \"place unknown\"?",
+      "answer": "Where war dead and the sacrificed went",
+      "distractors": [
+        "Aztlan, the lost homeland in the north",
+        "Tollan, the city of the old Toltecs",
+        "The far shore of the eastern sea"
+      ],
+      "explanation": "One song bids farewell to someone who \"hid himself\", that is, died, among the mesquite of the Seven Caves and flew on like a red flamingo to that place. The eagle and the jaguar in the song stand for the warrior tradition.",
+      "book": "townsend",
+      "chapter": 2
+    },
+    {
+      "id": "postclassic-chichen-where",
+      "kind": "where",
+      "prompt": "Where was Chichen Itza?",
+      "answer": "Chichen Itza, in the centre of the northern Yucatán peninsula",
+      "explanation": "It stands on the flat limestone plain of Yucatán, where cenotes such as its great well are the only open water. Mayapan lay about 93 km to the west.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-chichen-itza",
+      "tolerance_km": 50,
+      "core": true
+    },
+    {
+      "id": "postclassic-mayapan-where",
+      "kind": "where",
+      "prompt": "Where was Mayapan, the last great political capital of the Maya in Yucatán?",
+      "answer": "Mayapan, in north-western Yucatán, south-east of Mérida",
+      "explanation": "A wall about 9 km long enclosed the city, whose ruins lie about 40 km south-east of Mérida. Its lords kept houses there while governing their own provinces.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-mayapan",
+      "tolerance_km": 20
+    },
+    {
+      "id": "postclassic-cozumel-where",
+      "kind": "where",
+      "prompt": "Where is Cozumel, the island of pilgrimage shrines and neutral trade?",
+      "answer": "Cozumel, an island off the east coast of Yucatán",
+      "explanation": "Its shrines, above all to the goddess Ix Chel, drew pilgrims from across Yucatán, and Townsend counts it among the neutral trading stations of the coast. In 1519 Cortés's fleet sailed west from Cozumel.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-cozumel",
+      "tolerance_km": 40
+    },
+    {
+      "id": "postclassic-xicalango-where",
+      "kind": "where",
+      "prompt": "Where was Xicalango (Xicallanco), the neutral trading port where Nahua merchants lived among the Maya?",
+      "answer": "Xicalango, on the Laguna de Términos in south-western Campeche",
+      "explanation": "Near the old Olmec heartland, it let Nahua merchants trade central Mexican goods and enslaved captives for cacao, cloth, shells and rare feathers, though it lay in Maya country.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-xicalango",
+      "tolerance_km": 60
+    },
+    {
+      "id": "postclassic-qumarkaj-where",
+      "kind": "where",
+      "prompt": "Where was Q'umarkaj (Utatlán), the fortified capital of the K'iche' Maya?",
+      "answer": "Q'umarkaj, in the western highlands of Guatemala",
+      "explanation": "It stood on a plateau ringed by ravines near today's Santa Cruz del Quiché. The Spaniards under Pedro de Alvarado took it in 1524.",
+      "book": "stuart",
+      "chapter": 13,
+      "feature": "p2-qumarkaj",
+      "tolerance_km": 60
+    },
+    {
+      "id": "postclassic-tula-where",
+      "kind": "where",
+      "prompt": "Where was Tula, the Toltec city whose warrior columns resemble Chichen Itza's?",
+      "answer": "Tula, in Hidalgo, north of the Basin of Mexico",
+      "explanation": "Tula lies about 70 km north of Mexico City, on the route by which migrants from the north entered the basin. Chichen Itza is some 1,100 km to the east.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "p2-tula",
+      "tolerance_km": 40
+    },
+    {
+      "id": "postclassic-azcapotzalco-where",
+      "kind": "where",
+      "prompt": "Where was the town of Azcapotzalco?",
+      "answer": "Azcapotzalco, near the western shore of Lake Texcoco",
+      "explanation": "It lay only about 8 km north-west of the island of Tenochtitlan and is today a borough of Mexico City. Tlacopan, another Tepanec town, stood just to the south.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-azcapotzalco",
+      "tolerance_km": 5
+    },
+    {
+      "id": "postclassic-cuernavaca-where",
+      "kind": "where",
+      "prompt": "Where was Cuernavaca (Cuauhnahuac), the warm-country city that Huitzilihuitl fought?",
+      "answer": "Cuernavaca, in Morelos, south of the Basin of Mexico",
+      "explanation": "It lies over the southern mountain rim, about 60 km south of the Templo Mayor and much lower and warmer than the basin, which is why cotton grew there.",
+      "book": "townsend",
+      "chapter": 2,
+      "feature": "p2-cuernavaca",
+      "tolerance_km": 30
+    }
+  ]
+}

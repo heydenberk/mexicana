@@ -1,4 +1,5 @@
 import type { Feature, FeatureCollection, Geometry } from 'geojson';
+import type { Reading } from './books';
 
 export const FEATURE_TYPES = ['battle', 'city', 'route', 'boundary', 'uprising', 'economic', 'political'] as const;
 export type FeatureType = (typeof FEATURE_TYPES)[number];
@@ -52,6 +53,6 @@ export interface Era {
   file: string | null;
   bbox: [number, number, number, number];
   summary?: string;
-  /** Chapters of the companion book to read alongside the era, e.g. "chs. 1–3". */
-  reading?: string;
+  /** Chapters of the books to read alongside the era (see data/books.json). */
+  reading?: Reading[];
 }

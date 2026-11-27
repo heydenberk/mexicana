@@ -951,12 +951,12 @@
     },
     {
       "id": "mature-colony-chimalpahin",
-      "prompt": "Which Nahua annalist wrote that his people merely watched, marvelling at how the Spaniards were undone by their fear of a Black rising?",
-      "answer": "Domingo Chimalpahin",
+      "prompt": "How did the Nahua annalist Domingo Chimalpahin describe Spanish fears of a Black rising in Mexico City in 1612?",
+      "answer": "As needless panic that his people merely watched, marvelling",
       "distractors": [
-        "Fernando de Alva Ixtlilxóchitl",
-        "Hernando Alvarado Tezozómoc",
-        "Diego Muñoz Camargo"
+        "As a real conspiracy that Nahua nobles helped expose",
+        "As God's punishment for the city's sins",
+        "As a pretext invented to raise new taxes"
       ],
       "explanation": "Spanish officials' reports routinely conjured up hordes of rebellious Blacks and mestizos. Indigenous observers found the paranoia ridiculous.",
       "chapter": 7
@@ -1682,6 +1682,526 @@
       ],
       "explanation": "Balbuena's poem celebrated the rebuilt capital as one of the world's great cities. Another seventeenth-century chronicler simply called it the greatest city in the world.",
       "chapter": 5
+    },
+    {
+      "id": "mature-colony-coronation-1608",
+      "prompt": "What happened on Christmas Eve 1608 that alarmed Mexico City's Spaniards about the city's Black population?",
+      "answer": "A festive crowning of a Black king and queen",
+      "distractors": [
+        "A night procession of armed maroons",
+        "A fire set in the cathedral's sacristy at midnight",
+        "A mass escape from the textile mills"
+      ],
+      "explanation": "Dozens joined in the mock coronation, with paper crowns and decorated thrones, a custom with roots in West African and European carnival traditions. An inquiry found no real plot, but within months the city sent a force after the maroons near Puebla.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-conspiracy-1612"
+    },
+    {
+      "id": "mature-colony-protest-1611",
+      "prompt": "What brought hundreds of Black residents of Mexico City into the streets late in 1611?",
+      "answer": "A slaveholder's killing of an enslaved woman",
+      "distractors": [
+        "A ban on their confraternities' Easter processions",
+        "The hanging of a captured maroon leader",
+        "A new tax on free Black craftsmen"
+      ],
+      "explanation": "Led, it was said, by members of a Black confraternity, the marchers went to the royal palace and to the owner's house to demand justice, hurting no one. The audiencia did not investigate the death and instead ordered the protest leaders flogged, though their owners prevented it.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-conspiracy-1612"
+    },
+    {
+      "id": "mature-colony-crises-parallel",
+      "prompt": "What did the crises in Mexico City of 1564 and 1612 have in common, in Townsend's account?",
+      "answer": "A viceroy had just died; the audiencia ruled",
+      "distractors": [
+        "Both followed a great flood that swamped the city",
+        "Both began with a dispute over the tithe",
+        "Both were set off by the Inquisition"
+      ],
+      "explanation": "Velasco died in July 1564 and fray García Guerra in February 1612. Townsend argues that without a responsible viceroy, lesser and more frightened men in the audiencia were free to act.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-conspiracy-1612",
+      "core": true
+    },
+    {
+      "id": "mature-colony-edicts-1612",
+      "prompt": "Which rule did the authorities in Mexico City proclaim in April 1612, amid rumours of a Black rising?",
+      "answer": "No household could keep over two Black slaves",
+      "distractors": [
+        "Free Black people must pay double the Indian tribute",
+        "All Black men must serve in the militia",
+        "Slaves could no longer buy their freedom"
+      ],
+      "explanation": "The same proclamations forbade Black men to carry swords or wear Spanish collars and Black women to wear veils, and guards were posted at the city's entrances. No sitting viceroy, Townsend notes, would have so angered the wealthy slaveholders.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-conspiracy-1612"
+    },
+    {
+      "id": "mature-colony-tliltzitzin",
+      "prompt": "What word, apparently of his own coining, did Chimalpahin use for the Black men and women condemned in 1612?",
+      "answer": "In tliltzitzin, 'the poor blacks'",
+      "distractors": [
+        "In cimarrontin, 'the runaways'",
+        "In tlacotin, 'the slaves'",
+        "In tlacatecolo, 'the devils'"
+      ],
+      "explanation": "The affectionate ending -tzin expressed sympathy. Chimalpahin did not believe the far-fetched plot extracted under torture, and noted that the condemned denied it to the end.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-conspiracy-1612"
+    },
+    {
+      "id": "mature-colony-judges-list",
+      "prompt": "What did Chimalpahin do, for the only time in his writings, after the mass hanging of Black men and women in May 1612?",
+      "answer": "Listed every judge who condemned them",
+      "distractors": [
+        "Resigned his post at the church",
+        "Petitioned the king for mercy",
+        "Wrote a Nahuatl hymn for their burial"
+      ],
+      "explanation": "He had helped carry the bodies to burial at the hospital of Our Lady of Mercy. Elsewhere he wished evil men to be forgotten; here, Townsend suggests, he wanted their names kept for a final reckoning.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-conspiracy-1612",
+      "core": true
+    },
+    {
+      "id": "mature-colony-kept-inside",
+      "prompt": "According to Chimalpahin, what did the Mexica usually do with their anger at the abusive chaplain fray Gerónimo de Zárate?",
+      "answer": "Kept it to themselves and did not complain",
+      "distractors": [
+        "Rose against him in an open riot",
+        "Petitioned the king in Spain to have him removed",
+        "Took the case to the archbishop"
+      ],
+      "explanation": "Zárate had a confraternity head stripped and flogged in 1612, and the matter stayed hidden until a woman, María López, dared to accuse him before the judges. Townsend sees in Chimalpahin's phrase a rare avowal of the feelings the colonised had to hide.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-chimalpahin-1608",
+      "prompt": "In what year did Chimalpahin begin writing his great history of the Nahua peoples, after typhus killed his father and grandmother and floods swamped the city?",
+      "answer": "1608",
+      "distractors": [
+        "1598",
+        "1612",
+        "1624"
+      ],
+      "explanation": "Typhus in 1606 and the flood of 1607, followed by the deadly work on the drainage tunnel, seem to have convinced him that the past must be written down before it was lost. The work, now called the Ocho relaciones, was in Nahuatl, in the old year-count form.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-san-antonio-abad",
+      "core": true
+    },
+    {
+      "id": "mature-colony-reportorio",
+      "prompt": "Which book printed in Mexico in 1606, by the man later in charge of draining the valley, did Chimalpahin read and quote?",
+      "answer": "Martínez's Reportorio de los tiempos",
+      "distractors": [
+        "Bernardo de Balbuena's Grandeza mexicana",
+        "Torquemada's Monarquía indiana",
+        "Sahagún's Psalmodia christiana"
+      ],
+      "explanation": "Martínez's compendium on the history and nature of New Spain was drawn from European almanacs and encyclopedias; Townsend notes that its knowledge of the American past was thin beside Chimalpahin's.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-desague"
+    },
+    {
+      "id": "mature-colony-sermonario",
+      "prompt": "What did fray Juan Bautista do in his Sermonario en lengua mexicana (1606) that set it apart for Chimalpahin?",
+      "answer": "Credited the Nahua scholars who had helped him",
+      "distractors": [
+        "Printed the Nahuatl beside Maya glyphs",
+        "Told the history of the kings of Chalco and Amaquemecan",
+        "Attacked the Indigenous nobility"
+      ],
+      "explanation": "The friar named eight Nahua assistants, among them Antonio Valeriano. Most of the Nahuatl books printed since 1539 depended on such collaborators, who usually went unnamed.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-tezozomoc",
+      "prompt": "Which grandson of Moctezuma, a keeper of the Mexica royal genealogies, entrusted his knowledge and papers to Chimalpahin around 1609?",
+      "answer": "Hernando de Alvarado Tezozomoc",
+      "distractors": [
+        "Fernando de Alva Ixtlilxochitl",
+        "Antonio Valeriano",
+        "Juan Cano de Moctezuma"
+      ],
+      "explanation": "A son of the governor Huanitzin and of Moctezuma's daughter Francisca, he was then at least seventy and careful to say when he did not know something. Much of what he told Chimalpahin survives only in Chimalpahin's copies.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-san-antonio-abad",
+      "core": true
+    },
+    {
+      "id": "mature-colony-pageant-1600",
+      "prompt": "In a Mexico City pageant of 1600, sponsored by Juan Cano de Moctezuma to mark the new century, which figure did an elderly grandson of Moctezuma play, carried on a canopied litter?",
+      "answer": "Moctezuma himself",
+      "distractors": [
+        "Hernando Cortés",
+        "Cuauhtemoc",
+        "Nezahualcoyotl"
+      ],
+      "explanation": "The dancers could no longer perform the old dances as deftly as a generation earlier, and almost no one was left who remembered the world before 1519. Townsend presents the pageant as a moment of nostalgia and of loss.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-audience",
+      "prompt": "Whom did Chimalpahin imagine as the readers of his histories?",
+      "answer": "Indigenous Christians of the future",
+      "distractors": [
+        "Spanish judges hearing land lawsuits",
+        "The king and the Council of the Indies",
+        "Friars learning the Nahuatl language"
+      ],
+      "explanation": "He wrote mainly in Nahuatl and explained terms a later reader might not know. His great fear, Townsend writes, was a collective amnesia in which his people forgot they had ever had a complex history.",
+      "book": "townsend",
+      "chapter": 8,
+      "core": true
+    },
+    {
+      "id": "mature-colony-adam-eve",
+      "prompt": "Where did Chimalpahin insist that his history of the Nahua peoples must begin?",
+      "answer": "With Adam and Eve",
+      "distractors": [
+        "With the founding of Tenochtitlan",
+        "With the departure from Aztlan",
+        "With the arrival of Cortés"
+      ],
+      "explanation": "He held that all peoples descend from the same first couple and are equally God's creation; he even speculated that the Nahuas' ancestors had sailed from the edge of Europe before reaching Aztlan. The universality of the soul's worth was central to his Christianity.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-ome-tochtli",
+      "prompt": "To which Roman god did Chimalpahin compare the Nahua deity Ome Tochtli (Two Rabbit) for his readers?",
+      "answer": "Bacchus",
+      "distractors": [
+        "Mars",
+        "Saturn",
+        "Ceres"
+      ],
+      "explanation": "Ome Tochtli was one of the gods of pulque and drunkenness. Chimalpahin expected even Indigenous readers of the future to know classical gods from school better than their own ancestors' gods.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-chimalpahin-name",
+      "prompt": "What does the name Chimalpahin, taken from one of the annalist's great-great-grandfathers, mean?",
+      "answer": "Ran with a shield",
+      "distractors": [
+        "Rises like an eagle",
+        "Smoking shield",
+        "Shield flower"
+      ],
+      "explanation": "In full he styled himself don Domingo de San Antón Muñón Chimalpahin Cuauhtlehuanitzin: San Antón and Muñón honoured his church and its patron, the last two names lines of Chalca royalty. Cuauhtlehuanitzin, 'rises like an eagle', was a king from whom he descended through his mother.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-chimalpahin-stops",
+      "prompt": "About when did Chimalpahin stop keeping his record of current events, though he went on with his history of the ancient past?",
+      "answer": "About 1615",
+      "distractors": [
+        "About 1600",
+        "About 1640",
+        "About 1660"
+      ],
+      "explanation": "His last dated comment in the larger history is from 1631. Townsend suggests he may have found the record of his own times depressing and the Nahua past energising.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-chimalpahin-papers",
+      "prompt": "Chimalpahin's papers passed to a Texcocan mestizo historian, then to that man's son, and then to which creole scholar?",
+      "answer": "Carlos de Sigüenza y Góngora",
+      "distractors": [
+        "Juan de Torquemada",
+        "Lorenzo Boturini",
+        "Francisco Javier Clavijero, the Jesuit"
+      ],
+      "explanation": "Through Sigüenza the papers became known to European scholars, who, Townsend argues, took from them what suited their own picture of ancient Mexico. The historian who first received them was Fernando de Alva Ixtlilxochitl, who wrote in Spanish for Spanish readers.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-indigenous-city-1610",
+      "prompt": "Roughly how many Indigenous people were left in Mexico City by 1610, down from perhaps 60,000 in 1570?",
+      "answer": "20,000 to 25,000",
+      "distractors": [
+        "About 5,000",
+        "About 45,000",
+        "Over 100,000"
+      ],
+      "explanation": "The tax changes of the 1560s, the epidemic of 1576–77 and later outbreaks took a heavy toll, so that most of the former Tenochtitlan's people were no longer Indigenous. The city still had a large Indigenous population living beside Africans, Spaniards and Asians.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-liked-things",
+      "prompt": "Which new things did Nahuas of the colonial period say they especially liked, according to Townsend?",
+      "answer": "Eggs, cow's milk, candles and lockable boxes",
+      "distractors": [
+        "Wheat bread, wine, olive oil and soap",
+        "Horses, swords, mirrors and Venetian glass beads",
+        "Pigs, sugar, oranges and tobacco"
+      ],
+      "explanation": "Townsend uses such details, known from wills, to argue that the Nahuas were not crushed for ever by the conquest; city people also enjoyed new music from Africa and Europe and the colours of Asian silks.",
+      "book": "townsend",
+      "chapter": 8
+    },
+    {
+      "id": "mature-colony-tumult-1624",
+      "prompt": "Besides the quarrels at the top of the government, which hardships fed Mexico City's tumult of 1624, according to Townsend?",
+      "answer": "Crop failures and a whooping-cough epidemic",
+      "distractors": [
+        "A silver slump and unpaid soldiers",
+        "A pirate raid that closed the port of Veracruz",
+        "A new tax on pulque and meat"
+      ],
+      "explanation": "Deaths, especially of children, sent people into the streets, and floods followed; one Nahua writer joked that the viceroy had become a fish, since he had to go about by boat.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-riot-1624"
+    },
+    {
+      "id": "mature-colony-xoloco",
+      "prompt": "Which historic spot did the church of San Antonio Abad, where Chimalpahin lived and worked, occupy?",
+      "answer": "Where Moctezuma had come out to meet Cortés",
+      "distractors": [
+        "Where the Templo Mayor had stood",
+        "Where Cuauhtemoc was captured",
+        "Where the Spaniards fled the city on the Noche Triste"
+      ],
+      "explanation": "The church, finished in 1591, stood at Xoloco, at the city end of the causeway south to Iztapalapa and Chalco. Chimalpahin entered it at fourteen, soon became steward of its Indigenous congregation, and stayed until it closed in 1624.",
+      "book": "townsend",
+      "chapter": 8,
+      "feature": "e3-san-antonio-abad"
+    },
+    {
+      "id": "mature-colony-tlaxcala-annals",
+      "kind": "where",
+      "prompt": "Where was the last Nahua community still writing traditional year-by-year annals (xiuhpohualli) in the late seventeenth century?",
+      "answer": "Tlaxcala, east of Mexico City",
+      "explanation": "As a reward for siding with Cortés early, Tlaxcala was never given out in encomienda and had few Spanish residents, which helped its nobles keep the old historical tradition alive longest.",
+      "book": "townsend",
+      "chapter": 9,
+      "feature": "e3-tlaxcala-annals",
+      "core": true
+    },
+    {
+      "id": "mature-colony-zapata",
+      "prompt": "Who wrote hundreds of pages of Nahuatl annals in the seventeenth century, one of the last historians of the xiuhpohualli tradition?",
+      "answer": "Juan Buenaventura Zapata y Mendoza",
+      "distractors": [
+        "Diego Muñoz Camargo",
+        "Fernando de Alva Ixtlilxochitl",
+        "Hernando de Alvarado Tezozomoc"
+      ],
+      "explanation": "After him the tradition faded; by the later eighteenth century almost no one could write or read such a history, and towns needing old-looking papers to defend their lands paid workshops to make them.",
+      "book": "townsend",
+      "chapter": 9,
+      "feature": "e3-tlaxcala-annals"
+    },
+    {
+      "id": "mature-colony-sor-juana-nahuatl",
+      "prompt": "Besides Spanish and Latin, in which language did the most celebrated poet-nun of late seventeenth-century Mexico write some of her verse?",
+      "answer": "Nahuatl",
+      "distractors": [
+        "Maya",
+        "Otomí",
+        "Zapotec"
+      ],
+      "explanation": "Her Nahuatl was poor, but Townsend finds her wish to write it, and her Spanish-speaking readers' delight, telling: creoles and mestizos liked to imagine their city as heir to the Aztecs.",
+      "book": "townsend",
+      "chapter": 9
+    },
+    {
+      "id": "mature-colony-nojpeten",
+      "kind": "where",
+      "prompt": "Where was Nojpetén (Tayasal), the island capital of the last independent Maya kingdom?",
+      "answer": "Nojpetén, on Lake Petén Itzá in northern Guatemala (modern Flores)",
+      "explanation": "Ringed by forest between Yucatán and Guatemala, the Itza capital stood a few hundred metres from the ruins of the Classic kingdom of Ik'a', which Stuart thinks may have been the Itza's ancient homeland.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-conquest",
+      "core": true
+    },
+    {
+      "id": "mature-colony-itza-fall",
+      "prompt": "In what year did Spanish forces take the Itza capital on Lake Petén Itzá, ending the last independent Maya kingdom?",
+      "answer": "1697",
+      "distractors": [
+        "1618",
+        "1647",
+        "1712"
+      ],
+      "explanation": "Stuart puts the fall close to the turn of a k'atun 8 Ahau, a period long associated in Maya prophecy with great change. It came more than 170 years after the fall of Tenochtitlan.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-conquest",
+      "core": true
+    },
+    {
+      "id": "mature-colony-tziminchaak",
+      "prompt": "What was Tziminchaak ('Tapir of Thunder'), the stone idol the Itza venerated at Nojpetén?",
+      "answer": "An image of the horse Cortés left there",
+      "distractors": [
+        "A statue of the founder of their dynasty",
+        "A captured Spanish cannon",
+        "A Classic-period stela from Tikal"
+      ],
+      "explanation": "The Itza had treated the lame horse as a sacred being, offering it turkey, fish and flowers, and it starved; they then honoured its stone image in a shrine. Tzimin, 'tapir', became the Maya word for horse.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-kingdom"
+    },
+    {
+      "id": "mature-colony-orbita",
+      "prompt": "Which Franciscan smashed the Itza's most venerated stone idol at Nojpetén in the late 1610s, outraging the Itza nobles?",
+      "answer": "Juan de Orbita",
+      "distractors": [
+        "Andrés de Avendaño",
+        "Diego de Landa",
+        "Antonio Margil de Jesús"
+      ],
+      "explanation": "Orbita had come from Mérida with Bartolomé de Fuensalida to persuade the ruler to accept Spanish rule and Christianity. Tempers calmed for a while, but the two friars were later driven out and were lucky to escape alive.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-kingdom"
+    },
+    {
+      "id": "mature-colony-friars-katun",
+      "prompt": "How did the Franciscans sent from Mérida in the seventeenth century try to persuade the Itza to convert?",
+      "answer": "By citing k'atun prophecies of a time to convert",
+      "distractors": [
+        "By promising to give Mayapan back to them",
+        "By curing their sick with medicines brought from Mérida",
+        "By building a great church on their island"
+      ],
+      "explanation": "The friars studied Maya timekeeping and prophecy, knowing how the Itza read history through the recurring twenty-year k'atuns. Orbita's visits came as a k'atun 3 Ahau and the bak'tun ending 12.0.0.0.0 (1618) were arriving.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-kingdom",
+      "core": true
+    },
+    {
+      "id": "mature-colony-kanek-reply",
+      "prompt": "How did the Itza ruler Kanek' answer the Franciscans who urged him to convert around 1618?",
+      "answer": "The prophesied time had not yet come",
+      "distractors": [
+        "He would convert if Spain paid him tribute",
+        "Only his high priest could decide it",
+        "His gods had already accepted Christ"
+      ],
+      "explanation": "He told them that they were living in a k'atun 3 Ahau and that the age foretold for giving up the old gods was not near. Stuart sees the exchange as the friars' and the Itza's shared use of the calendar for their own ends.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-kingdom",
+      "core": true
+    },
+    {
+      "id": "mature-colony-katun-8-ahau",
+      "prompt": "To which k'atun did the Itza prophecies tie the giving up of their old gods?",
+      "answer": "K'atun 8 Ahau",
+      "distractors": [
+        "K'atun 3 Ahau",
+        "K'atun 11 Ahau",
+        "K'atun 13 Ahau"
+      ],
+      "explanation": "K'atun 3 Ahau was the age current in 1618; the next k'atun 8 Ahau came round in 1697, the year Nojpetén fell. Opportunism, Stuart notes, worked on both sides of these negotiations.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-kingdom"
+    },
+    {
+      "id": "mature-colony-8-ahau-meaning",
+      "prompt": "In the Yucatec Maya chronicles, what did Mayapan, Chichen Itza and Chakanputun have in common?",
+      "answer": "Each was abandoned in a k'atun of the same name",
+      "distractors": [
+        "Each was destroyed by a hurricane",
+        "Each was ruled by the Cocom family",
+        "Each fell to the Spaniards in the 1540s"
+      ],
+      "explanation": "The chronicles say each was abandoned in a k'atun 8 Ahau, which is why that k'atun was dreaded as a time of upheaval. Because k'atuns of the same name recurred about every 256 years, Maya historians folded events of the same k'atun together, much as they used them for prophecy.",
+      "book": "stuart",
+      "chapter": 13
+    },
+    {
+      "id": "mature-colony-avendano",
+      "prompt": "Which Franciscan travelled from Mérida to Nojpetén in the 1690s to negotiate with a new Kanek'?",
+      "answer": "Andrés de Avendaño",
+      "distractors": [
+        "Juan de Orbita",
+        "Bartolomé de Fuensalida",
+        "Diego de Landa"
+      ],
+      "explanation": "Avendaño came from Mérida some four k'atuns after Orbita and Fuensalida. The new Kanek' accepted the old prophecies, but divisions in his court and among the Itza's allies opened the way for Spanish attack.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-kingdom"
+    },
+    {
+      "id": "mature-colony-kanek-receptive",
+      "prompt": "Why was the Itza ruler more ready to deal with Spain in the 1690s, in Stuart's view?",
+      "answer": "Spanish armies were closing in; he wanted trade",
+      "distractors": [
+        "An epidemic had just killed all of his high priests",
+        "His heir had been baptised in Mérida",
+        "The Kowoj had already overthrown him"
+      ],
+      "explanation": "Spanish forces were pushing into the Petén from Yucatán and Guatemala, and the Itza ruler was willing to open trade routes north to Yucatán, where his ancestors had once ruled.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-kingdom"
+    },
+    {
+      "id": "mature-colony-itza-extent",
+      "prompt": "How large was the Itza kingdom in its last two centuries, in Stuart's view?",
+      "answer": "It ruled most of the central Petén",
+      "distractors": [
+        "Only the island of Nojpetén itself",
+        "All Yucatán south of Mérida",
+        "The Guatemalan highlands to the Pacific"
+      ],
+      "explanation": "From Nojpetén the Itza ruled the lake district through a network of alliances; Stuart suggests the kingdom may have been bigger than any of the lordships of Yucatán at the time. Its isolation from Spanish authority kept it independent.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-kingdom"
+    },
+    {
+      "id": "mature-colony-villagutierre",
+      "prompt": "What was published in Madrid in 1701 about the Itza?",
+      "answer": "Villagutierre's history of the conquest",
+      "distractors": [
+        "The first printed Itza Maya grammar",
+        "Landa's Relación de las cosas de Yucatán",
+        "A royal decree freeing the Itza captives"
+      ],
+      "explanation": "Juan de Villagutierre Soto-Mayor's Historia de la conquista de la provincia de el Itza appeared only four years after the event. Landa's Relación, by contrast, was not published until the nineteenth century.",
+      "book": "stuart",
+      "chapter": 12
+    },
+    {
+      "id": "mature-colony-tayasal-name",
+      "prompt": "What does the name Tayasal, used for the Itza capital on Lake Petén Itzá, mean?",
+      "answer": "At the place of the Itza",
+      "distractors": [
+        "Lake of the windy waters",
+        "Island of the tapir",
+        "Well of the Itza"
+      ],
+      "explanation": "The name comes from Maya Ta-Itza'. Stuart uses Tayasal for the Itza capital on the island of modern Flores; most historians call the island town Nojpetén and keep Tayasal for the Classic ruins across the water. 'Well of the Itza' is Chichen Itza, and 'Windy Waters' (Ik'a') was the Classic name of the lake's kingdom.",
+      "book": "stuart",
+      "chapter": 12,
+      "feature": "e3-itza-conquest"
     }
   ]
 }

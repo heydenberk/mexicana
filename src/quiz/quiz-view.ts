@@ -1,6 +1,7 @@
 // A quiz: ten cards drawn from one era's deck, multiple choice or found on the map, then a score and a review.
 import { ERAS } from '../data';
-import { formatSpan } from '../dates';
+import { readingHtml } from '../books';
+import { formatSpan, formatYears } from '../dates';
 import { esc } from '../html';
 import { $, clearMap, feature, fit, isNarrow, pointOf, setLayout, showFeature, stopGuessing, takeGuess, type LngLat } from './map';
 import { decks } from './catalog';
@@ -62,7 +63,7 @@ function progressHtml() {
 
 function eraLine() {
   const era = ERAS[state.eraIndex];
-  return `<div class="quiz-top"><a class="link" href="#">All eras</a><span class="quiz-era">Quiz · ${esc(era.title)}, ${era.start}–${era.end}</span></div>`;
+  return `<div class="quiz-top"><a class="link" href="#">All eras</a><span class="quiz-era">Quiz · ${esc(era.title)}, ${formatYears(era.start, era.end)}</span></div>`;
 }
 
 function renderQuestion() {
@@ -191,7 +192,7 @@ function renderResults() {
     ${eraLine()}
     <div class="results-score"><span class="big">${right}</span><span class="of">/ ${total}</span></div>
     <p class="results-verdict">${esc(verdict(right, total))}</p>
-    ${era.reading ? `<p class="muted small">To read: Gillingham, <cite>Mexico: A 500-Year History</cite>, ${esc(era.reading)}.</p>` : ''}
+    ${era.reading?.length ? `<p class="muted small">To read: ${readingHtml(era.reading, 'full')}.</p>` : ''}
     <div class="results-actions">
       ${missedCount ? `<a class="primary" href="#study=${esc(era.id)}">Review ${missedCount === 1 ? 'the card' : `the ${missedCount} cards`} you missed</a>` : ''}
       <button id="again" class="secondary">New quiz</button>

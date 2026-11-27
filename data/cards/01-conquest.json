@@ -1165,21 +1165,21 @@
     },
     {
       "id": "conquest-kidnap",
-      "prompt": "About how long after entering Tenochtitlan did Cortés and his captains take Moctezuma prisoner?",
+      "prompt": "By the accounts of Cortés and Bernal Díaz, which Gillingham follows, about how long after entering Tenochtitlan did the Spaniards take Moctezuma prisoner?",
       "answer": "About a week",
       "distractors": [
         "About seven months",
         "About a year",
         "On the day they arrived"
       ],
-      "explanation": "Feeling trapped in the heart of a warlike city, they offered him prison or death. He went along with the fiction that he stayed with them freely and became a puppet, though he still handled minor affairs.",
+      "explanation": "Feeling trapped in the heart of a warlike city, they offered him prison or death. He went along with the fiction that he stayed with them freely and became a puppet, though he still handled minor affairs. Townsend, following Francis Brooks, doubts this and argues that he was put in irons only in spring 1520.",
       "chapter": 1,
       "core": true,
       "feature": "e1-meeting"
     },
     {
       "id": "conquest-kidnap-pretext",
-      "prompt": "What pretext did Cortés use when he took Moctezuma prisoner in Tenochtitlan?",
+      "prompt": "What pretext did Cortés give, in his own account, for taking Moctezuma prisoner in Tenochtitlan?",
       "answer": "A Mexica attack on the Spaniards at Veracruz",
       "distractors": [
         "A plot uncovered at Cholula",
@@ -1774,6 +1774,1381 @@
       "explanation": "Moctezuma's envoys soon arrived with gifts. The Spaniards' town was later moved up the coast, then to La Antigua, and finally back to the present site of Veracruz.",
       "chapter": 1,
       "feature": "e1-veracruz-landing"
+    },
+    {
+      "id": "conquest-malintzin-mother",
+      "prompt": "Townsend notes that the girl who became Malintzin had a high-ranking Nahua father. Why was she still vulnerable to being given away as a child?",
+      "answer": "Her mother was of low rank, probably a slave",
+      "distractors": [
+        "She had been born on an unlucky day in the calendar",
+        "Her father had rebelled against the Mexica",
+        "She was an orphan raised by merchants"
+      ],
+      "explanation": "In polygynous Nahua noble households the children of lesser wives and enslaved women were the first to be surrendered when an altepetl had to make peace or pay off an aggressor. Townsend thinks this is how Malintzin was lost to her family when the Mexica pressed on Coatzacoalcos.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-coatzacoalcos"
+    },
+    {
+      "id": "conquest-xicallanco",
+      "prompt": "At which neutral trading port on the southern Gulf coast, home to many Nahua merchants, was the young Malintzin sold to Maya buyers?",
+      "answer": "Xicallanco",
+      "distractors": [
+        "Champoton",
+        "Cempoala",
+        "Coatzacoalcos"
+      ],
+      "explanation": "Xicallanco, on the Laguna de Términos, was a market town that warring kingdoms left alone because all their merchants needed it. From there Malintzin was taken to the Chontal Maya town of Potonchan.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-xicallanco-currency",
+      "prompt": "Which two goods served as currency at Gulf-coast trading ports such as Xicallanco, according to Townsend?",
+      "answer": "Cacao beans and cotton cloth",
+      "distractors": [
+        "Copper axes and jade beads",
+        "Gold dust and cakes of salt",
+        "Obsidian blades and feathers"
+      ],
+      "explanation": "Cacao beans counted as small change and lengths of cotton cloth as larger units of value across Mesoamerica. An enslaved child could be bought with either.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-chontal",
+      "prompt": "Which Maya people, whose nobles were almost all wealthy merchants, have been nicknamed the \"Phoenicians of Mesoamerica\"?",
+      "answer": "The Chontal Maya",
+      "distractors": [
+        "The Yucatec Maya",
+        "The K'iche' Maya",
+        "The Tzotzil Maya"
+      ],
+      "explanation": "The Chontal of the Tabasco and Campeche coast lived by canoe-borne trade. Their town of Potonchan was where Cortés fought his first major battle in Mexico and where Malintzin had been enslaved.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-centla"
+    },
+    {
+      "id": "conquest-champoton-1517",
+      "prompt": "Where did Chontal Maya warriors beat off the Spanish expedition of 1517, leaving many of its men wounded?",
+      "answer": "Champoton",
+      "distractors": [
+        "Cozumel",
+        "Coatzacoalcos",
+        "Xicallanco"
+      ],
+      "explanation": "News travelled fast by canoe along the coast, so Potonchan heard of the hairy-faced strangers who had been repulsed at Champoton with many dead on both sides. The Chontal needed to look invulnerable to their neighbours, which shaped how they met the Spaniards in 1518 and 1519.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-potonchan-horses",
+      "prompt": "What decided the battle between Cortés's men and the Chontal Maya near Potonchan in March 1519?",
+      "answer": "Horsemen landed by night charged from the rear",
+      "distractors": [
+        "Cannon fired from the ships anchored in the river",
+        "A surprise attack by Totonac allies",
+        "The death of the Chontal war leader"
+      ],
+      "explanation": "The Spaniards had swung about ten horses ashore in slings under cover of darkness. When the riders struck the Chontal from behind on open ground, the warriors had to withdraw. The Chontal lost more than 220 warriors in a few hours, by Cortés's first count, a loss they could not afford, and sued for peace.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-centla"
+    },
+    {
+      "id": "conquest-malinalli",
+      "prompt": "What does Townsend say about the popular idea that Malintzin's birth name was Malinalli?",
+      "answer": "There is no evidence for it",
+      "distractors": [
+        "Her baptismal record confirms it",
+        "Cortés gives it in his first letter",
+        "The Lienzo de Tlaxcala records it"
+      ],
+      "explanation": "Spaniards did not ask captives their former names before baptising them, and Townsend notes that Nahuas avoided giving the name Malinalli because it boded ill. Her Christian name Marina, said with Nahuatl sounds, became Malintzin.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-puertocarrero",
+      "prompt": "To which Spaniard did Cortés give Malintzin as soon as she was handed over at Potonchan?",
+      "answer": "Alonso Hernández de Puertocarrero",
+      "distractors": [
+        "Pedro de Alvarado",
+        "Cristóbal de Olid",
+        "Gonzalo de Sandoval"
+      ],
+      "explanation": "Puertocarrero was a cousin of the Count of Medellín, the highest-born man on the expedition, and Cortés courted him with gifts. Townsend stresses that the women's baptism was followed at once by their distribution as concubines.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-puertocarrero-spain",
+      "prompt": "Why did Cortés send Alonso Hernández de Puertocarrero back to Spain in the summer of 1519?",
+      "answer": "His rank gave him standing to plead with the king",
+      "distractors": [
+        "He was the Cuban governor's nephew and spy",
+        "He was the fleet's only trained navigator",
+        "He was a friar with powerful friends at the papal court"
+      ],
+      "explanation": "Puertocarrero could argue the expedition's case against the governor of Cuba and arrange for more men, horses and arms. Townsend's point is that a few hundred Spaniards could never defeat the Mexica on their own; they needed Europe behind them.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-aguilar-fails",
+      "prompt": "Why was Jerónimo de Aguilar unable to interpret when Moctezuma's envoys first came out to Cortés's ships off Veracruz?",
+      "answer": "They spoke Nahuatl, not a Maya language",
+      "distractors": [
+        "They would speak only to Cortés in person",
+        "He had fallen ill with fever on the voyage",
+        "Their lords forbade them to talk to strangers"
+      ],
+      "explanation": "Aguilar knew only the Yucatec Maya he had learned as a captive, and the expedition had sailed out of the Maya lands without realising it. Malintzin, whose first language was Nahuatl, chose to speak up, and from that hour she was indispensable.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-veracruz-landing"
+    },
+    {
+      "id": "conquest-coast-watched",
+      "prompt": "Why were Moctezuma's envoys able to reach Cortés's fleet within half an hour of its anchoring off Veracruz in April 1519?",
+      "answer": "He had had that spot watched since 1518",
+      "distractors": [
+        "Totonac pilots had guided the fleet in",
+        "Cozumel's lords had sent word of the fleet",
+        "His envoys happened to be trading there"
+      ],
+      "explanation": "The 1518 expedition had stopped at the same anchorage, and Moctezuma had posted lookouts there ever since. Spanish and Nahuatl sources agree on the speed of his response.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-veracruz-landing"
+    },
+    {
+      "id": "conquest-malintzin-motive",
+      "prompt": "What does Townsend think most likely moved Malintzin to begin interpreting for the Spaniards?",
+      "answer": "Her own survival in a precarious position",
+      "distractors": [
+        "Cortés's promise to make her rich",
+        "Loyalty to her Chontal Maya owners",
+        "A wish to be taught the Christian faith"
+      ],
+      "explanation": "As a slave concubine she could be passed from man to man; as the one person who could talk to the Nahuas she earned the expedition's respect and helped keep it, and herself, alive. Cortés's secretary later claimed she did it for the riches Cortés promised.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-malintzin-traitor",
+      "prompt": "Why does Townsend reject the common modern Mexican view of Malintzin as a traitor to her people?",
+      "answer": "Her world had no shared \"Indian\" side to betray",
+      "distractors": [
+        "She secretly worked to protect the Mexica",
+        "She interpreted only under threat of death",
+        "She was born to Spanish castaways living in Yucatán"
+      ],
+      "explanation": "Mesoamericans saw themselves as members of altepetl, not as \"Indians\", and the Mexica were the enemies who had cost Malintzin her family. No one at the time expressed surprise at the side she chose.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-nican-titlaca",
+      "prompt": "Which Nahuatl phrase, meaning \"we people here\", did Indigenous people begin to use to set themselves apart from the newcomers?",
+      "answer": "Nican titlaca",
+      "distractors": [
+        "Macehualtin",
+        "Pipiltin",
+        "Tlatoque"
+      ],
+      "explanation": "Before contact there was no need for a word covering all the peoples of the Americas. Moctezuma's messengers described Malintzin as \"one of us people here\", meaning only that she was not from across the sea, not that she owed the Mexica loyalty.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-war-room",
+      "prompt": "According to Townsend, how did Moctezuma respond in 1519 to his envoys' first report on the strangers at the coast?",
+      "answer": "He set up relays of scouts and a war room",
+      "distractors": [
+        "He ordered sacrifices to greet a returning god",
+        "He prepared to abandon his capital",
+        "He sent an army to the coast at once"
+      ],
+      "explanation": "A man who had been young at the time remembered that messengers were always arriving and leaving and the ruler was always listening to reports. Townsend presents Moctezuma as a disciplined, well-informed ruler, not a fatalist.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-sermon",
+      "prompt": "Why did Moctezuma cut short the Spaniards' first attempt to preach Christianity to him in Tenochtitlan?",
+      "answer": "His scouts had already reported it to him",
+      "distractors": [
+        "He forbade any talk of gods inside his palace",
+        "Malintzin refused to translate the sermon",
+        "His priests interrupted it with a festival"
+      ],
+      "explanation": "Moctezuma's agents on the coast had listened to the instruction given by the expedition's priest, translated by Aguilar and Malintzin, and repeated it to him. It is a small sign of how thorough his intelligence network was.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-only-contemporary",
+      "prompt": "What does Townsend call the only surviving European account written while the events of 1519–21 were unfolding?",
+      "answer": "Cortés's letters to the king",
+      "distractors": [
+        "Bernal Díaz's True History",
+        "Gómara's life of Cortés",
+        "Motolinía's History of the Indians"
+      ],
+      "explanation": "Every other Spanish account was written years or decades later by older men. Cortés wrote on the spot, though with his own legal and political interests in view.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-cortes-no-god",
+      "prompt": "What did Cortés's own letters to the king say about Indigenous people taking him for a god?",
+      "answer": "Nothing; he never made that claim",
+      "distractors": [
+        "That Moctezuma hailed him as Quetzalcoatl",
+        "That the Tlaxcalans offered him sacrifices",
+        "That the priests of Cholula called him a god"
+      ],
+      "explanation": "Townsend uses this silence as a key piece of evidence: the one man with every reason to boast of being worshipped did not say so in the letters he wrote at the time.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-god-story-origin",
+      "prompt": "When does Townsend find the story that the Indigenous people took the Spaniards for gods first appearing in writing?",
+      "answer": "In friars' writings of the 1540s",
+      "distractors": [
+        "In Cortés's first letter of 1519",
+        "In Mexica codices painted before 1519",
+        "In Tlaxcalan annals of the early 1520s"
+      ],
+      "explanation": "The Franciscan Toribio de Benavente (Motolinía) wrote in the 1540s that the people thought their god was coming by sea, the white sails being his temples. The idea spread later to the Indigenous students of the Franciscans; watching it grow from source to source is part of Townsend's case that it was invented.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-god-story-appeal",
+      "prompt": "Why, in Townsend's view, did Europeans find the story that the Indigenous people had worshipped the Spaniards so appealing?",
+      "answer": "It freed the invaders from guilt",
+      "distractors": [
+        "It proved the friars' missions were succeeding",
+        "It matched prophecies in the Book of Revelation",
+        "It explained the gold found in the temples"
+      ],
+      "explanation": "If the newcomers had been welcomed as gods, nothing that followed needed to trouble a European conscience. Townsend sets it among many flattering tales in the history of colonialism.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": false
+    },
+    {
+      "id": "conquest-omens-writers",
+      "prompt": "Who first wrote down, in the 1560s and 1570s, that terrifying omens had paralysed the Mexica before 1519?",
+      "answer": "Indigenous students of the friar Sahagún",
+      "distractors": [
+        "Spanish conquistadors writing memoirs",
+        "Mexica priests before the conquest",
+        "Tlaxcalan lords in petitions to the king"
+      ],
+      "explanation": "The young Nahua scholars who compiled the Florentine Codex came from families that had lost everything, and they wanted to understand how their forebears had fallen. Earlier Nahua histories written privately say nothing of such omens.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-omens-classical",
+      "prompt": "What does Townsend point out about the omens that Sahagún's students said had foretold the conquest?",
+      "answer": "They echo tales in Greek and Latin books",
+      "distractors": [
+        "They match entries in pre-conquest codices",
+        "Spanish soldiers' letters confirm them",
+        "They come from Maya books of prophecy"
+      ],
+      "explanation": "The Franciscan school at Tlatelolco had classical texts in its library, and the portents echo them. When the same students began recording old men who had fought, their accounts became concrete and practical.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-grijalva-quetzalcoatl",
+      "prompt": "In the version told by Sahagún's students, which Spanish captain was supposedly taken for the returning Quetzalcoatl?",
+      "answer": "Juan de Grijalva, in 1518",
+      "distractors": [
+        "Hernán Cortés, in 1519",
+        "Francisco Hernández de Córdoba, in 1517",
+        "Pánfilo de Narváez, in 1520"
+      ],
+      "explanation": "The students knew from their own records that strangers had come in each of the years before Cortés, and they attached the story to the second captain. Townsend sees the muddle as a sign of a late, borrowed tale.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-teules",
+      "prompt": "Spaniards later cited the Nahuas' word for them, \"teules\" (from teotl), as proof they were seen as gods. What else could teotl mean, according to Townsend?",
+      "answer": "A god's stand-in, or someone of uncanny power",
+      "distractors": [
+        "A foreign merchant come to trade in the markets",
+        "A bearded man from the east",
+        "A warrior who has taken captives"
+      ],
+      "explanation": "In ritual a teotl could be the person who stood for a god and was destined for sacrifice; elsewhere the word suggested a sorcerer's strange power. The first Spaniards understood this: an early royal letter to Cortés used \"teules\" for Indigenous priests. Nahuas named people after their home town, and lacking one for the newcomers, they called them agents of a god.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-grandchildren-why",
+      "prompt": "Why, according to Townsend, did Indigenous writers of the later sixteenth century take up the story that their ancestors had mistaken the Spaniards for gods?",
+      "answer": "It explained defeat without implying inferiority",
+      "distractors": [
+        "Their Spanish teachers paid them to write it",
+        "It helped their families win lawsuits over land",
+        "The Inquisition's censors required them to write it"
+      ],
+      "explanation": "They knew both peoples too well to believe the Spaniards were smarter or braver. A tragic religious error by their grandparents seemed a better explanation than any they had.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-farming-gap",
+      "prompt": "By Townsend's estimate, about how long had people in the Americas been full-time farmers by 1519, compared with some ten thousand years in parts of the Old World?",
+      "answer": "About 3,000 years",
+      "distractors": [
+        "About 300 years",
+        "About 1,000 years",
+        "About 6,000 years"
+      ],
+      "explanation": "The longer history of settled life in Eurasia meant larger populations and an accumulation of technologies, from steel and ships to printing presses. Townsend likens 1519 to Renaissance Europe meeting the ancient Sumerians, and sees this gap, not any difference in intelligence, behind the outcome.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-malinche-name",
+      "prompt": "How did the Spanish name Marina turn into \"Malinche\"?",
+      "answer": "Nahuas said Malintzin; Spaniards heard Malinche",
+      "distractors": [
+        "From Malinalli, the name she was given at birth",
+        "From a Maya word meaning one who interprets",
+        "From the mountain where she was born"
+      ],
+      "explanation": "Nahuatl had no r, so Marina became Malina, with the honorific -tzin added. Spanish speakers, lacking the tz sound, heard Malinchi or Malinche. The volcano La Malinche was named after her, not the other way round.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-cortes-malinche",
+      "prompt": "By what name did many Indigenous people address Cortés himself, to the Spaniards' confusion?",
+      "answer": "Malinche",
+      "distractors": [
+        "Tonatiuh",
+        "Tlacatecatl",
+        "Xicotencatl"
+      ],
+      "explanation": "To the altepetl the expedition dealt with, the woman who did the talking seemed to be the most important member of the party, so her name was applied to the man she spoke for. (Tonatiuh, \"the Sun\", was the Nahuas' name for Pedro de Alvarado.)",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-cortes-silence",
+      "prompt": "Why did Cortés mention Malintzin as little as possible in his letters to the king?",
+      "answer": "He did not want to admit how much he needed her",
+      "distractors": [
+        "Royal law forbade naming enslaved people in letters",
+        "She had asked him not to name her",
+        "He did not learn her name until 1521"
+      ],
+      "explanation": "He named her only where an interpreter had to have been present for his story to make sense. Townsend argues that without her the expedition could not have succeeded.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-high-register",
+      "prompt": "Besides her Nahuatl and Maya, what made Malintzin an exceptional interpreter, in Townsend's account?",
+      "answer": "Command of the nobility's formal speech",
+      "distractors": [
+        "Fluency in Purépecha and Otomí",
+        "Training as a Mexica scribe",
+        "Years of study with a Spanish priest in Cuba"
+      ],
+      "explanation": "As a nobleman's daughter she could handle the high register of Nahuatl used among lords, with its own grammar and courtesies. She also learned Spanish from Aguilar within a few months.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-good-men",
+      "prompt": "Which principle of Spanish law did Cortés rely on when his men founded the town of Villa Rica de la Vera Cruz and asked him to lead them inland?",
+      "answer": "Good men of the land could act for the common good",
+      "distractors": [
+        "Anyone who founded a town owned its gold",
+        "The king owned every land his subjects found",
+        "A captain's word outranked a royal governor's orders"
+      ],
+      "explanation": "Spanish political thought held that a community's leading men might set aside a ruler who behaved outrageously. Cortés, who had trained with a notary, had his men demand a town and his leadership so that he answered to the king rather than to Cuba.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-veracruz-landing"
+    },
+    {
+      "id": "conquest-caribbean-poor",
+      "prompt": "Why, according to Townsend, were hundreds of landless Spaniards so eager to sail west with Cortés in 1519?",
+      "answer": "The islands had too little wealth to go round",
+      "distractors": [
+        "The king had promised noble titles to settlers",
+        "A famine had struck the colonists in Cuba",
+        "They were fleeing the Inquisition in Cuba"
+      ],
+      "explanation": "Some five thousand Spaniards now lived on the islands, and most had little. Disappointed men were dangerous to their own leaders, so Cortés needed to find them riches.",
+      "book": "townsend",
+      "chapter": 4
+    },
+    {
+      "id": "conquest-tlaxcala-wall",
+      "prompt": "What marked the Tlaxcalan border that the Spaniards reached in 1519?",
+      "answer": "A long stone wall",
+      "distractors": [
+        "A chain of hilltop forts",
+        "A ditch lined with stakes",
+        "A river with one bridge"
+      ],
+      "explanation": "The Spaniards described a stone wall about nine feet high, broad at the base and narrow at the top, stretching as far as they could see. The Totonacs assured them that the Tlaxcalans hated the Mexica.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-tlaxcala-battles"
+    },
+    {
+      "id": "conquest-otomi",
+      "prompt": "Whom did Tlaxcalan messengers blame for the first attack on Cortés's scouts at their border in 1519?",
+      "answer": "Otomí living in Tlaxcala",
+      "distractors": [
+        "Mexica spies in disguise",
+        "Raiders from Huexotzinco",
+        "Hired warriors from Cholula"
+      ],
+      "explanation": "The apology was a ruse: a large Tlaxcalan army attacked the next morning. Townsend stresses that the Mexica's enemies did not rally to the Spaniards at once, but only after testing them in battle.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-tlaxcala-battles"
+    },
+    {
+      "id": "conquest-night-raids",
+      "prompt": "What did Cortés do at night during the battles with the Tlaxcalans in 1519?",
+      "answer": "Rode out to burn nearby villages",
+      "distractors": [
+        "Sent envoys to Moctezuma for help",
+        "Moved his camp up into the hills",
+        "Held masses over his wounded men"
+      ],
+      "explanation": "He boasted to the king of burning five or six small places one night and more than ten another. Townsend notes the terror these raids caused, including in a village whose women and children ran out into the streets.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-tlaxcala-battles"
+    },
+    {
+      "id": "conquest-tlaxcala-peace",
+      "prompt": "According to Townsend, what finally ended the fighting between the Spaniards and Tlaxcala in 1519?",
+      "answer": "Malintzin calling out an offer of peace",
+      "distractors": [
+        "Cortés taking one of the four Tlaxcalan kings hostage",
+        "The death of their war leader in battle",
+        "The Spaniards running out of powder"
+      ],
+      "explanation": "Riding with Cortés, Malintzin called out that the strangers offered friendship. Something she said convinced the Tlaxcalans, and talks began the next morning. Her people of Coatzacoalcos had once traded with Tlaxcala, which may have helped them trust her.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-tlaxcala-battles",
+      "core": true
+    },
+    {
+      "id": "conquest-cholula-huexotzinco",
+      "prompt": "Which two former allies of Tlaxcala had gone over to Moctezuma's side not long before 1519?",
+      "answer": "Cholula and Huexotzinco",
+      "distractors": [
+        "Texcoco and Chalco",
+        "Cempoala and Tepeaca",
+        "Tlacopan and Xochimilco"
+      ],
+      "explanation": "Facing destruction, both had made peace with the Mexica and fought against Tlaxcala. That grudge helps explain the Tlaxcalans' eagerness for the attack on Cholula.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-tlaxcala-state"
+    },
+    {
+      "id": "conquest-luisa",
+      "prompt": "By what baptismal name was the Tlaxcalan princess whom Cortés gave to Pedro de Alvarado in 1519 known?",
+      "answer": "Luisa",
+      "distractors": [
+        "Marina",
+        "Isabel",
+        "Francisca"
+      ],
+      "explanation": "She was a daughter of Xicotencatl, lord of Tizatlan, and the most important of the women the Tlaxcalans offered. She stayed with Alvarado through the war and, like Malintzin, was treated as one of the Spaniards' most valuable assets.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-tizatlan"
+    },
+    {
+      "id": "conquest-women-treaty",
+      "prompt": "How did the Tlaxcalans understand the noblewomen and slave girls they gave to the Spaniards in 1519?",
+      "answer": "As the embodiment of a treaty of alliance",
+      "distractors": [
+        "As tribute owed to a conqueror",
+        "As hostages to be returned after the war",
+        "As offerings to the strangers' god"
+      ],
+      "explanation": "The princesses were meant to be married to the Spanish leaders, binding the two peoples. Tlaxcalan artists later painted the scene, with the women named, on the walls of Xicotencatl's palace at Tizatlan and on bark paper.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-tizatlan"
+    },
+    {
+      "id": "conquest-tribute-offer",
+      "prompt": "What did Moctezuma offer the Spaniards after they allied with Tlaxcala in 1519, on condition that they not enter his lands?",
+      "answer": "Annual tribute of gold, silver, slaves and cloth",
+      "distractors": [
+        "A Mexica princess as a bride for Cortés",
+        "Free passage across his lands to the Pacific coast",
+        "A joint war against Tlaxcala"
+      ],
+      "explanation": "Moctezuma assumed, as a Mesoamerican ruler would, that the strangers were after tribute. The offer was a heavy drain on his resources, and the Spaniards turned it down.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-no-battle",
+      "prompt": "Why, in Townsend's view, could Moctezuma not risk a battle with the Spaniards near Tenochtitlan?",
+      "answer": "Looking weak at home would cost him his allies",
+      "distractors": [
+        "His priests forbade war in a year of drought",
+        "His armies were away at war in the distant Maya lands",
+        "He believed Cortés to be a returning god"
+      ],
+      "explanation": "Even a victory would have cost enormous casualties in full view of the altepetl of the basin, whose loyalty depended on Mexica invincibility. Townsend finds no evidence for the scholarly idea that a fatalistic culture paralysed him; he tried to keep the strangers away with gifts and tribute.",
+      "book": "townsend",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "conquest-cholula-old-woman",
+      "prompt": "According to Cortés, how did Malintzin learn of a planned ambush at Cholula in 1519?",
+      "answer": "From an old woman of the city",
+      "distractors": [
+        "From a captured Mexica spy",
+        "From a priest of Quetzalcoatl",
+        "From a Totonac porter"
+      ],
+      "explanation": "Townsend thinks it plausible that Moctezuma ordered the Cholulans to attack, but equally possible that the Tlaxcalans, who wanted revenge on Cholula, planted the story and the Spaniards were their dupes.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-cholula"
+    },
+    {
+      "id": "conquest-cholula-temple",
+      "prompt": "Which temple did the Spaniards and Tlaxcalans burn in the attack on Cholula in 1519?",
+      "answer": "The temple of Quetzalcoatl",
+      "distractors": [
+        "The temple of Tlaloc",
+        "The temple of Huitzilopochtli",
+        "The temple of Tezcatlipoca"
+      ],
+      "explanation": "Quetzalcoatl was Cholula's protector god, whereas for the Mexica he was not a major deity. Most of the houses burned too; one Spaniard recalled that the destruction took two days.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-cholula"
+    },
+    {
+      "id": "conquest-iztapalapa-palace",
+      "prompt": "In which lakeside town, their last stop before entering Tenochtitlan in 1519, did the Spaniards marvel at a lord's palace with a canoe channel into its garden?",
+      "answer": "Iztapalapa",
+      "distractors": [
+        "Xochimilco",
+        "Coyoacán",
+        "Texcoco"
+      ],
+      "explanation": "Díaz thought the palace rivalled the buildings of Spain and recalled its gardens, painted walls and pond. Its lord was Moctezuma's brother Cuitlahuac.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-iztapalapa-1521"
+    },
+    {
+      "id": "conquest-earth-kissing",
+      "prompt": "What ceremony kept Cortés waiting for nearly an hour at the entrance to Tenochtitlan in 1519?",
+      "answer": "Each lord in turn touching and kissing the earth",
+      "distractors": [
+        "A procession of priests burning copal",
+        "A sacrifice of quail at the city gate",
+        "A long recital of the tribute owed by every altepetl"
+      ],
+      "explanation": "Hundreds of dignitaries from the altepetl of the basin performed the gesture one by one, a Nahua display of a united body politic. Cortés complained of the wait; Malintzin walked beside him.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-meeting"
+    },
+    {
+      "id": "conquest-tecuichpotzin",
+      "prompt": "Which daughter of Moctezuma, about eleven years old in 1520, survived smallpox and was married to the last Mexica ruler?",
+      "answer": "Tecuichpotzin",
+      "distractors": [
+        "Papantzin",
+        "Atotoztli",
+        "Ilancueitl"
+      ],
+      "explanation": "Townsend tells the war of 1520–21 partly through her eyes. Her name means Lordly Daughter; her mother was a daughter of the former king Ahuitzotl, which made her a link between rival branches of the royal family.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true,
+      "feature": "e1-axayacatl-palace"
+    },
+    {
+      "id": "conquest-isabel",
+      "prompt": "What baptismal name did the Spaniards give to the highest-ranking of the three daughters Moctezuma handed over to them, honouring Spain's late queen?",
+      "answer": "Isabel",
+      "distractors": [
+        "Marina",
+        "Luisa",
+        "Catalina"
+      ],
+      "explanation": "Malintzin explained that this girl's mother was of especially high rank. Her two half-sisters were baptised María and Mariana, and all three were taken to live in the Spaniards' quarters.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-axayacatl-palace"
+    },
+    {
+      "id": "conquest-daughters-test",
+      "prompt": "Why, in Townsend's reading, did Moctezuma give three of his daughters to the Spaniards as prospective brides?",
+      "answer": "To test if they would treat them as wives",
+      "distractors": [
+        "To seal his surrender of the kingdom",
+        "To pay the tribute the Spaniards had set",
+        "To ransom Mexica lords taken at Cholula"
+      ],
+      "explanation": "Marriage was how Nahua altepetl made and measured alliances. If the strangers treated royal daughters as mere concubines, Moctezuma would know where he stood.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-axayacatl-palace"
+    },
+    {
+      "id": "conquest-embrace",
+      "prompt": "What breach of etiquette did Cortés attempt when he first met Moctezuma in 1519?",
+      "answer": "He moved to embrace him",
+      "distractors": [
+        "He refused to dismount",
+        "He spoke before he was addressed",
+        "He offered him a cross to kiss"
+      ],
+      "explanation": "Moctezuma's retainers stepped in quickly to stop it. The rulers then exchanged necklaces before Moctezuma led the leaders indoors to talk.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-meeting"
+    },
+    {
+      "id": "conquest-surrender-claim",
+      "prompt": "Why, according to Townsend, did Cortés need to claim that Moctezuma had peacefully handed over his kingdom in November 1519?",
+      "answer": "To make later resistance count as rebellion",
+      "distractors": [
+        "So that the king would repay the costs of his expedition",
+        "So that the friars could baptise Moctezuma",
+        "So that Velázquez could not claim the gold"
+      ],
+      "explanation": "Cortés wrote a year later, after being driven out of the city. Under Spanish law he could lawfully make war only to recover a part of the king's realm that had rebelled, not to attack a foreign state.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-poor-vassal",
+      "prompt": "When Moctezuma reportedly called himself the Spaniards' \"poor vassal\", what was he doing, in Townsend's reading?",
+      "answer": "Using the polite reversals of Nahua high speech",
+      "distractors": [
+        "Formally surrendering his throne to them",
+        "Mocking the strangers' poverty and dirt",
+        "Reciting a prophecy about Quetzalcoatl"
+      ],
+      "explanation": "Elaborate self-abasement was the height of courtesy among Nahua lords and underlined the speaker's real power. Moctezuma also recited his lineage, and Townsend thinks he may have presented the strangers as long-lost kin of his own migrant ancestors.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true,
+      "feature": "e1-meeting"
+    },
+    {
+      "id": "conquest-diaz-sacrifices",
+      "prompt": "Cortés told the king that no one was sacrificed while he was in Tenochtitlan. Which conquistador later admitted that Moctezuma's sacrifices went on?",
+      "answer": "Bernal Díaz",
+      "distractors": [
+        "Gonzalo de Sandoval",
+        "Cristóbal de Olid",
+        "Pedro de Alvarado"
+      ],
+      "explanation": "Townsend shows how the conquistadors' later writings slip from the official story that Cortés controlled the city from the start; one even forgets mid-paragraph that Moctezuma was supposed to be a prisoner.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-narvaez-news",
+      "prompt": "How did Cortés learn, in the spring of 1520, that a second, larger Spanish fleet had arrived on the coast?",
+      "answer": "Moctezuma told him, through Malintzin",
+      "distractors": [
+        "A Totonac runner from Cempoala",
+        "Signal fires lit along the road",
+        "A Tlaxcalan scout who ran in along the causeway"
+      ],
+      "explanation": "Moctezuma's messengers knew first, and he chose to break the news to watch Cortés's reaction. Cortés later claimed he had also heard through Spanish messengers of his own, implying a freedom of movement his men did not have.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-narvaez"
+    },
+    {
+      "id": "conquest-narvaez-size",
+      "prompt": "Roughly how many Spaniards came in the fleet that the governor of Cuba sent in 1520 to arrest Cortés?",
+      "answer": "About 800",
+      "distractors": [
+        "About 80",
+        "About 200",
+        "About 8,000"
+      ],
+      "explanation": "Narváez's force outnumbered Cortés's own, with many horses. Cortés's victory over it more than doubled his Spanish strength, though most of the newcomers died weeks later in the flight from Tenochtitlan.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-narvaez"
+    },
+    {
+      "id": "conquest-durer",
+      "prompt": "Which German artist, seeing Mexica goldwork in Brussels in 1520, wrote that nothing he had ever seen so rejoiced his heart?",
+      "answer": "Albrecht Dürer",
+      "distractors": [
+        "Hans Holbein",
+        "Lucas Cranach",
+        "Matthias Grünewald"
+      ],
+      "explanation": "The treasure Cortés's envoys brought to Spain was exhibited in the Habsburg lands. Ships and printing presses spread news of Mexico across Europe within months, and investors and emigrants followed.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-war-prep",
+      "prompt": "How did Moctezuma respond when he learned in 1520 that a new Spanish force had landed and was hostile to Cortés?",
+      "answer": "He began preparing for war for the first time",
+      "distractors": [
+        "He sent the newcomers gifts of tribute and royal brides",
+        "He withdrew to his palace at Chapultepec",
+        "He asked to be baptised a Christian"
+      ],
+      "explanation": "He saw a chance to split the Spaniards and defeat them. Nearly all the Spanish chroniclers except Cortés agree that orders from his household now turned hostile.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-hostage-trigger",
+      "prompt": "According to Townsend, following the historian Francis Brooks, what prompted Cortés to put Moctezuma in irons as a hostage?",
+      "answer": "The arrival of Narváez's rival expedition",
+      "distractors": [
+        "The Toxcatl massacre and the uprising",
+        "A plot against the Spaniards by the lords of Texcoco",
+        "Moctezuma's refusal to be baptised"
+      ],
+      "explanation": "Townsend argues that Cortés claimed to have seized Moctezuma soon after arriving, but in fact put him in irons only when he needed to show the newcomers he controlled the kingdom, holding him for about eighty days until his death. Cortés, Díaz and other historians, including Gillingham, date the arrest to about a week after the Spaniards' arrival.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true,
+      "feature": "e1-axayacatl-palace"
+    },
+    {
+      "id": "conquest-convoy",
+      "prompt": "What happened to the slow-moving Spanish convoy, with women, children and enslaved Africans, that Cortés sent ahead toward Tenochtitlan in mid-1520?",
+      "answer": "It was captured and its people sacrificed",
+      "distractors": [
+        "It reached the city a week before Cortés",
+        "It turned back safely to the coast",
+        "It was taken in by the Tlaxcalans"
+      ],
+      "explanation": "Attacked at Zultepec, on the road from Tlaxcala to the basin, the captives were killed a few at a time. The place became known as Tecoaque, \"where people were eaten\", and its excavation is a rare archaeological record of the war.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-tecoaque",
+      "core": true
+    },
+    {
+      "id": "conquest-tecoaque-where",
+      "kind": "where",
+      "prompt": "Where is the archaeological site of Tecoaque (ancient Zultepec), whose name means \"where people were eaten\"?",
+      "answer": "Tecoaque, near Calpulalpan in western Tlaxcala",
+      "explanation": "The site lies on the old route between Tlaxcala and the Basin of Mexico, where a convoy of Spaniards, Africans and Indigenous people was captured in 1520.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-tecoaque",
+      "tolerance_km": 25
+    },
+    {
+      "id": "conquest-toxcatl-warning",
+      "prompt": "What early sign of the Mexica's turn against the Spaniards came in the weeks before the Toxcatl massacre of 1520?",
+      "answer": "They stopped bringing the Spaniards food",
+      "distractors": [
+        "They broke the bridges on the causeways",
+        "They poisoned the wells of the palace",
+        "They sacrificed a captured Spaniard"
+      ],
+      "explanation": "A woman paid to wash the Spaniards' clothes was found dead near their quarters, a warning to others not to deal with them. The Spaniards sent armed parties to the market and stored what they could.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-toxcatl"
+    },
+    {
+      "id": "conquest-toxcatl-god",
+      "prompt": "Before the great image of which god were the Mexica warriors dancing when the Spaniards attacked them at Toxcatl in 1520?",
+      "answer": "Huitzilopochtli",
+      "distractors": [
+        "Mictlantecuhtli",
+        "Quetzalcoatl",
+        "Xipe Totec"
+      ],
+      "explanation": "Toxcatl was one of the main festivals of the year. Survivors later told how the Spaniards sealed the courtyard exits and cut down the dancers and drummers.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-toxcatl"
+    },
+    {
+      "id": "conquest-toxcatl-claim",
+      "prompt": "What reason did the Spanish captain left in charge of Tenochtitlan give for attacking the dancers at the Toxcatl festival in 1520?",
+      "answer": "He feared the dance would launch an attack",
+      "distractors": [
+        "He had orders from Cortés to strike first",
+        "The dancers had seized Spanish weapons",
+        "Narváez's agents had urged him to it"
+      ],
+      "explanation": "Townsend finds the claim hard to believe, since the Mexica had far better ways to overwhelm the Spaniards. She suggests Alvarado believed a fight was coming and wanted to strike first; other historians, followed by Gillingham, think Tlaxcalans fed him a false story of a plot.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-toxcatl",
+      "core": false
+    },
+    {
+      "id": "conquest-toxcatl-pause",
+      "prompt": "What did the Mexica do during the three weeks of quiet that followed their first assault on the Spaniards after Toxcatl?",
+      "answer": "Deepened canals and blocked streets",
+      "distractors": [
+        "Sent envoys to Narváez on the coast",
+        "Moved their families to the mainland",
+        "Asked the Purépecha for warriors"
+      ],
+      "explanation": "Old men later recalled that the canals were dug wider and deeper and passages between houses blocked. During the pause Cortés was allowed to march back into the city, straight into the trap.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-toxcatl"
+    },
+    {
+      "id": "conquest-roof-speech",
+      "prompt": "When Moctezuma addressed his people from a rooftop in June 1520, what was his message?",
+      "answer": "We are no match for them; lay down your arms",
+      "distractors": [
+        "Kill the strangers and spare none of them",
+        "Bring food and water to the strangers",
+        "Choose a new ruler to take my place"
+      ],
+      "explanation": "He spoke through a younger man with a powerful voice, pointing to the suffering of the old, the poor and the infants. Later writers used the words to paint him as a coward.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-axayacatl-palace"
+    },
+    {
+      "id": "conquest-ruler-duty",
+      "prompt": "In Nahua political thought, as Townsend presents it, what was a ruler's paramount duty?",
+      "answer": "To keep his people alive, even the infants",
+      "distractors": [
+        "To take captives to feed the gods",
+        "To extend the tribute and lands of his altepetl",
+        "To die fighting rather than yield"
+      ],
+      "explanation": "A ruler who committed his people to an unwinnable war was, in this view, the lowest of the low. Read this way, Moctezuma's call to stop fighting was an act of leadership, not cowardice.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-moctezuma-death-spanish",
+      "prompt": "How did Spanish accounts say Moctezuma died in 1520?",
+      "answer": "Struck by a stone thrown by his own people",
+      "distractors": [
+        "Strangled on the orders of Cortés",
+        "Shot by a crossbow bolt from below",
+        "Struck down by the smallpox the Spaniards brought"
+      ],
+      "explanation": "Indigenous annals consistently say the Spaniards killed him, and that Cortés ordered it so he could not become a rallying point. Townsend, like Gillingham, thinks the Indigenous version more likely.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-axayacatl-palace",
+      "core": true
+    },
+    {
+      "id": "conquest-bridge-crossing",
+      "prompt": "According to Mexica memory, how did the last of the fleeing Spaniards and Tlaxcalans get across the second breach in the causeway in 1520?",
+      "answer": "Over the bodies of those who had drowned",
+      "distractors": [
+        "On the portable bridge they had built",
+        "By swimming alongside their horses",
+        "In canoes they took from the Mexica"
+      ],
+      "explanation": "The portable bridge served at the first gap but could not be moved forward. At the second, people fell in until the canal was full, and those who came last walked over them.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-noche-triste"
+    },
+    {
+      "id": "conquest-narvaez-men-died",
+      "prompt": "Which Spaniards suffered worst in the night flight from Tenochtitlan in 1520, according to Townsend?",
+      "answer": "Narváez's men, most of them in the rear",
+      "distractors": [
+        "Cortés's veterans in the vanguard",
+        "The horsemen leading the column",
+        "The crossbowmen guarding the king's share of the gold"
+      ],
+      "explanation": "Those who left first had surprise and intact bridges; those at the back met a disaster. Townsend estimates that about two-thirds of the Spaniards died, some six hundred, and probably a larger share of the Tlaxcalans.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-noche-triste"
+    },
+    {
+      "id": "conquest-daughters-rescued",
+      "prompt": "What happened to Moctezuma's daughters, held hostage by the Spaniards, on the night of the flight from Tenochtitlan?",
+      "answer": "Their own people rescued them",
+      "distractors": [
+        "They drowned in a breached canal",
+        "They escaped with Cortés to Tlaxcala",
+        "They were carried off to Cempoala"
+      ],
+      "explanation": "Cortés was told all the hostages had died, but the princesses were recognised and pulled to safety, then taken to Cuitlahuac. Two of their brothers were killed in the confusion.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-noche-triste"
+    },
+    {
+      "id": "conquest-sweeping",
+      "prompt": "What did the women of Tenochtitlan do as a holy act as soon as the Spaniards had been driven out in 1520?",
+      "answer": "Swept and cleaned the city",
+      "distractors": [
+        "Fasted for twenty days",
+        "Burned the Spaniards' quarters",
+        "Bathed together in the lake"
+      ],
+      "explanation": "Sweeping had religious meaning for Nahua women. Nahuatl accounts describe the city being cleansed and repaired from the day the Spaniards left, just before smallpox struck.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-smallpox-wave",
+      "prompt": "According to Townsend, how did a smallpox outbreak typically run its course in each altepetl in 1520?",
+      "answer": "About sixty days, killing up to a third",
+      "distractors": [
+        "About a week, killing nearly everyone",
+        "About a year, killing one in a hundred",
+        "About ten days, killing only children"
+      ],
+      "explanation": "Once no unexposed people were left, the disease burned out in one town and flared in the next. So many were sick at once that, as the Nahua accounts say, no one was left to care for others, and many died of hunger and neglect.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-incubation",
+      "prompt": "Why could smallpox cross unnoticed from the Caribbean aboard the ships of 1520?",
+      "answer": "Its incubation period outlasted the voyage",
+      "distractors": [
+        "Its first signs looked like seasickness",
+        "It travelled only in the horses' blood",
+        "The ships' surgeons hid every case"
+      ],
+      "explanation": "With roughly ten days between infection and symptoms, a carrier could land healthy-looking; the virus may also have travelled in a scab on a blanket. Most Spaniards had survived childhood exposure and were immune.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-cuitlahuac-reign",
+      "prompt": "For about how long did Moctezuma's immediate successor reign as tlatoani?",
+      "answer": "About eighty days",
+      "distractors": [
+        "About a week",
+        "About a year",
+        "About three years"
+      ],
+      "explanation": "Cuitlahuac, lord of Iztapalapa, took power in 1520 and died of smallpox before the year was out; Nahua king lists say he died \"of the blisters\". With every family devastated, the city could not even mourn its ruler properly.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-tlaxcala-council",
+      "prompt": "Who told Tlaxcala's council in 1520 that the Spaniards present were only forerunners and thousands more were coming?",
+      "answer": "The Tlaxcalan princess living with Alvarado",
+      "distractors": [
+        "Xicotencatl the Younger of Tizatlan",
+        "Ixtlilxochitl, prince of Texcoco",
+        "The Spanish castaway and interpreter Jerónimo de Aguilar"
+      ],
+      "explanation": "The councils debated for some twenty days. Many saw the Spaniards as a plague of grasshoppers to be wiped out; the princess called doña Luisa and Malintzin argued for holding to the alliance, and their side won.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-tizatlan"
+    },
+    {
+      "id": "conquest-stay-strong",
+      "prompt": "After reaching Tlaxcala in July 1520, why did Cortés refuse to fall back to the coast?",
+      "answer": "Allies would side only with the force most feared",
+      "distractors": [
+        "His ships had all been burned at Veracruz",
+        "Diego Velázquez had barred him from ever returning",
+        "The Tlaxcalans would not let him leave"
+      ],
+      "explanation": "To keep Indigenous allies the Spaniards had to look like the strongest power in the land and one that was not leaving. Townsend likens them to a playing piece that had to become the most frightening on the board.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-dawn-raids",
+      "prompt": "How did Cortés deal with nearby altepetl that received envoys from Tenochtitlan in late 1520?",
+      "answer": "With dawn cavalry raids that burned and killed",
+      "distractors": [
+        "By taking their lords' sons as hostages",
+        "By cutting their trade with Tlaxcala",
+        "By sending friars to preach and baptise their people"
+      ],
+      "explanation": "Malintzin gathered intelligence from the Tlaxcalans, and the horsemen struck. Cortés wrote that those who came over to him were favoured and those who did not were destroyed daily.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-tepeaca"
+    },
+    {
+      "id": "conquest-tribute-relief",
+      "prompt": "What did the Mexica offer to towns that stayed loyal instead of joining the Spaniards in 1520?",
+      "answer": "A year's relief from tribute",
+      "distractors": [
+        "Mexica brides for their lords",
+        "Seats in the council of Tenochtitlan",
+        "Freedom from the flower wars"
+      ],
+      "explanation": "The offer reminded everyone that the Mexica intended to stay and would remember friends and enemies. But it was a distant reward next to the immediate threat of mounted lancers.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-malintzin-argument",
+      "prompt": "What argument does Townsend think Malintzin pressed on wavering altepetl in 1520–21?",
+      "answer": "Spanish victory was sure and would end the wars",
+      "distractors": [
+        "Their gods would punish those who resisted",
+        "The Mexica would all be shipped to Spain",
+        "Each town would be given rule over its old rivals"
+      ],
+      "explanation": "The Mexica had kept a kind of peace in the basin; the newcomers, being stronger and not leaving, could keep it across a far wider land. Townsend notes that Malintzin had always counselled caution toward the powerful.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-allies-return",
+      "prompt": "After a Spanish defeat during the siege of 1521, many Indigenous allies went home and then came back. Besides a failed Mexica prophecy, what does Townsend think brought them back?",
+      "answer": "News of a ship landing with powder and crossbows",
+      "distractors": [
+        "Cortés's threat to burn every town that deserted him",
+        "A plague that struck Tenochtitlan",
+        "Cuauhtemoc's execution of their envoys"
+      ],
+      "explanation": "Spaniards said the allies lost faith when Mexica priests' promise of victory within eight days failed. Townsend adds that messengers had just arrived from the coast with fresh weapons as proof of Spanish staying power.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-colhuacatonco"
+    },
+    {
+      "id": "conquest-ixtlilxochitl",
+      "prompt": "Which prince, a younger son of Nezahualpilli, allied with the Spaniards in order to oust Moctezuma's nephew Cacama and take his father's throne for his own line?",
+      "answer": "Ixtlilxochitl",
+      "distractors": [
+        "Coanacoch",
+        "Huexotzincatzin",
+        "Nezahualcoyotl"
+      ],
+      "explanation": "Texcoco had been split since Nezahualpilli's death, with the younger brothers holding the north. Cortés praised the prince as a brave youth of about twenty-three, and thousands of Texcocans fought for the Spaniards.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-texcoco"
+    },
+    {
+      "id": "conquest-tlaxcalan-sailors",
+      "prompt": "What part of the war did Tlaxcalans recall first in some of their earliest written annals?",
+      "answer": "Building and sailing the brigantines",
+      "distractors": [
+        "The massacre of the Cholulans in 1519",
+        "The capture of Cuauhtemoc",
+        "The battle of Otumba"
+      ],
+      "explanation": "Martín López taught Tlaxcalan carpenters, ropemakers and weavers to build the boats in pieces, and Tlaxcalans quickly learned to work the sails. It was an empowering memory, and it freed the Spaniards from dependence on the causeways.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-brigantines"
+    },
+    {
+      "id": "conquest-cuauhtemoc-father",
+      "prompt": "Which earlier tlatoani was the father of the last Mexica ruler?",
+      "answer": "Ahuitzotl",
+      "distractors": [
+        "Axayacatl",
+        "Tizoc",
+        "Itzcoatl"
+      ],
+      "explanation": "Cuauhtemoc came from a different branch of the royal family from Moctezuma's. His father had ruled from 1486 to 1502.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-cuauhtemoc-tlatelolco",
+      "prompt": "Why could the last Mexica ruler count on the loyalty of Tlatelolco, with its great market?",
+      "answer": "His mother was a Tlatelolcan",
+      "distractors": [
+        "He had been a priest of its temple",
+        "He had married its ruler's daughter",
+        "Its merchants had paid for his election"
+      ],
+      "explanation": "The Tlatelolcans, whose market still drew produce from the countryside, gave him undivided support to the end, and their annals hold him blameless for his harsh measures.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-tlatelolco-fall"
+    },
+    {
+      "id": "conquest-peace-faction",
+      "prompt": "What policy did Moctezuma's surviving sons stand for in Tenochtitlan in late 1520, according to Townsend?",
+      "answer": "Submission rather than a futile war",
+      "distractors": [
+        "All-out war on Tlaxcala",
+        "Flight to the safety of the Purépecha",
+        "An alliance with Narváez's men"
+      ],
+      "explanation": "Their father had taught that open war on the strangers was hopeless, and many Tenochca supported them. Cuauhtemoc, backed by Tlatelolco, treated them as a threat to his war policy.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-marriage-why",
+      "prompt": "Why did the last Mexica ruler take Moctezuma's young daughter as his wife after becoming tlatoani?",
+      "answer": "To bind his rule to both royal lines",
+      "distractors": [
+        "To ransom her from the Spaniards",
+        "To make peace with Moctezuma's Tlaxcalan allies",
+        "To fulfil a promise made to Cuitlahuac"
+      ],
+      "explanation": "A new tlatoani customarily married a close relative of the ruler he replaced. Since the girl had been given to the Spaniards and was linked with Cortés in country gossip, it was also important to show she belonged to him.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-siege-method",
+      "prompt": "How did the attackers advance through the streets of Tenochtitlan during the siege of 1521?",
+      "answer": "Guns breached walls; allies filled canals behind",
+      "distractors": [
+        "Brigantines landed troops on the flat rooftops of houses",
+        "Horsemen charged along the open canals",
+        "Sappers tunnelled under the Great Temple"
+      ],
+      "explanation": "Once the canals were filled, horses and lances could hold the open ground. At night the defenders often dug the canals out again, which is why the siege dragged on for three months.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-weapons-view",
+      "prompt": "How did the Mexica warriors' own accounts describe the Spaniards' crossbows and guns?",
+      "answer": "Matter-of-factly, as weapons to be analysed",
+      "distractors": [
+        "As thunder sent down by angry gods",
+        "As the weapons of Quetzalcoatl",
+        "As sorcery worked on them by the interpreter Malintzin"
+      ],
+      "explanation": "They noted how the crossbowman aimed and how a shot killed if it struck the head, chest or belly. Townsend finds no sign that they were paralysed by awe.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-cannon-sunk",
+      "prompt": "What did the Mexica do with a Spanish cannon they captured during the siege of 1521?",
+      "answer": "Sank it in the lake",
+      "distractors": [
+        "Turned it on the brigantines",
+        "Hauled it up the Great Temple",
+        "Melted it down for spear points"
+      ],
+      "explanation": "They lacked the powder and experience to use it, so they made sure it could not be turned on them again. Attempts to make captured crossbowmen teach them to shoot also failed.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-catapult",
+      "prompt": "What happened when the Spaniards tried out a catapult against Tenochtitlan in 1521?",
+      "answer": "Its stone fell almost straight back down",
+      "distractors": [
+        "It wrecked the shrine of the Great Temple",
+        "Mexica raiders burned it in the night",
+        "It forced Cuauhtemoc to open talks"
+      ],
+      "explanation": "The Mexica remembered the Spaniards arguing and jabbing fingers at each other while the arm wobbled back and forth. Cortés told the king they had held back out of compassion, which Townsend reads as face-saving.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-tepoztli",
+      "prompt": "Which Nahuatl word did the Mexica veterans use more than any other in describing the Spaniards?",
+      "answer": "Tepoztli, metal or iron",
+      "distractors": [
+        "Teotl, god",
+        "Mazatl, deer",
+        "Tecpatl, flint"
+      ],
+      "explanation": "Iron helmets, cuirasses, swords, lances and crossbows dominate their recollections. Townsend argues they rightly saw metal, along with the Spaniards' ability to communicate across the ocean, as the heart of the matter.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-communications",
+      "prompt": "Besides metal, what about the Spaniards did the Mexica veterans most wonder at when recalling the war?",
+      "answer": "How word of Mexico spread so fast across the sea",
+      "distractors": [
+        "Their pale skin and their beards",
+        "Their refusal to take enemy warriors alive as captives",
+        "The speed and size of their horses"
+      ],
+      "explanation": "They had seen the ships but not the compasses, charts and printing presses behind them. Townsend is struck by how quickly they identified the real sources of Spanish strength.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-peace-terms",
+      "prompt": "On what condition did Mexica leaders offer Cortés immediate peace, more than four weeks into the siege of 1521?",
+      "answer": "That the Spaniards go back across the sea",
+      "distractors": [
+        "That Cortés hand the Tlaxcalans over to them",
+        "That Malintzin be returned to their city",
+        "That the brigantines be burned on the shore"
+      ],
+      "explanation": "They asked for Malintzin to negotiate and talked with her at length across a broken bridge, while an old man ate provisions in full view to suggest there was no hunger. Cortés rejected the terms the next morning.",
+      "book": "townsend",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "conquest-starvation",
+      "prompt": "What were the defenders of Tenochtitlan reduced to eating by August 1521?",
+      "answer": "Deer hides, lizards and softened adobe",
+      "distractors": [
+        "Horses taken from the Spaniards",
+        "Maize smuggled in across the lake",
+        "Rations from the royal storehouses"
+      ],
+      "explanation": "Dysentery was widespread too. A Nahuatl account describes roads strewn with bones and hair and houses red with blood.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-tlatelolco-fall"
+    },
+    {
+      "id": "conquest-cuauhtemoc-surrender",
+      "prompt": "How do the Indigenous annals say the last Mexica ruler came into Spanish hands at the end of the siege?",
+      "answer": "He went by canoe to give himself up",
+      "distractors": [
+        "Tlatelolcan lords handed him over",
+        "He was found hiding in a temple",
+        "He was wounded and taken in battle"
+      ],
+      "explanation": "Cortés wrote that Cuauhtemoc was taken by surprise on the water; the annals all say he went to surrender, with advisers and his young wife. Townsend finds the Spanish version hard to credit in the ruler's own city.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-tlatelolco-fall",
+      "core": true
+    },
+    {
+      "id": "conquest-cuauhtemoc-request",
+      "prompt": "What did the last Mexica ruler ask for when he surrendered to the Spaniards?",
+      "answer": "That his people be let out to find food",
+      "distractors": [
+        "That the temples be left standing",
+        "That he be sent to plead before the Spanish king",
+        "That the Tlaxcalans be sent home"
+      ],
+      "explanation": "The fighting stopped, and survivors poured out along the broken causeways or swam across the lake. Children remembered the relief; adults lamented, and some young women were seized by Spaniards despite the agreement.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-tlatelolco-fall"
+    },
+    {
+      "id": "conquest-broken-spears",
+      "prompt": "What does Townsend, following John Schwaller, say about the phrase \"broken spears\" made famous by a modern anthology of Nahuatl accounts?",
+      "answer": "It does not appear in the original Nahuatl",
+      "distractors": [
+        "It was Cuauhtemoc's last order to his men",
+        "It names a Tlatelolcan song of 1521",
+        "It is Malintzin's word for the Spaniards"
+      ],
+      "explanation": "The famous lament in the Annals of Tlatelolco speaks of shattered bones. The phrase was introduced through successive translations, from Nahuatl to Spanish and then into English.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-annals-tlatelolco",
+      "prompt": "Which Nahuatl history, probably written in the 1540s, does Townsend treat as the earliest Indigenous annals of the conquest?",
+      "answer": "The Annals of Tlatelolco",
+      "distractors": [
+        "The Florentine Codex",
+        "The Codex Aubin",
+        "The Annals of Cuauhtitlan"
+      ],
+      "explanation": "Written before the story of Quetzalcoatl and the Indians' awe had taken hold, it shows the Mexica feeding their guests as hosts should, and remembers the war in plain terms.",
+      "book": "townsend",
+      "chapter": 5
+    },
+    {
+      "id": "conquest-coatzacoalcos-where",
+      "kind": "where",
+      "prompt": "Where is the mouth of the Coatzacoalcos River, which Cortés's fleet sailed past in April 1519 on its way from the Maya coast to Veracruz?",
+      "answer": "Coatzacoalcos, on the southern Gulf coast of Veracruz",
+      "explanation": "The Nahua region around the river was Malintzin's homeland, at the edge of the Mexica sphere. Townsend pictures her watching her homeland recede once more, of no interest to her new masters.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-coatzacoalcos"
+    },
+    {
+      "id": "conquest-potonchan-where",
+      "kind": "where",
+      "prompt": "Where was Potonchan, the Chontal Maya town where Cortés fought his first battle in Mexico, in March 1519?",
+      "answer": "Near the mouth of the Grijalva River, in Tabasco",
+      "explanation": "Potonchan's exact site is uncertain. It was where Malintzin had lived as a slave and where she was handed to the Spaniards with nineteen other women.",
+      "book": "townsend",
+      "chapter": 4,
+      "feature": "e1-centla"
+    },
+    {
+      "id": "conquest-iztapalapa-where",
+      "kind": "where",
+      "prompt": "Where was Iztapalapa, the lakeshore altepetl whose lord was Cuitlahuac?",
+      "answer": "On the lakeshore south-east of Tenochtitlan, by the Cerro de la Estrella",
+      "explanation": "Iztapalapa stood at the start of the southern causeway into Tenochtitlan, at the foot of the Cerro de la Estrella. The Spaniards rested there the night before they entered the city.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-iztapalapa-1521",
+      "tolerance_km": 8
+    },
+    {
+      "id": "conquest-texcoco-where",
+      "kind": "where",
+      "prompt": "Where was Texcoco, the Acolhua capital and second city of the Triple Alliance?",
+      "answer": "On the eastern shore of Lake Texcoco",
+      "explanation": "Texcoco faced Tenochtitlan across the lake. Its pro-Spanish faction made it Cortés's base, where the brigantines were launched in 1521.",
+      "book": "townsend",
+      "chapter": 5,
+      "feature": "e1-texcoco",
+      "tolerance_km": 15
     }
   ]
 }

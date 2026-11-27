@@ -1,0 +1,3257 @@
+{
+  "era": "classic-maya",
+  "cards": [
+    {
+      "id": "classic-maya-site-q",
+      "prompt": "For decades Mayanists studied carvings looted from an unknown ruin they called \"Site Q\". Which site did it turn out to be?",
+      "answer": "La Corona",
+      "distractors": [
+        "El Perú-Waka'",
+        "Xultun",
+        "Naranjo"
+      ],
+      "explanation": "Looters stripped La Corona's buildings in the 1960s, and its carved blocks ended up in galleries and collections from Zurich to Los Angeles. Stuart helped identify the source in 1997, and stairway blocks found still in place in 2012 settled the question.",
+      "book": "stuart",
+      "chapter": 0,
+      "feature": "p1-la-corona"
+    },
+    {
+      "id": "classic-maya-rupture",
+      "prompt": "What does David Stuart call \"the Rupture\"?",
+      "answer": "The forgetting of Classic history after the collapse",
+      "distractors": [
+        "The break between Tikal and Teotihuacan after 439",
+        "The split of the Snake dynasty in the civil war of the 630s",
+        "The divergence of the Yucatecan and Ch'olan languages"
+      ],
+      "explanation": "As the royal courts dissolved in the 800s, the new communities kept little memory of the Classic kings, and Spanish rule, book-burning and the loss of hieroglyphic literacy completed the break. Explorers of the 1800s found ruins whose builders no one could name.",
+      "book": "stuart",
+      "chapter": 1,
+      "core": true
+    },
+    {
+      "id": "classic-maya-classic-span",
+      "prompt": "What span of years does Stuart give for the Classic period?",
+      "answer": "About 150–900 CE",
+      "distractors": [
+        "About 1000–400 BCE",
+        "About 900–1521 CE",
+        "About 400 BCE–100 CE"
+      ],
+      "explanation": "The Classic is the age of dated monuments and named dynasties, between the collapse of the great Preclassic cities and the abandonments of the ninth century. Stuart argues its history is one interlocking story of a dozen or so intermarried, rival royal houses.",
+      "book": "stuart",
+      "chapter": 1,
+      "core": true,
+      "feature": "p1-maya-lowlands"
+    },
+    {
+      "id": "classic-maya-baxwitz",
+      "prompt": "Stuart opens his book with the flight from Baxwitz, \"Hammerstone Hill\", soon after its last stela was raised in the late 800s. What is the site called today?",
+      "answer": "Xultun",
+      "distractors": [
+        "Uaxactun",
+        "Nakum",
+        "Holmul"
+      ],
+      "explanation": "Explorers in 1920 named it Xultun, \"End Stone\", because its Stela 10 was so late (Stuart dates it 889 in one place and 899 in others); its ancient name was read on a painted vase only recently. Looters, enriched by its tombs, called it El Delirio.",
+      "book": "stuart",
+      "chapter": 1,
+      "feature": "p1-xultun"
+    },
+    {
+      "id": "classic-maya-mobility",
+      "prompt": "How does Stuart interpret the many abandonments of Maya cities and the frequent moves of royal courts?",
+      "answer": "As a long-standing strategy of adaptation",
+      "distractors": [
+        "As proof of constant foreign invasion",
+        "As the result of Spanish forced resettlement",
+        "As a sign of repeated epidemics"
+      ],
+      "explanation": "Settlements rose and were left again from the Preclassic onward, and colonial records show Maya villagers ready to move at short notice. Stuart sees moving away as a way of coping with environmental and political stress, not as a people vanishing.",
+      "book": "stuart",
+      "chapter": 1,
+      "core": true
+    },
+    {
+      "id": "classic-maya-stephens",
+      "prompt": "After his travels of 1839–1841, whom did John Lloyd Stephens conclude had built Copán, Palenque and Uxmal?",
+      "answer": "Ancestors of the local Maya",
+      "distractors": [
+        "Seafarers from Egypt or Phoenicia",
+        "A vanished race of giants",
+        "Colonists sent by the Aztecs"
+      ],
+      "explanation": "Most antiquarians of the day credited Old World peoples. When Stephens asked at Copán who had made the ruins, the answer was \"¿quién sabe?\", but having seen the same glyphs from Honduras to Yucatán he argued for one native tradition.",
+      "book": "stuart",
+      "chapter": 1,
+      "core": true,
+      "feature": "p1-copan"
+    },
+    {
+      "id": "classic-maya-catherwood",
+      "prompt": "Who was the English artist who travelled with Stephens in 1839–1840 and drew the ruins of Copán and Palenque?",
+      "answer": "Frederick Catherwood",
+      "distractors": [
+        "Alfred Percival Maudslay",
+        "Antonio del Río",
+        "Teobert Maler"
+      ],
+      "explanation": "Catherwood's drawings made the ruins known to a wide public. He died in the wreck of the SS Arctic in 1854, two years after Stephens died of malaria in Panama.",
+      "book": "stuart",
+      "chapter": 1
+    },
+    {
+      "id": "classic-maya-maya-name",
+      "prompt": "Before the nineteenth century, what did the name \"Maya\" refer to?",
+      "answer": "Northern Yucatán, its people and language",
+      "distractors": [
+        "The whole region from Chiapas to Honduras",
+        "The Classic kingdoms of the south",
+        "The highland peoples of Guatemala"
+      ],
+      "explanation": "Sixteenth-century sources call northern Yucatán \"Maya\", its late capital was Mayapan, and Yucatec was maya t'an. Scholars of the 1800s stretched the label to all related languages and then to the ruins as far as Copán and Palenque.",
+      "book": "stuart",
+      "chapter": 1
+    },
+    {
+      "id": "classic-maya-landa-burning",
+      "prompt": "What did Bishop Diego de Landa do with the Maya hieroglyphic books he found at Maní in 1562?",
+      "answer": "Burned them all as works of the devil",
+      "distractors": [
+        "Sent them to Spain as royal curiosities",
+        "Had them copied into Latin script",
+        "Locked them in Mérida's cathedral"
+      ],
+      "explanation": "Landa recorded that the owners grieved bitterly. The libraries of history the Spaniards saw in the 1500s are lost, and only four Maya books survive.",
+      "book": "stuart",
+      "chapter": 1,
+      "core": true
+    },
+    {
+      "id": "classic-maya-morley-thompson",
+      "prompt": "What did Sylvanus Morley and J. Eric S. Thompson believe the Classic stone inscriptions recorded?",
+      "answer": "Time and astronomy, not history",
+      "distractors": [
+        "Mainly trade and tribute accounts",
+        "Prayers translated from Nahuatl",
+        "The conquests of a single empire"
+      ],
+      "explanation": "Morley wrote in 1940 that the texts dealt only with counting time, and Thompson saw an impersonal search for the philosophy of time. The idea held the field for decades until the decipherment proved it wrong.",
+      "book": "stuart",
+      "chapter": 1,
+      "core": true
+    },
+    {
+      "id": "classic-maya-landa-alphabet",
+      "prompt": "Landa recorded what he took to be a Maya \"alphabet\". What did his signs actually stand for?",
+      "answer": "Mostly syllables, misread as letters",
+      "distractors": [
+        "Day names of the 260-day calendar",
+        "Numbers in a base-20 system",
+        "Pictures of whole words"
+      ],
+      "explanation": "Landa asked for Spanish letter names and got syllable signs: for \"h\" (ache) his informant wrote a-che. Brinton in 1879, Whorf in 1933 and Knorosov in 1952 all saw that the \"letters\" were really syllables.",
+      "book": "stuart",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "classic-maya-i-dont-want-to",
+      "prompt": "Pressed by Landa for yet another example, his Maya informant wrote a short sentence in glyphs. What did it say?",
+      "answer": "\"I don't want to\"",
+      "distractors": [
+        "\"Long live the king\"",
+        "\"The Spaniards have come\"",
+        "\"Praise be to God\""
+      ],
+      "explanation": "The informant, probably the nobleman Gaspar Antonio Chi, wrote ma in k'ati. Stuart reads the page as a small act of resistance preserved in Landa's own manuscript.",
+      "book": "stuart",
+      "chapter": 2
+    },
+    {
+      "id": "classic-maya-dresden-forstemann",
+      "prompt": "Ernst Förstemann, head librarian of a German royal library from 1865, worked out the Long Count from a Maya book in his care. Which book?",
+      "answer": "The Dresden Codex",
+      "distractors": [
+        "The Madrid Codex",
+        "The Paris Codex",
+        "The Popol Vuh"
+      ],
+      "explanation": "Förstemann reconstructed the day and month cycles and the Long Count's five places, then recognised the same dates on the monuments of Palenque and Copán. Chronology, not reading, then dominated the field for decades.",
+      "book": "stuart",
+      "chapter": 2,
+      "core": false
+    },
+    {
+      "id": "classic-maya-four-books",
+      "prompt": "How many ancient Maya hieroglyphic books survive?",
+      "answer": "Four, all Postclassic",
+      "distractors": [
+        "About forty, mostly Classic",
+        "One, the Dresden Codex",
+        "None; all were burned"
+      ],
+      "explanation": "Three reached Europe as curiosities and a fourth was found in a dry cave in southern Mexico in the 1960s. None contains history; the archives of the Classic courts are wholly lost.",
+      "book": "stuart",
+      "chapter": 2
+    },
+    {
+      "id": "classic-maya-knorosov",
+      "prompt": "In 1952, which Soviet scholar argued that many Maya glyphs stood for consonant–vowel syllables?",
+      "answer": "Yuri Knorosov",
+      "distractors": [
+        "J. Eric S. Thompson",
+        "Heinrich Berlin",
+        "Benjamin Lee Whorf"
+      ],
+      "explanation": "Knorosov read ku-tzu over a turkey and tzu-lu over a dog in the codices. His insight was right, but he never read whole Classic texts; Stuart stresses that the decipherment was a century of incremental work by many people.",
+      "book": "stuart",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "classic-maya-script-type",
+      "prompt": "What kind of writing system is Maya script?",
+      "answer": "Word signs mixed with syllables",
+      "distractors": [
+        "A true alphabet of about 30 letters",
+        "Pictures with no link to speech",
+        "A purely numerical calendar code"
+      ],
+      "explanation": "Logograms stand for whole words, and syllable signs spell words out or help read them. Scholars could read perhaps 20–30 percent of texts before the 1980s and about 80 percent by 2000.",
+      "book": "stuart",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "classic-maya-allography",
+      "prompt": "What feature of Maya writing, grasped in the 1980s, finally let the script \"break open\"?",
+      "answer": "One sound or word had many interchangeable signs",
+      "distractors": [
+        "Texts were read in single columns from right to left",
+        "Each sign stood for one whole word only",
+        "Numbers were written in base ten"
+      ],
+      "explanation": "There were several signs for ma and several ways to write ajaw, \"lord\", and the variation was built into the system. Comparing names and parallel passages exposed these equivalents, as Stuart, Stephen Houston and others found.",
+      "book": "stuart",
+      "chapter": 2
+    },
+    {
+      "id": "classic-maya-cholan",
+      "prompt": "Decipherment shows the language of the Classic inscriptions belongs to which branch of the Mayan family?",
+      "answer": "Ch'olan",
+      "distractors": [
+        "Yucatecan",
+        "K'iche'an",
+        "Huastecan"
+      ],
+      "explanation": "Ch'olan languages were spoken across the southern lowlands, where most Classic kingdoms lay, while Yucatecan was spoken to the north. Scholars call the language of the glyphs \"Classic Mayan\"; it served as an elite common language across many kingdoms.",
+      "book": "stuart",
+      "chapter": 2,
+      "core": true
+    },
+    {
+      "id": "classic-maya-chorti",
+      "prompt": "Which living language, spoken by about 20,000 people in eastern Guatemala, is the closest relative of the language of the glyphs?",
+      "answer": "Ch'orti'",
+      "distractors": [
+        "Yucatec Maya",
+        "K'iche'",
+        "Tzotzil"
+      ],
+      "explanation": "The script's language is closest to Ch'olti', now extinct, which was once spoken along the southern edge of the lowlands. Ch'orti' survives but is highly endangered.",
+      "book": "stuart",
+      "chapter": 1
+    },
+    {
+      "id": "classic-maya-pakal-tomb",
+      "prompt": "Which archaeologist reached Pakal's tomb in 1952, at the foot of a hidden stairway inside Palenque's Temple of the Inscriptions?",
+      "answer": "Alberto Ruz Lhuillier",
+      "distractors": [
+        "Heinrich Berlin",
+        "Frans Blom",
+        "Tatiana Proskouriakoff"
+      ],
+      "explanation": "Clearing the rubble-packed stair took from 1949 to 1952, and Stuart credits a Yucatec mason on the crew, Juan Chablé, with spotting the triangular stone door. The carved sarcophagus held K'inich Janabpakal, whose name was read in full only in the 1980s.",
+      "book": "stuart",
+      "chapter": 2,
+      "core": true,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-berlin-names",
+      "prompt": "What did Heinrich Berlin recognise in the glyphs beside the figures carved on the sides of Pakal's sarcophagus?",
+      "answer": "Names of historical individuals",
+      "distractors": [
+        "Signs for the planet Venus",
+        "Day signs of the 260-day count",
+        "Symbols of the four directions"
+      ],
+      "explanation": "It was a simple guess that the paired glyphs labelled people, but no one had yet identified a historical person in a Maya text. Berlin found the same names elsewhere on the lid with different dates.",
+      "book": "stuart",
+      "chapter": 2,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-proskouriakoff",
+      "prompt": "What did Tatiana Proskouriakoff show in 1960 from the dates on the stelae of Piedras Negras?",
+      "answer": "That they marked the lives of rulers",
+      "distractors": [
+        "That they tracked eclipses and the cycles of Venus",
+        "That each recorded a solar zenith",
+        "That they listed tribute paid to Teotihuacan"
+      ],
+      "explanation": "Each group of stelae spanned no more than a lifetime, opening with one kind of event and including another two or three decades later: births and accessions. She found seven series over two centuries, a dynasty, and Thompson, writing a decade later, called it the most significant achievement of recent scholarship.",
+      "book": "stuart",
+      "chapter": 2,
+      "core": true,
+      "feature": "p1-piedras-negras"
+    },
+    {
+      "id": "classic-maya-vase-labels",
+      "prompt": "What do the short painted texts on many Classic Maya vases and plates usually say?",
+      "answer": "Whose vessel it was and what it held",
+      "distractors": [
+        "Prayers for rain and a good harvest",
+        "The price it was sold for in cacao",
+        "Spells to protect the dead"
+      ],
+      "explanation": "Typical labels read \"it is his drinking cup for cacao\" or \"it is her plate\", followed by the owner's name. Given as gifts between courts, such named vessels were tools of diplomacy.",
+      "book": "stuart",
+      "chapter": 2
+    },
+    {
+      "id": "classic-maya-earliest-writing",
+      "prompt": "The earliest known Maya writing, of about 300 BCE at San Bartolo, includes what?",
+      "answer": "A day, \"7 Deer\", of the 260-day count",
+      "distractors": [
+        "A Long Count date of a king",
+        "The emblem glyph of the Mutul dynasty of Tikal",
+        "A tally of tribute in cacao"
+      ],
+      "explanation": "The script already looks mature, with centuries of development behind it. Writing of the same system appears from Yucatán to the Guatemalan highlands between 300 BCE and 100 CE.",
+      "book": "stuart",
+      "chapter": 2,
+      "feature": "p1-san-bartolo"
+    },
+    {
+      "id": "classic-maya-uaxactun-name",
+      "prompt": "Why did Sylvanus Morley name the ruin he reached in 1916 Uaxactun, \"eight stone\"?",
+      "answer": "Its stelae bore \"cycle eight\" Long Count dates",
+      "distractors": [
+        "Eight stelae stood in a row in its main plaza",
+        "It lay eight days' walk from Tikal",
+        "Its pyramid had eight stepped terraces"
+      ],
+      "explanation": "Dates such as 8.14.5.12.16 (323 CE) and 8.16.0.0.0 (357 CE) were older than any he had seen. Uaxactun became one of the first excavated sites in the lowlands.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-uaxactun"
+    },
+    {
+      "id": "classic-maya-maize-arrives",
+      "prompt": "Burials in two rock shelters in Belize show maize entering local diets when, and with whom?",
+      "answer": "3000–2000 BCE, with people from the south",
+      "distractors": [
+        "1000–500 BCE, from the Gulf Coast Olmec",
+        "7000–6000 BCE, domesticated locally",
+        "100 BCE–100 CE, from Teotihuacan"
+      ],
+      "explanation": "Isotopes in the teeth show foraging diets for thousands of years, then maize; DNA ties the later people to populations in Central America, where maize was grown earlier. By about 1500 BCE maize was a staple across the region.",
+      "book": "stuart",
+      "chapter": 3
+    },
+    {
+      "id": "classic-maya-chicxulub",
+      "prompt": "Why are many ancient sites of northwestern Yucatán strung along a \"ring of cenotes\"?",
+      "answer": "The Chicxulub crater's rim left porous rock",
+      "distractors": [
+        "Volcanic vents opened a ring of springs",
+        "The Maya dug wells around their capital",
+        "An ancient shoreline left a ring of lagoons"
+      ],
+      "explanation": "The impact that killed the dinosaurs left limestone at the crater's edge especially prone to sinkholes. In the riverless north, cenotes (Yucatec tz'onot) were the only water and shaped where people lived.",
+      "book": "stuart",
+      "chapter": 3
+    },
+    {
+      "id": "classic-maya-nixtamal",
+      "prompt": "Why was lime, made by burning limestone, essential to the Maya diet?",
+      "answer": "Cooking maize in it boosted nutrition",
+      "distractors": [
+        "It preserved meat through the rains",
+        "It purified water drawn from cenotes",
+        "It was needed to ferment cacao"
+      ],
+      "explanation": "Nixtamalisation, soaking and cooking maize in lime, made it a full staple of the Mesoamerican diet. Lime plaster later made monumental building and sculpture possible.",
+      "book": "stuart",
+      "chapter": 3
+    },
+    {
+      "id": "classic-maya-tun",
+      "prompt": "The Maya word tun meant \"stone\". What unit of time did it also name?",
+      "answer": "A 360-day year",
+      "distractors": [
+        "A twenty-day month",
+        "A single day",
+        "A king's reign"
+      ],
+      "explanation": "Stone was animate, and carved stones marked the passage of years. The pairing of the hardest substance with abstract time runs through Maya thought and gave stelae their meaning.",
+      "book": "stuart",
+      "chapter": 3
+    },
+    {
+      "id": "classic-maya-jun-ixim",
+      "prompt": "Who or what was Jun Ixim, \"One Maize Kernel\"?",
+      "answer": "Maize in its first form, as a young god",
+      "distractors": [
+        "The first king of the Mutul dynasty",
+        "The first day of the 260-day count",
+        "The world tree at the centre of the sky"
+      ],
+      "explanation": "He appears as a slender youth with jade and quetzal plumes like a maize plant. In the later Popol Vuh people are finally made from maize, and the glyph for \"person\" carries maize imagery.",
+      "book": "stuart",
+      "chapter": 3
+    },
+    {
+      "id": "classic-maya-olmec",
+      "prompt": "How does Stuart see the relationship between the early Maya and the Olmec?",
+      "answer": "Active partners in a shared network of ideas",
+      "distractors": [
+        "Passive heirs of an Olmec \"mother culture\"",
+        "Descendants of Olmec colonists",
+        "Rivals with no contact before 600 BCE"
+      ],
+      "explanation": "From about 1200 BCE elites across Mesoamerica bought into a common high culture centred on maize and jade. After 300 BCE the lowland Maya themselves spread ideas widely, perhaps including the 260-day calendar.",
+      "book": "stuart",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "classic-maya-aguada-fenix-lidar",
+      "prompt": "How was Aguada Fénix, the vast early platform in Tabasco, discovered?",
+      "answer": "From lidar surveys, announced in 2020",
+      "distractors": [
+        "By oil prospectors in the 1970s",
+        "By Stephens and Catherwood in 1840",
+        "From looters' trenches in the 1960s"
+      ],
+      "explanation": "Takeshi Inomata and Daniela Triadan found it in airborne laser scans. Its earthen platform, about 1.4 km by 400 m with an E Group at its centre, is the largest known monument of the Maya area.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-aguada-fenix"
+    },
+    {
+      "id": "classic-maya-aguada-fenix-meaning",
+      "prompt": "What does Aguada Fénix, built around 1000–800 BCE, suggest about how civilisations begin?",
+      "answer": "Huge communal works can come first, not last",
+      "distractors": [
+        "Monuments came only after kings and cities",
+        "Writing came before monumental building",
+        "Olmec rulers built the first Maya temples"
+      ],
+      "explanation": "It was raised when farming villages were new and long before any state, so its builders must have organised hundreds or thousands of people without kings as we know them. It was abandoned within two or three centuries.",
+      "book": "stuart",
+      "chapter": 3,
+      "core": true,
+      "feature": "p1-aguada-fenix"
+    },
+    {
+      "id": "classic-maya-e-group",
+      "prompt": "What was an E Group, the earliest form of public ritual space in the Maya lowlands?",
+      "answer": "A plaza for watching sunrise over a long eastern building",
+      "distractors": [
+        "A sunken court for the ballgame between two long mounds",
+        "A ring of burial mounds around a sacred cenote",
+        "A walled royal palace with an eastern gateway"
+      ],
+      "explanation": "Named after Group E at Uaxactun, E Groups paired a western platform with a long eastern structure that made an artificial horizon for tracking the sun. Stuart calls them \"time temples\"; others call them \"maize theatres\".",
+      "book": "stuart",
+      "chapter": 3,
+      "core": true,
+      "feature": "p1-uaxactun"
+    },
+    {
+      "id": "classic-maya-ceibal-e-group",
+      "prompt": "Which site on the Río Pasión has one of the oldest monumental buildings in the Maya lowlands, a small earthen E Group of about 900 BCE?",
+      "answer": "Ceibal",
+      "distractors": [
+        "Nakbe",
+        "Cuello",
+        "Uaxactun"
+      ],
+      "explanation": "Inomata and Triadan found it deep under Ceibal's Classic plaza. Ceibal endured for nearly two thousand years, into the last revival of Classic kingship in the 800s.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-ceibal"
+    },
+    {
+      "id": "classic-maya-nixtun-chich",
+      "prompt": "What makes Nixtun Ch'ich', rebuilt around 800 BCE beside Lake Petén Itzá, unique in the Maya world?",
+      "answer": "A gridded plan along one east–west axis",
+      "distractors": [
+        "The earliest dated stela anywhere in Petén",
+        "A double ring of moats and walls",
+        "Temples roofed with true arches"
+      ],
+      "explanation": "Three E Groups and a ball court line up on a single axis that orders the whole town. Stuart wonders whether it was the ancestral seat of the later lake kingdoms, Classic Ik'a' and the Postclassic Itza.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-nixtun-chich"
+    },
+    {
+      "id": "classic-maya-nakbe-plaster",
+      "prompt": "What material did Nakbe's builders use after 700 BCE to face their great platforms, a leap that transformed Maya architecture?",
+      "answer": "Thick lime plaster",
+      "distractors": [
+        "Fired brick",
+        "Cut basalt blocks",
+        "Sun-dried adobe"
+      ],
+      "explanation": "Plaster let builders model huge masks and smooth, painted facades. Nakbe's platforms reached 18 m, and a causeway joined it to El Mirador, 13 km away, which overtook it after 300 BCE.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-nakbe"
+    },
+    {
+      "id": "classic-maya-la-danta",
+      "prompt": "Which complex at El Mirador rises more than 70 metres, one of the largest buildings of its day anywhere?",
+      "answer": "La Danta",
+      "distractors": [
+        "El Castillo",
+        "Temple IV",
+        "Mundo Perdido"
+      ],
+      "explanation": "Around 100 BCE El Mirador was perhaps the largest city in Mesoamerica, dwarfing the young Teotihuacan. Stuart suggests its scale may even have inspired Teotihuacan's own pyramids.",
+      "book": "stuart",
+      "chapter": 3,
+      "core": false,
+      "feature": "p1-el-mirador"
+    },
+    {
+      "id": "classic-maya-mirador-causeways",
+      "prompt": "What tied El Mirador to Nakbe, Tintal and other centres across some 2,000 square kilometres?",
+      "answer": "Raised stone causeways",
+      "distractors": [
+        "A network of navigable rivers",
+        "Lines of fortified walls",
+        "Long stone aqueducts"
+      ],
+      "explanation": "At least seven causeways run out from El Mirador across former wetlands. They show that its \"islands\" of settlement were tied to one centre, the capital of something whose name and rulers are unknown.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-mirador-causeways"
+    },
+    {
+      "id": "classic-maya-triadic",
+      "prompt": "What is a \"triadic\" group, typical of El Mirador and other Late Preclassic centres?",
+      "answer": "A main temple flanked by two facing shrines",
+      "distractors": [
+        "Three pyramids in a row facing sunrise",
+        "A temple built in three superimposed phases",
+        "Three ballcourts around a single plaza"
+      ],
+      "explanation": "The two smaller structures face each other below the main one, leaving one side of the court open. Later Maya temples stood for the three realms of sky, earth and underworld, and the triads may express that idea early.",
+      "book": "stuart",
+      "chapter": 3
+    },
+    {
+      "id": "classic-maya-preclassic-collapse",
+      "prompt": "Why does Stuart think El Mirador and its neighbours were abandoned around 100–200 CE?",
+      "answer": "Their wetlands dried into seasonal bajos",
+      "distractors": [
+        "Teotihuacan's armies sacked them",
+        "A volcanic eruption buried the region",
+        "Epidemic disease spread from the coast"
+      ],
+      "explanation": "Soil erosion, deforestation and a drier climate fed each other until the lakes beside El Mirador and Tintal became the swamps seen today. It was a collapse centuries before the famous one, and some people stayed on among the ruins.",
+      "book": "stuart",
+      "chapter": 3,
+      "core": true,
+      "feature": "p1-el-mirador"
+    },
+    {
+      "id": "classic-maya-predynastic",
+      "prompt": "How does Stuart's view of Preclassic rulers differ from that of David Freidel and Linda Schele?",
+      "answer": "He sees a \"pre-dynastic\" age, not early sacred kings",
+      "distractors": [
+        "He thinks El Mirador's kings ruled all of Petén and Yucatán",
+        "He dates the first dynasties before 1000 BCE",
+        "He denies the Preclassic had any elites"
+      ],
+      "explanation": "Freidel and Schele saw sacred kingship already in Late Preclassic art. Stuart sees art focused on gods and nature, with rulers as facilitators, and individual kings taking centre stage only around 100–200 CE.",
+      "book": "stuart",
+      "chapter": 3,
+      "core": true
+    },
+    {
+      "id": "classic-maya-san-bartolo-murals",
+      "prompt": "What do the San Bartolo murals, painted around 100 BCE–1 CE, mainly depict?",
+      "answer": "Myths of creation and a king's crowning",
+      "distractors": [
+        "A battle against Teotihuacan warriors",
+        "Scenes of a busy marketplace",
+        "Captives judged on a palace stair"
+      ],
+      "explanation": "Found by tunnelling in 2001, the chamber shows the Maize God, babies bursting from a gourd and a ruler crowned on a scaffold. Its labels include early forms of the title ajaw, \"lord\", so rulership existed well before the first dated monuments.",
+      "book": "stuart",
+      "chapter": 3,
+      "core": true,
+      "feature": "p1-san-bartolo"
+    },
+    {
+      "id": "classic-maya-principal-bird",
+      "prompt": "On the San Bartolo murals the great Principal Bird Deity alights on four trees. What do the trees stand for?",
+      "answer": "The four directions of the world",
+      "distractors": [
+        "The four great kingdoms of Petén",
+        "The four ages of past creations",
+        "The four sons of the first king"
+      ],
+      "explanation": "The bird, perhaps modelled on the harpy eagle, embodies the sunlit sky, with sun and night signs on its wings. Setting up the four quarters of space and time is a founding act of creation, and the bird later became a symbol of kingship.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-san-bartolo"
+    },
+    {
+      "id": "classic-maya-sakhixmut",
+      "prompt": "Tikal's scribes credited the legendary Mutul ancestor Sakhixmut with a bak'tun ending in the 1140s BCE. Why does Stuart find that date suggestive?",
+      "answer": "It roughly matches the first lowland monuments",
+      "distractors": [
+        "It matches the founding of Teotihuacan's first pyramids",
+        "It is the Long Count's base date",
+        "It is when San Lorenzo was abandoned"
+      ],
+      "explanation": "Sakhixmut is said to have lived nearly a thousand years, so the story is myth. Still, Stuart suspects eighth-century historians kept a dim memory of a real figure from the time when monuments and villages first appeared.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-kukbahlam",
+      "prompt": "Who was crowned in 431 as the first historical king of Palenque's Bakel dynasty?",
+      "answer": "K'uk'bahlam",
+      "distractors": [
+        "K'inich Janabpakal",
+        "Butz'aj Sakchihk",
+        "K'inich Kanbahlam"
+      ],
+      "explanation": "The dynasty was founded somewhere else; it settled at Lakamha', \"Wide Waters\", the site we call Palenque, in 490. Like other western kingdoms it rose comparatively late.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-izamal",
+      "prompt": "Which city of northern Yucatán, a giant of the Late Preclassic named after the creator god Itzamna, became a Franciscan shrine of the Virgin?",
+      "answer": "Izamal",
+      "distractors": [
+        "Ake",
+        "Dzibilchaltun",
+        "Mayapan"
+      ],
+      "explanation": "Its megalithic platforms rivalled El Mirador's, and it remained a pilgrimage centre until the conquest. The friars built their great monastery on top of a Preclassic platform, an example of continuity despite the Rupture.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-izamal"
+    },
+    {
+      "id": "classic-maya-izapa",
+      "prompt": "How does Stuart interpret the narrative stelae carved at Izapa, on the Pacific slope of Chiapas, around 200 BCE–100 CE?",
+      "answer": "As lowland Maya imagery adopted by a mixed region",
+      "distractors": [
+        "As the source from which all later Maya art grew",
+        "As Olmec monuments of 1200 BCE",
+        "As propaganda carved for Teotihuacan"
+      ],
+      "explanation": "Takalik Abaj and Kaminaljuyu did the same, though their peoples were not all Maya-speaking. Many scholars treat Izapa's style as an independent tradition, so this is Stuart's argument rather than a consensus.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-izapa"
+    },
+    {
+      "id": "classic-maya-hauberg-kuhul-ajaw",
+      "prompt": "What did the royal title k'uhul ajaw, first known from the Hauberg Stela of the second or third century CE, mean?",
+      "answer": "\"Godly\" or \"holy\" lord",
+      "distractors": [
+        "\"Western\" lord",
+        "\"Great\" or \"first\" lord",
+        "\"Young\" lord or prince"
+      ],
+      "explanation": "The stela shows a prince in the guise of a solar god performing his first blood penance. The title marks a new kind of ruler, whose authority came from close ties to the gods and who now stood at the centre of the art.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-yax-ehbxok",
+      "prompt": "Who did Tikal's later kings count as the founder of the Mutul dynasty?",
+      "answer": "Yax Ehbxok",
+      "distractors": [
+        "Sakhixmut",
+        "Chaktokich'ahk",
+        "Yaxnunayin"
+      ],
+      "explanation": "Kings numbered themselves from him: Jasaw Chank'awil was his 26th successor. Counting back by average reigns puts him in the first or second century CE, and Burial 85 in the North Acropolis may be his.",
+      "book": "stuart",
+      "chapter": 4,
+      "core": true,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-stela-29",
+      "prompt": "Tikal Stela 29 bears the earliest Long Count date on a monument in the Maya lowlands. In what year?",
+      "answer": "292 CE",
+      "distractors": [
+        "357 CE",
+        "378 CE",
+        "416 CE"
+      ],
+      "explanation": "It is an \"odd\" date, not a period ending, so it probably marks a historical event such as a crowning. Uaxactun's Stela 9 of 333 is the next oldest.",
+      "book": "stuart",
+      "chapter": 4,
+      "core": false,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-unenbahlam",
+      "prompt": "Who is perhaps the earliest woman known in Maya history, a Tikal ruler who celebrated the k'atun ending of 317?",
+      "answer": "Lady Unenbahlam",
+      "distractors": [
+        "Lady Wakjalam Chanlem",
+        "Lady Tz'ihbwinik",
+        "Lady Ch'akch'en"
+      ],
+      "explanation": "Her name means \"Lady Infant Jaguar\". She was honoured by later kings, and hints in Tikal's texts make her the mother of Chaktokich'ahk, the king overthrown in 378.",
+      "book": "stuart",
+      "chapter": 4,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-mundo-perdido",
+      "prompt": "What kind of complex was Tikal's Mundo Perdido, which by about 300 CE was among the largest buildings in the Maya region?",
+      "answer": "An E Group",
+      "distractors": [
+        "A ballcourt",
+        "A royal palace",
+        "A reservoir"
+      ],
+      "explanation": "Its growth past Uaxactun's E Group reflects Tikal's rise over its neighbour. King Chaktokich'ahk's Stela 39 of 376 was found broken and cached in its fill.",
+      "book": "stuart",
+      "chapter": 4,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-emblem-glyphs",
+      "prompt": "What did the \"emblem glyphs\" identified by Heinrich Berlin in 1958 name?",
+      "answer": "Dynasties, such as Mutul or Kanul",
+      "distractors": [
+        "Patron gods of each city's main temple",
+        "The months of the 365-day year",
+        "Scribes who carved the monuments"
+      ],
+      "explanation": "Mutul (Tikal), Kanul (Dzibanche, then Calakmul), Pa'chan (Yaxchilan), Bakel (Palenque) and dozens of others are known. Read as \"holy lord of …\", they name royal houses, which could move or split, rather than fixed places.",
+      "book": "stuart",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "classic-maya-dynastic-vases",
+      "prompt": "The painted \"Dynastic Vases\" of the seventh century list nineteen kings of which dynasty?",
+      "answer": "Kanul (the Snake dynasty)",
+      "distractors": [
+        "Mutul (Tikal)",
+        "Bakel (Palenque)",
+        "Pa'chan (Yaxchilan's house)"
+      ],
+      "explanation": "Each name is paired with a calendar date and \"he takes power\". The list ends with Scroll Serpent of the late sixth century and, as Simon Martin showed, reaches back to \"Skyraiser\" around 180 CE.",
+      "book": "stuart",
+      "chapter": 4,
+      "feature": "p1-dzibanche"
+    },
+    {
+      "id": "classic-maya-pachan-origin",
+      "prompt": "Where does Stuart suspect Yaxchilan's Pa'chan dynasty came from before its founder Yopat Bahlam settled on the Usumacinta, perhaps in 359?",
+      "answer": "El Zotz, near Tikal",
+      "distractors": [
+        "Palenque, to the west",
+        "Piedras Negras, downstream",
+        "Teotihuacan, in central Mexico"
+      ],
+      "explanation": "El Zotz used the same Pa'chan emblem and is much older. Stuart thinks a branch of the line moved west during the turmoil of the fourth century, an example of how mobile Maya courts were.",
+      "book": "stuart",
+      "chapter": 4,
+      "feature": "p1-yaxchilan"
+    },
+    {
+      "id": "classic-maya-kabchen",
+      "prompt": "What was a kabch'en?",
+      "answer": "A kingdom or realm, literally \"earth-cave\"",
+      "distractors": [
+        "A royal dynasty or noble house",
+        "A stela marking a k'atun ending",
+        "A painted screen-fold book of prophecies and history"
+      ],
+      "explanation": "Stuart likens it to a Greek polis or the Aztec altepetl (\"water-mountain\"): a community and its lands, centred on a court. Caves were central to a community's identity.",
+      "book": "stuart",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "classic-maya-low-density",
+      "prompt": "What kind of urban layout do Classic Maya cities show?",
+      "answer": "Low-density: house groups spread among fields",
+      "distractors": [
+        "Dense walled cities laid out on a strict grid",
+        "A palace compound with no town around it",
+        "Towns crowded onto raised lake islands"
+      ],
+      "explanation": "Around a core of temples and palaces lay neighbourhoods, gardens and terraced fields. The pattern was sustainable for centuries but strained as populations grew.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-ajaw-sower",
+      "prompt": "According to Stuart, the royal title ajaw derives from a word meaning what?",
+      "answer": "\"One who sows\"",
+      "distractors": [
+        "\"One who hunts\"",
+        "\"One who carries\"",
+        "\"One who shines\""
+      ],
+      "explanation": "Ajaw was also the day name on which the great periods of the Long Count ended. Kings were cast as farmers of time, planting the years as farmers planted maize.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-replanting",
+      "prompt": "How did Classic texts describe a king's role at a k'atun ending, such as Chaktokich'ahk's in 376?",
+      "answer": "He \"replanted\" the k'atun",
+      "distractors": [
+        "He \"killed\" the old k'atun",
+        "He \"fed\" the k'atun with blood",
+        "He \"bound\" the k'atun in a bundle"
+      ],
+      "explanation": "On 21 October 376 the Tikal king \"replanted the seventeenth k'atun\", engendering time itself. Renewing the cycles of time was the central religious duty of Classic kingship.",
+      "book": "stuart",
+      "chapter": 4,
+      "core": true,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-lakamtun",
+      "prompt": "What did the Classic Maya call a stela?",
+      "answer": "Lakamtun, \"wide stone\"",
+      "distractors": [
+        "Witz, \"mountain\"",
+        "Sakhun, \"white paper\"",
+        "Kabch'en, \"earth-cave\""
+      ],
+      "explanation": "Stelae carried a ruler's portrait and an account of the rites of a calendar station. They appear in the lowlands in the first centuries CE, often in E Group plazas, and moved writing from small objects onto public stone.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-celts",
+      "prompt": "Stuart traces the Classic stela back to which small objects of the Preclassic?",
+      "answer": "Greenstone celts, like maize cobs",
+      "distractors": [
+        "Clay figurines of ancestors",
+        "Wooden posts carved with clan signs",
+        "Painted bark-paper banners"
+      ],
+      "explanation": "The Olmec \"planted\" polished celts in offerings as symbolic maize. Stelae set up in plazas carried the same idea, turning the plaza into a cornfield of time.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-kawil",
+      "prompt": "What did K'awil, the god with a flaming axe blade through his forehead, embody?",
+      "answer": "Royal power and force, from Chahk's axe",
+      "distractors": [
+        "The planet Venus as a war star",
+        "The dead king's journey through the underworld",
+        "Maize at the moment of its rebirth"
+      ],
+      "explanation": "K'awil began as the animate lightning axe of the storm god Chahk, and kings held K'awil sceptres. To \"receive k'awil\" meant to take power, the phrase used for the Entrada of 378 and Copán's founding.",
+      "book": "stuart",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "classic-maya-tzak-kawil",
+      "prompt": "What was the royal rite called tzak k'awil?",
+      "answer": "Conjuring K'awil, probably with bloodletting",
+      "distractors": [
+        "Burying an old stela beneath a newly built temple",
+        "Playing the ballgame against a captive",
+        "Drilling new fire at the year's end"
+      ],
+      "explanation": "Kings and other nobles performed it on period endings, accessions and anniversaries. By embodying gods and ancestors in such rites, rulers claimed to manage the flow of time itself.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-jun-ajaw",
+      "prompt": "Classic kings presented themselves as embodiments of which mythic hero, a forest hunter who shot the great bird of the sky?",
+      "answer": "Jun Ajaw, \"One Lord\"",
+      "distractors": [
+        "Jun Ixim, \"One Maize Kernel\"",
+        "Chahk, the storm god",
+        "Itzamna, the creator god"
+      ],
+      "explanation": "Jun Ajaw's shooting of the jewelled Principal Bird Deity brought jade and wealth to earth, a myth grounding the regalia of rulers. His paper headband, the sakhun, became the Maya crown.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-tzolkin",
+      "prompt": "How is the 260-day sacred calendar, the tzolk'in or \"order of days\", built?",
+      "answer": "Thirteen numbers paired with twenty day names",
+      "distractors": [
+        "Eighteen months of twenty days, plus five",
+        "Four seasons of sixty-five days each",
+        "Ten lunar months of twenty-six days"
+      ],
+      "explanation": "Each number-and-name pair, such as 8 Ahau, recurs every 260 days. Shared by every Mesoamerican people, it is first attested at San Bartolo around 300 BCE and is still kept by day-keepers in Guatemala and Oaxaca.",
+      "book": "stuart",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "classic-maya-260-basis",
+      "prompt": "What natural intervals may lie behind the 260-day count, according to Stuart?",
+      "answer": "The maize season and human pregnancy",
+      "distractors": [
+        "The orbits of Venus and Mars",
+        "The dry season and the hurricane season",
+        "The cycles of eclipses and solstices"
+      ],
+      "explanation": "Today the Ch'orti' Maya reckon about 260 days from maize planting to harvest, and the span is close to nine months. Maize and people were thought to grow on parallel timelines.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-haab",
+      "prompt": "How was the 365-day year, the haab, made up?",
+      "answer": "18 months of 20 days, plus 5 days",
+      "distractors": [
+        "13 months of 28 days, plus 1 day",
+        "12 months of 30 days, plus 5 days",
+        "20 months of 18 days, plus 5 days"
+      ],
+      "explanation": "The five extra days formed a liminal \"chamber of the year\". The word haab comes from ha', \"water\" or \"rain\", for the rainy season.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-calendar-round",
+      "prompt": "After how long does the same pairing of a 260-day date and a 365-day date come round again?",
+      "answer": "52 years (the Calendar Round)",
+      "distractors": [
+        "20 years (a k'atun)",
+        "260 years (thirteen k'atuns)",
+        "394 years (a bak'tun)"
+      ],
+      "explanation": "The cycle is 18,980 days. A Calendar Round date alone is ambiguous, which is why the Dynastic Vases were hard to place; the Long Count fixed each day uniquely.",
+      "book": "stuart",
+      "chapter": 4,
+      "core": true
+    },
+    {
+      "id": "classic-maya-katun",
+      "prompt": "How long was a k'atun?",
+      "answer": "20 tuns, about 20 years",
+      "distractors": [
+        "13 tuns, about 13 years",
+        "52 haabs, about 52 years",
+        "400 tuns, about 394 years"
+      ],
+      "explanation": "K'atun endings were the main occasions for raising stelae, and Yucatec chronicles still counted history in k'atuns after the conquest.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-baktun",
+      "prompt": "About how long was a bak'tun?",
+      "answer": "About 394 years (144,000 days)",
+      "distractors": [
+        "About 52 years (18,980 days)",
+        "About 20 years (7,200 days)",
+        "About 7,900 years (2.88 million days)"
+      ],
+      "explanation": "Most Classic dates fall in bak'tun 9, from 435 to 830 CE. Twenty bak'tuns make a piktun, and the Grand Long Count stacks still higher units.",
+      "book": "stuart",
+      "chapter": 3
+    },
+    {
+      "id": "classic-maya-long-count-origin",
+      "prompt": "Where do the earliest known Long Count dates appear, in the first century BCE?",
+      "answer": "Just outside the Maya area, in the west and south",
+      "distractors": [
+        "At Tikal and Uaxactun, in the central Petén lowlands",
+        "In the Valley of Oaxaca",
+        "At Teotihuacan in central Mexico"
+      ],
+      "explanation": "The oldest come from the Isthmus of Tehuantepec region and from El Salvador; Chiapa de Corzo's of 36 BCE is the oldest written at the time it records. The lowland Maya used the system on monuments only from the late third century.",
+      "book": "stuart",
+      "chapter": 4,
+      "feature": "p1-chiapa-de-corzo"
+    },
+    {
+      "id": "classic-maya-base-date",
+      "prompt": "The Long Count counts days from a base date written 13.0.0.0.0 4 Ahau 8 Cumku. When did it fall?",
+      "answer": "In August 3114 BCE",
+      "distractors": [
+        "In December 1143 BCE",
+        "In December 36 BCE",
+        "In December 2012 CE"
+      ],
+      "explanation": "It lies some two thousand years before the Olmec, so it marks a mythic creation, not an event; why it was chosen is unknown. Coba's stelae show that it was itself only a station in a vastly longer count.",
+      "book": "stuart",
+      "core": true
+    },
+    {
+      "id": "classic-maya-coba-grand-count",
+      "prompt": "A few stelae at Coba write the Long Count's base date with twenty higher places all set at 13. What does this show?",
+      "answer": "The base was only a station in a far vaster count",
+      "distractors": [
+        "Coba's scribes used their own, different base date",
+        "Coba counted time in base thirteen, not twenty",
+        "The world was due to end after thirteen more cycles"
+      ],
+      "explanation": "Each place above the bak'tun is twenty times the last, so the top unit runs to roughly 20 to the 21st power years. The Maya imagined time on a scale far beyond human history.",
+      "book": "stuart",
+      "feature": "p1-coba"
+    },
+    {
+      "id": "classic-maya-goodman",
+      "prompt": "Who first correlated Maya and Christian dates, using colonial Yucatec chronicles that tied k'atun endings to European years?",
+      "answer": "Joseph T. Goodman, a newspaperman",
+      "distractors": [
+        "Ernst Förstemann, a librarian",
+        "Sylvanus Morley, an archaeologist",
+        "Yuri Knorosov, a philologist"
+      ],
+      "explanation": "Goodman, who had given Mark Twain his first writing job, anchored the k'atun 13 Ahau ending of 1539 as 11.16.0.0.0, which put the Classic monuments some eight centuries earlier. Refined since, the correlation Stuart uses (Martin–Skidmore) rests partly on lunar records.",
+      "book": "stuart"
+    },
+    {
+      "id": "classic-maya-scribes",
+      "prompt": "What did the Classic Maya title ajtz'ihb mean?",
+      "answer": "\"One who writes or paints\", a scribe",
+      "distractors": [
+        "\"One who rules\", a lord",
+        "\"One who carves stone\", a sculptor",
+        "\"One who counts days\", a diviner"
+      ],
+      "explanation": "Scribes, sometimes of royal blood, kept records and made inscribed gifts for the courts. Artists signed their works, up to eleven or twelve on one monument, a sign that literacy was a mark of elite pride.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-veracity",
+      "prompt": "Stuart grants that the inscriptions are biased royal records. What does he see as their main strength as history?",
+      "answer": "Their consistency across rival kingdoms",
+      "distractors": [
+        "Their objective, neutral tone",
+        "Their focus on the lives of ordinary farmers",
+        "Their exact counts of population"
+      ],
+      "explanation": "Events recorded at one court are echoed at others, even enemies, so the texts add up to one coherent story of an interlinked elite. Many excavations now combine this history with archaeology.",
+      "book": "stuart",
+      "chapter": 4
+    },
+    {
+      "id": "classic-maya-earliest-war",
+      "prompt": "Tikal's Stela 39 (376) shows King Chaktokich'ahk standing over a bearded captive. Whom had he captured, in the earliest war known in Maya history?",
+      "answer": "The ruler of nearby Uaxactun",
+      "distractors": [
+        "The king of distant Calakmul",
+        "The lord of El Perú-Waka'",
+        "An envoy of Teotihuacan"
+      ],
+      "explanation": "Dmitri Beliaev and Alexander Safronov matched the captive's name, perhaps Tz'akab Ti, to Uaxactun's ruler of 357. The rivalry explains why Uaxactun welcomed Tikal's conquerors two years later.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true,
+      "feature": "p1-uaxactun"
+    },
+    {
+      "id": "classic-maya-teotihuacan-population",
+      "prompt": "About how many people lived in Teotihuacan at its height, around 400–500 CE?",
+      "answer": "Over 100,000",
+      "distractors": [
+        "About 10,000",
+        "About 30,000",
+        "About a million"
+      ],
+      "explanation": "The grid-planned city had apartment compounds and workshops for obsidian, pottery and mica along the Street of the Dead. Without written records, even its language is unknown.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-teotihuacan"
+    },
+    {
+      "id": "classic-maya-teotihuacan-kings",
+      "prompt": "What does Stuart argue about how Teotihuacan was governed?",
+      "answer": "By powerful kings",
+      "distractors": [
+        "By a council of lineage heads, not kings",
+        "By Maya kings sent from Tikal",
+        "By priests who forbade warfare"
+      ],
+      "explanation": "He points to the city's rigid planning, its militarism after about 350 CE and above all the Maya texts that name a ruler. Many specialists still favour forms of shared rule, so the question remains open.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true,
+      "feature": "p1-teotihuacan"
+    },
+    {
+      "id": "classic-maya-plaza-columns",
+      "prompt": "What have excavations at Teotihuacan's Plaza of the Columns uncovered?",
+      "answer": "Murals painted by Maya artists",
+      "distractors": [
+        "The tombs of the city's first kings",
+        "A Zapotec merchants' quarter",
+        "An Olmec jade workshop"
+      ],
+      "explanation": "Nawa Sugiyama's team found Maya-style wall paintings and smashed Maya vessels showing the Maize God, with evidence of a mass sacrifice in the fourth century. Maya nobles lived at Teotihuacan long before 378.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-teotihuacan"
+    },
+    {
+      "id": "classic-maya-teotihuacan-fall",
+      "prompt": "When was Teotihuacan's centre burned and largely abandoned?",
+      "answer": "Between about 550 and 650 CE",
+      "distractors": [
+        "Between about 350 and 450 CE",
+        "Between about 850 and 950 CE",
+        "Between about 1100 and 1200 CE"
+      ],
+      "explanation": "More than a hundred buildings in the centre were deliberately burned in the \"Big Fire\". No Maya text mentions it, yet Maya kings kept invoking Teotihuacan's warrior symbols for centuries afterward.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true,
+      "feature": "p1-teotihuacan"
+    },
+    {
+      "id": "classic-maya-kaminaljuyu",
+      "prompt": "Which highland centre, now inside Guatemala City, copied Teotihuacan's buildings and pottery in the Early Classic?",
+      "answer": "Kaminaljuyu",
+      "distractors": [
+        "Takalik Abaj",
+        "Izapa",
+        "Chiapa de Corzo"
+      ],
+      "explanation": "Its elites built Teotihuacan-style platforms and used Teotihuacan forms of pottery. It may have been a trading enclave, a garrison or both.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-kaminaljuyu"
+    },
+    {
+      "id": "classic-maya-entrada-date",
+      "prompt": "On what date did the Teotihuacan-backed \"Entrada\" reach Tikal?",
+      "answer": "16 January 378",
+      "distractors": [
+        "8 January 378",
+        "15 January 379",
+        "11 December 435"
+      ],
+      "explanation": "Tikal Stela 31 records the day, 8.17.1.4.12. Stuart calls it the most important day of the Early Classic: it ended the old Mutul line and brought Teotihuacan directly into Maya politics.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true,
+      "feature": "p1-entrada"
+    },
+    {
+      "id": "classic-maya-sihyaj-kahk",
+      "prompt": "Who led the takeover of Tikal in 378, a lord the texts associate with \"the west\"?",
+      "answer": "Sihyaj K'ahk', \"Fire Is Born\"",
+      "distractors": [
+        "Yax Ehbxok, the Mutul founder",
+        "K'inich Yaxk'uk'mo' of Copán",
+        "Chaktokich'ahk, Tikal's king"
+      ],
+      "explanation": "He bears the title kalomte' and is never tied to any Maya kingdom. Stuart sees him as the agent of the Teotihuacan ruler Spearthrower Owl; afterward he built a network of client courts across the central lowlands.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true,
+      "feature": "p1-entrada"
+    },
+    {
+      "id": "classic-maya-chaktokichahk-death",
+      "prompt": "What happened to Tikal's king Chaktokich'ahk on the day of the Entrada?",
+      "answer": "He died that same day",
+      "distractors": [
+        "He fled to Uaxactun",
+        "He married a Teotihuacan princess",
+        "He was crowned a second time"
+      ],
+      "explanation": "Stuart noticed that Stela 31 records the king's death on the day of the arrival. The Marcador calls the event \"cave-entering\", a term for conquest, so this was a violent overthrow.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": false,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-huliiy",
+      "prompt": "Which verb do Maya texts use for the coming of Teotihuacan's party to Tikal in 378?",
+      "answer": "huliiy, \"he arrived here\"",
+      "distractors": [
+        "chuk, \"he captured\"",
+        "ch'am k'awil, \"he took power\"",
+        "tzak, \"he conjured\""
+      ],
+      "explanation": "Proskouriakoff, who spotted the same date at Uaxactun beside a warrior in highland dress, had called it an \"arrival\" of foreigners. Stuart's later reading of the verb proved her right.",
+      "book": "stuart",
+      "chapter": 5
+    },
+    {
+      "id": "classic-maya-waka-stop",
+      "prompt": "Where did Tikal's conqueror stop in January 378, eight days before reaching Tikal?",
+      "answer": "El Perú-Waka', west of Tikal",
+      "distractors": [
+        "Uaxactun, north of Tikal",
+        "Holmul, east of Tikal",
+        "Kaminaljuyu, in the highlands"
+      ],
+      "explanation": "Waka' Stela 15 records his arrival there, showing the force moving from west to east. Waka's next king, K'inich Bahlam, crowned soon after, was probably an ally.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-el-peru-waka"
+    },
+    {
+      "id": "classic-maya-uaxactun-ally",
+      "prompt": "Which neighbour of Tikal celebrated the Entrada on a stela and later had a ruler who called himself a vassal of Tikal's conqueror?",
+      "answer": "Uaxactun",
+      "distractors": [
+        "Naranjo",
+        "Yaxha",
+        "Calakmul"
+      ],
+      "explanation": "Uaxactun Stela 5 shows a warrior with a highland obsidian weapon. Having lost its own ruler to Tikal's Chaktokich'ahk, Uaxactun had every reason to back his overthrow.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-uaxactun"
+    },
+    {
+      "id": "classic-maya-ochkin-kawil",
+      "prompt": "The conqueror of Tikal bore the title ochk'in k'awil. What does it mean?",
+      "answer": "\"The western authority\"",
+      "distractors": [
+        "\"The eastern lord\"",
+        "\"Holy lord of Mutul\"",
+        "\"Captor of kings\""
+      ],
+      "explanation": "K'awil here means power or authority. A painted text at La Sufricaya says that in 378 \"the k'awil arrived at Tikal\", and the west points to highland Mexico.",
+      "book": "stuart",
+      "chapter": 5
+    },
+    {
+      "id": "classic-maya-spearthrower-owl",
+      "prompt": "Who, in Stuart's reading, was \"Spearthrower Owl\", crowned in 374 and dead in 439?",
+      "answer": "Teotihuacan's king, behind the Entrada",
+      "distractors": [
+        "A Tikal king killed in the Entrada of 378",
+        "The founder of Copán's dynasty",
+        "A general who sacked Teotihuacan"
+      ],
+      "explanation": "Maya texts call him a West Kalomte' and fourth lord in a succession, and on the Marcador of 416 the conquest is linked to him. Stuart thinks his name might better be read \"Eagle Striker\"; the view that he ruled Teotihuacan is debated.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true,
+      "feature": "p1-teotihuacan"
+    },
+    {
+      "id": "classic-maya-yaxnunayin",
+      "prompt": "Who was installed as Tikal's king in 379, apparently as a small child under the regency of the lord who had taken the city?",
+      "answer": "Yaxnunayin, son of Spearthrower Owl",
+      "distractors": [
+        "K'ankitam, son of Chaktokich'ahk",
+        "Yax Ehbxok, the Mutul founder",
+        "K'inich Bahlam of El Perú-Waka'"
+      ],
+      "explanation": "Known also as Yax Nuun Ahiin, he is shown in Teotihuacan war gear with a spearthrower and square shield. Stuart guesses his mother came from Tikal's royal family, which would make the Entrada a kind of long-distance family feud.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-marcador",
+      "prompt": "What is the Tikal \"Marcador\", set up in 416?",
+      "answer": "A stone spear and shield naming Spearthrower Owl",
+      "distractors": [
+        "A ballcourt marker recording a game against Uaxactun",
+        "A boundary stone marking Tikal's realm",
+        "The tomb marker of Chaktokich'ahk"
+      ],
+      "explanation": "Found in an elite compound in southern Tikal, its shaft tells of the arrival and the \"cave-entering\" of 378 and of Spearthrower Owl's crowning in 374. His name glyph is carved on the round shield at the top.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-la-sufricaya",
+      "prompt": "What do the murals of La Sufricaya, painted a year after the Entrada, suggest about the takeover of 378?",
+      "answer": "It was a forceful intrusion by many warriors",
+      "distractors": [
+        "It was sealed by a peaceful royal marriage",
+        "It was the work of a few envoys",
+        "It was a revolt by Tikal's own nobles"
+      ],
+      "explanation": "Rows of warriors in central Mexican dress fill a painted grid, and a text recalls that 364 days earlier \"the k'awil arrived at Tikal\". La Sufricaya was a separate kingdom, so the Entrada was felt across the region.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-la-sufricaya"
+    },
+    {
+      "id": "classic-maya-sihyaj-chankawil",
+      "prompt": "On Stela 31 (445), King Sihyaj Chank'awil of Tikal holds up a headdress bearing whose name?",
+      "answer": "Spearthrower Owl, his grandfather",
+      "distractors": [
+        "Yax Ehbxok, the dynasty's founder",
+        "Sihyaj K'ahk', the conqueror",
+        "Chaktokich'ahk, the deposed king"
+      ],
+      "explanation": "The stela balances his Maya ancestry, reaching back to pre-Entrada kings, with homage to his foreign grandfather, who had died in 439. It reconciles the two factions within his own dynasty.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-kankitam",
+      "prompt": "What happened to Teotihuacan's quarter of Tikal under King K'ankitam, who took the throne in 458?",
+      "answer": "It was buried under massive fill",
+      "distractors": [
+        "It was rebuilt as a royal palace",
+        "It became a market for highland goods",
+        "It was handed to Kanul envoys"
+      ],
+      "explanation": "The compound where the Marcador stood was interred, like a dead ruler, soon after Spearthrower Owl's death. K'ankitam's monuments drop Teotihuacan imagery, and local pottery styles replace Teotihuacan copies.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-teotihuacan-legacy",
+      "prompt": "Why did Maya kings after 650 often have themselves shown in Teotihuacan war regalia?",
+      "answer": "To evoke the conquering power of 378",
+      "distractors": [
+        "Because Teotihuacan still ruled them",
+        "To welcome Teotihuacan's merchants",
+        "Because Toltec armies had invaded"
+      ],
+      "explanation": "Teotihuacan had already fallen; its symbols recalled the most influential military event in Maya history, much as later regimes borrowed the emblems of Rome. Some dynasts really did descend from its ruler.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true
+    },
+    {
+      "id": "classic-maya-copan-founder",
+      "prompt": "Who founded Copán's royal dynasty in the early 400s?",
+      "answer": "K'inich Yaxk'uk'mo'",
+      "distractors": [
+        "K'ahk'uti'witz' K'awil",
+        "Yaxpasaj Chanyopat",
+        "K'ahk'tiliw Chanyopat"
+      ],
+      "explanation": "A lord from the central lowlands (Stuart suggests Caracol), he was in place by 416 and was honoured as the dynasty's hero for four centuries; many temples of the acropolis were dedicated to him.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true,
+      "feature": "p1-copan"
+    },
+    {
+      "id": "classic-maya-winte-nah",
+      "prompt": "Where was Copán's dynastic founder invested with authority (\"received k'awil\") in 426?",
+      "answer": "At the Winte'nah, at Teotihuacan",
+      "distractors": [
+        "At the Mundo Perdido, at Tikal",
+        "At the E Group of Uaxactun",
+        "At La Danta, at El Mirador"
+      ],
+      "explanation": "Some five months later, early in 427, \"the western k'awil arrived\" at Copán. Spearthrower Owl was still alive, and Stuart thinks the Winte'nah may have been the Sun Pyramid, though others place it at the Ciudadela or doubt it was at Teotihuacan at all.",
+      "book": "stuart",
+      "chapter": 5,
+      "core": true,
+      "feature": "p1-yaxkukmo-journey"
+    },
+    {
+      "id": "classic-maya-where-aguada-fenix",
+      "kind": "where",
+      "prompt": "Where is Aguada Fénix, the vast earthen platform built around 1000–800 BCE?",
+      "answer": "Aguada Fénix, in eastern Tabasco, Mexico, near the Guatemalan border",
+      "explanation": "It lies in the river country between the Olmec heartland and the Maya lowlands, where lidar has revealed many early planned earthworks.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-aguada-fenix"
+    },
+    {
+      "id": "classic-maya-where-izamal",
+      "kind": "where",
+      "prompt": "Where is Izamal, the great Preclassic centre and later pilgrimage city of Itzamna?",
+      "answer": "Izamal, in northern Yucatán, east of Mérida",
+      "explanation": "With Ake and Dzilam it was one of the megalithic centres that rose near the north coast around 200 BCE.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-izamal",
+      "tolerance_km": 25
+    },
+    {
+      "id": "classic-maya-where-izapa",
+      "kind": "where",
+      "prompt": "Where is Izapa, the centre of narrative stelae of about 200 BCE–100 CE?",
+      "answer": "Izapa, on the Pacific slope of Chiapas, near the Guatemalan border",
+      "explanation": "It lies far from the lowlands on the cacao-rich Pacific piedmont, which shows how widely lowland imagery spread in the Late Preclassic.",
+      "book": "stuart",
+      "chapter": 3,
+      "feature": "p1-izapa"
+    },
+    {
+      "id": "classic-maya-where-chiapa-de-corzo",
+      "kind": "where",
+      "prompt": "Where is Chiapa de Corzo, whose stela fragment bears the oldest contemporary Long Count date, of 36 BCE?",
+      "answer": "Chiapa de Corzo, on the Grijalva River in central Chiapas",
+      "explanation": "It lies west of the Maya area proper, among peoples who probably spoke a Mixe-Zoquean language, a reminder that the calendar was shared across southern Mesoamerica.",
+      "book": "stuart",
+      "chapter": 4,
+      "feature": "p1-chiapa-de-corzo"
+    },
+    {
+      "id": "classic-maya-where-kaminaljuyu",
+      "kind": "where",
+      "prompt": "Where was Kaminaljuyu, Teotihuacan's main foothold in the Maya south?",
+      "answer": "Kaminaljuyu, within modern Guatemala City, in the highlands",
+      "explanation": "The great highland centre sat on routes to the cacao lands of the Pacific coast, which may explain Teotihuacan's interest.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-kaminaljuyu"
+    },
+    {
+      "id": "classic-maya-where-teotihuacan",
+      "kind": "where",
+      "prompt": "Where was Teotihuacan, the highland metropolis that took over Tikal in 378?",
+      "answer": "Teotihuacan, in the Basin of Mexico, northeast of Mexico City",
+      "explanation": "It lay about a thousand kilometres from Tikal, yet its envoys and armies reshaped the politics of the Maya lowlands.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-teotihuacan"
+    },
+    {
+      "id": "classic-maya-where-tikal",
+      "kind": "where",
+      "prompt": "Where was Tikal, seat of the Mutul dynasty?",
+      "answer": "Tikal, in the forests of north-central Petén, Guatemala",
+      "explanation": "It stands 23 km south of its early rival Uaxactun, in the heart of the central lowlands.",
+      "book": "stuart",
+      "chapter": 4,
+      "feature": "p1-tikal",
+      "tolerance_km": 30
+    },
+    {
+      "id": "classic-maya-where-copan",
+      "kind": "where",
+      "prompt": "Where was Copán, the southeastern dynastic seat founded in the early 400s?",
+      "answer": "Copán, in a river valley of western Honduras near the Guatemalan border",
+      "explanation": "It was a distant southeastern outpost of lowland royal culture, set among older farming communities in a fertile mountain valley.",
+      "book": "stuart",
+      "chapter": 5,
+      "feature": "p1-copan",
+      "tolerance_km": 25
+    },
+    {
+      "id": "classic-maya-hiatus-tikal",
+      "prompt": "What name did archaeologists give to the sixth-century gap in Tikal's monuments and building?",
+      "answer": "The Maya Hiatus",
+      "distractors": [
+        "The Terminal Classic",
+        "The Long Count gap",
+        "The Preclassic collapse"
+      ],
+      "explanation": "From about 500 Tikal's stelae shrank and long stretches passed with none at all. Stuart blames both quarrels inside the Mutul royal house and pressure from the rising Kanul kings, who defeated Tikal in 562; Gordon Willey once called the gap a rehearsal for the great collapse three centuries later.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-mutul-ditches",
+      "prompt": "What did Tikal and its neighbours build around themselves in the unsettled sixth century?",
+      "answer": "Ditches and earthen ramparts",
+      "distractors": [
+        "Stone walls with gate towers",
+        "Canals cut to Lake Petén Itzá",
+        "A ring of hilltop watchtowers"
+      ],
+      "explanation": "Secondary centres multiplied around Tikal in this period and many were fortified, a sign of how unstable the central Petén had become as Teotihuacan's influence faded and Kanul's grew.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-mutul-realm"
+    },
+    {
+      "id": "classic-maya-dzibanche-original-kanul",
+      "prompt": "Which great ruin was probably the original seat of the Kanul (Snake) dynasty?",
+      "answer": "Dzibanche",
+      "distractors": [
+        "Calakmul",
+        "Kohunlich",
+        "Becan"
+      ],
+      "explanation": "Kanul, \"Place of Snakes\", was probably first the name of the city we call Dzibanche, in southern Quintana Roo, and the dynasty carried it on to Calakmul in the 630s. Excavated only from the 1990s, Dzibanche has few carved monuments, but its kings used the snake emblem first.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": true,
+      "feature": "p1-dzibanche"
+    },
+    {
+      "id": "classic-maya-snake-emblem-puzzle",
+      "prompt": "Why did the 'snake emblem' glyph puzzle epigraphers for decades?",
+      "answer": "The Kanul court ruled from two seats",
+      "distractors": [
+        "It was only ever written on looted pots",
+        "It named a god rather than a kingdom",
+        "It was carved only at Tikal and Copán"
+      ],
+      "explanation": "Joyce Marcus suggested Calakmul in the 1970s; a looted stela traced to El Perú-Waka' and the 'Site Q' blocks led scholars astray. Place names tied the emblem to Calakmul, and then Dzibanche's captive stairway showed it there earlier: in Stuart's phrase, a snake with two heads.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-calakmul"
+    },
+    {
+      "id": "classic-maya-kanul-yucatec-name",
+      "prompt": "What does the spelling of 'Kanul' suggest to Stuart about the Snake dynasty?",
+      "answer": "Its name was Yucatec, not Ch'olan",
+      "distractors": [
+        "Its name was Nahuatl, from Teotihuacan",
+        "Its name was Ch'olan, like the script's",
+        "Its name was Mixe-Zoquean, from Chiapas"
+      ],
+      "explanation": "Scribes added a ka- sign so the snake is read kan, the Yucatec word; Ch'olan, the language of the inscriptions, says chan. Stuart sees in the Kanul–Mutul rivalry partly a contest between Yucatec speakers of the north and Ch'olan speakers of the south.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-dzibanche"
+    },
+    {
+      "id": "classic-maya-stairway-of-captives",
+      "prompt": "What did the Stairway of the Captives at Dzibanche display?",
+      "answer": "Bound prisoners of an early Yuknomch'en",
+      "distractors": [
+        "Portraits of nineteen earlier Kanul kings",
+        "Envoys bringing tribute from Teotihuacan",
+        "Kanul princesses sent to foreign courts"
+      ],
+      "explanation": "Probably of the late fifth century, its carved blocks show stripped, contorted elite captives with captions of their capture, so that anyone climbing trod on them. No earlier monument had boasted of conquest so openly, and the great seventh-century Kanul king took the same name.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-dzibanche"
+    },
+    {
+      "id": "classic-maya-yuknomchen-name",
+      "prompt": "What does Stuart suggest the Kanul royal name Yuknomch'en means?",
+      "answer": "Shaker of Cities",
+      "distractors": [
+        "Fire Is Born",
+        "Claw of Fire",
+        "Radiant Quetzal-Macaw"
+      ],
+      "explanation": "An early Yuknomch'en displayed his captives on Dzibanche's stairway; more than a century later Yuknomch'en II took the name as he built the Kanul hegemony from Calakmul. 'Fire Is Born' (Sihyaj K'ahk') and 'Claw of Fire' (Yich'ahkk'ahk') are other royal names of the period.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-dzibanche"
+    },
+    {
+      "id": "classic-maya-tunkabhix-naranjo",
+      "prompt": "Which Kanul king oversaw the crowning of Ajnumsaj as king of Naranjo in 546?",
+      "answer": "Tunk'abhix",
+      "distractors": [
+        "Yuknomch'en II",
+        "Scroll Serpent",
+        "Yuknom Yich'ahkk'ahk'"
+      ],
+      "explanation": "Tunk'abhix, who ruled from before 520 to about 550, is named in the texts of several distant kingdoms; Stuart thinks he may have been the most influential ruler since Teotihuacan's Spearthrower Owl. His daughter Lady Nahek' married into the royal house of La Corona.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-naranjo"
+    },
+    {
+      "id": "classic-maya-la-corona-two-queens",
+      "prompt": "What did a carved altar from La Corona (Saknikte'), dedicated around 721, commemorate by setting two Kanul women face to face?",
+      "answer": "Two royal marriages some 200 years apart",
+      "distractors": [
+        "A queen and her daughter crowned together",
+        "Two princesses sacrificed at a k'atun ending",
+        "Twin sisters married to rival kings"
+      ],
+      "explanation": "The newly arrived Kanul bride stands opposite Lady Nahek', daughter of Tunk'abhix, who had married into the same dynasty two centuries earlier. Kanul bound its clients to it with princesses generation after generation.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-la-corona"
+    },
+    {
+      "id": "classic-maya-ajnumsaj-reign",
+      "prompt": "Roughly how long did Ajnumsaj, installed as a boy at Naranjo in 546, reign?",
+      "answer": "At least 69 years",
+      "distractors": [
+        "About 20 years",
+        "About 35 years",
+        "Just under 50 years"
+      ],
+      "explanation": "He died around 615, having served four successive Kanul kings, and later Naranjo texts remember him as a model king. He was counted the thirty-fifth ruler of a dynasty with Late Preclassic roots.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-naranjo"
+    },
+    {
+      "id": "classic-maya-holmul-nested-hierarchy",
+      "prompt": "What did the stucco frieze at Holmul (c. 590) reveal about how the Kanul network was organised?",
+      "answer": "Clients had clients of their own",
+      "distractors": [
+        "Holmul was ruled directly from Tikal",
+        "Holmul's king was a Kanul prince",
+        "Naranjo was at war with Kanul"
+      ],
+      "explanation": "Holmul's ruler Tzab Chanyopat married a daughter of Naranjo's king Ajnumsaj and is called a vassal of the Kanul king. The text also counts him in a line going back to the Teotihuacan-linked lineage of the fourth century, as if Kanul were rebuilding Teotihuacan's old hegemony.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-holmul"
+    },
+    {
+      "id": "classic-maya-caracol-switches-sides",
+      "prompt": "Caracol's king Yajawte' K'inich was installed in 553 under which dynasty, before he changed sides?",
+      "answer": "Mutul (Tikal)",
+      "distractors": [
+        "Kanul (the Snake kings)",
+        "Bakel (Palenque)",
+        "Pa'chan (Yaxchilan)"
+      ],
+      "explanation": "Tikal's king set him up at Caracol, but after Tikal's defeat in 562 he went over to Kanul. A woman with Kanul ties arrived at Caracol in 584, and their son Tumyohl K'inich ruled firmly in Kanul's camp.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-caracol"
+    },
+    {
+      "id": "classic-maya-tikal-defeated-562",
+      "prompt": "On 30 April 562 the king of Tikal was defeated by which power?",
+      "answer": "Kanul, probably under Sky Witness",
+      "distractors": [
+        "Teotihuacan, under Spearthrower Owl",
+        "Caracol, under Tumyohl K'inich",
+        "Copán, under its fourth king"
+      ],
+      "explanation": "The defeat, still only partly understood, helps explain Tikal's long silence. Older readings credited Caracol, which had just switched to the Kanul side; Stuart follows current readings that credit the Kanul king.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": true,
+      "feature": "p1-kanul-wars"
+    },
+    {
+      "id": "classic-maya-caracol-text-uxtetun",
+      "prompt": "A text from Caracol says that royal authority was removed from Kanul and set up at which place?",
+      "answer": "Uxte'tun (Calakmul)",
+      "distractors": [
+        "Lakamha' (Palenque)",
+        "Uxwitik (Copán)",
+        "Sa'al (Naranjo)"
+      ],
+      "explanation": "In two short lines the scribe sums up the move of the Snake dynasty's capital from Dzibanche to Calakmul after a decade of infighting. The word used for authority is k'awil, the same force named in many royal names.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-calakmul"
+    },
+    {
+      "id": "classic-maya-calakmul-capital-635",
+      "prompt": "In what year did Yuknomch'en II formally establish the Kanul court at Calakmul?",
+      "answer": "635",
+      "distractors": [
+        "562",
+        "682",
+        "695"
+      ],
+      "explanation": "Blocks found at La Corona in 2012 record that on 10 April 635 the Kanul court 'began' at Calakmul. Yuknomch'en then ruled there for about fifty years and built the largest web of client kingdoms in Maya history.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": true,
+      "feature": "p1-calakmul"
+    },
+    {
+      "id": "classic-maya-caracol-beats-naranjo-626",
+      "prompt": "In 626 Caracol's king Tumyohl K'inich defeated which city, a fellow ally of Kanul?",
+      "answer": "Naranjo",
+      "distractors": [
+        "Tikal",
+        "Ucanal",
+        "Dos Pilas"
+      ],
+      "explanation": "Stuart reads it as a clash between an old loyal client of the Dzibanche kings and a newer ally of the rising Calakmul faction. In 631 Kanul forces from Calakmul crushed Naranjo again.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-naranjo"
+    },
+    {
+      "id": "classic-maya-waxaklajun-ubahchan",
+      "prompt": "Who was Waxaklajun Ubahchan, revealed by Caracol stairway blocks found at Xunantunich in 2016?",
+      "answer": "A rival Kanul king, ousted and killed",
+      "distractors": [
+        "A Caracol prince exiled to Copán",
+        "Naranjo's king, captured in 631",
+        "A Mutul lord who founded the court at Dos Pilas"
+      ],
+      "explanation": "He was defeated on 2 March 636, Yuknomch'en II was crowned at Calakmul weeks later, and in 640 the rival 'died by the point of the stone', probably executed. The finds exposed a civil war inside the Snake dynasty.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-calakmul"
+    },
+    {
+      "id": "classic-maya-caracol-stairway-scrambled",
+      "prompt": "Why were the Caracol stairway blocks reset at Naranjo deliberately out of order?",
+      "answer": "To erase the record of Naranjo's old defeat",
+      "distractors": [
+        "To hide the text from enemy scribes",
+        "Because Naranjo's masons could not read the glyphs",
+        "To spell out a new text in code"
+      ],
+      "explanation": "Naranjo attacked Caracol in 680, probably with Calakmul's blessing, and was soon restored as Kanul's main ally in the east. The story of its defeat in 631 was literally put 'out of order' in the city's old E Group.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-caracol-stairway"
+    },
+    {
+      "id": "classic-maya-four-heavens-title",
+      "prompt": "What does the title of Stuart's book, The Four Heavens (chante'chan), refer to?",
+      "answer": "The four quarters of the sky, and their kings",
+      "distractors": [
+        "Four layers of heaven above the earth",
+        "The four seasons and their rain gods",
+        "Four past worlds destroyed before the present one"
+      ],
+      "explanation": "In Classic Mayan chan means both \"sky\" and \"four\". The four sides of the sky, set by the sun's daily and yearly paths, framed Maya cosmology, and from the seventh century a few great kings styled themselves Kalomte' of the east, west, south or north, as if the Maya world were one four-part order.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": true
+    },
+    {
+      "id": "classic-maya-east-kalomte",
+      "prompt": "The lords of which dynasty took the title elk'in kalomte', 'East Kalomte''?",
+      "answer": "Kanul",
+      "distractors": [
+        "Mutul",
+        "Bakel",
+        "Pa'chan"
+      ],
+      "explanation": "The east, where the sun and the cycles of time begin, was the principal quarter of Maya cosmology. Mutul was Tikal's dynasty, Bakel Palenque's and Pa'chan Yaxchilan's.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-kanul-hegemony"
+    },
+    {
+      "id": "classic-maya-kalomte-meaning",
+      "prompt": "How does Stuart translate the paramount title Kalomte'?",
+      "answer": "Plant-maker",
+      "distractors": [
+        "Sky-holder",
+        "Holy lord",
+        "Lord of Fire"
+      ],
+      "explanation": "He breaks it into kal 'to create', te' 'plant or tree' and the agent suffix -om. Its glyph shows the rain god Chahk with his axe, and there were four Chahks, one per direction; others read it as a military title.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": true
+    },
+    {
+      "id": "classic-maya-kalomte-first-tikal",
+      "prompt": "At which city does the title Kalomte' first appear, a place Stuart suggests was the centre of the four-directional order?",
+      "answer": "Tikal",
+      "distractors": [
+        "Calakmul",
+        "Copán",
+        "Palenque"
+      ],
+      "explanation": "It names a Tikal ruler of before 317 and was later used by Sihyaj K'ahk' and Spearthrower Owl. Tikal's kings kept it without any direction attached, which fits a city at the conceptual centre.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-calakmul-market-murals",
+      "prompt": "What do the painted walls of a small pyramid in a plaza at Calakmul, uncovered in the 2000s, show?",
+      "answer": "Everyday buying and selling in a market",
+      "distractors": [
+        "Kanul warriors sacrificing their captives",
+        "The crowning of Yuknomch'en II",
+        "A procession of Teotihuacan envoys"
+      ],
+      "explanation": "Yuknomch'en II laid out the market plaza after 635. Its four-stairway pyramid is painted with people trading maize drinks, tamales, salt, pots and incense, a rare glimpse of the economy behind the politics.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-calakmul"
+    },
+    {
+      "id": "classic-maya-dos-pilas-founded",
+      "prompt": "Why was Dos Pilas set up around 632 with the six-year-old prince Bajlaj Chank'awil?",
+      "answer": "As a southern outpost of Tikal's dynasty",
+      "distractors": [
+        "As a Kanul fortress to besiege Tikal",
+        "As a jade-trading port for Cancuen",
+        "As a refuge for Palenque's exiled royal family"
+      ],
+      "explanation": "It lay in the Petexbatun, about 100 km southwest of Tikal, near the Pasión and Usumacinta trade routes. Its founding came a year after Kanul crushed Naranjo, as if the Mutul court wanted a backup seat far from Kanul's reach.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": true,
+      "feature": "p1-dos-pilas"
+    },
+    {
+      "id": "classic-maya-aguateca-refuge-650",
+      "prompt": "When Yuknomch'en II attacked Dos Pilas in 650, where did Bajlaj Chank'awil take refuge?",
+      "answer": "Aguateca",
+      "distractors": [
+        "Ceibal",
+        "Cancuen",
+        "Tikal"
+      ],
+      "explanation": "Aguateca, anciently K'inich Pa'witz, is a fortress on an escarpment above Lake Petexbatun. It later became the kingdom's capital, until it was overrun and burned around 810.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-aguateca"
+    },
+    {
+      "id": "classic-maya-bajlaj-turncoat",
+      "prompt": "What did Bajlaj Chank'awil of Dos Pilas do in the 660s that Stuart calls the greatest reversal in Maya history?",
+      "answer": "Joined Kanul against his own brother",
+      "distractors": [
+        "Gave up his throne to become a priest",
+        "Moved his court to Palenque",
+        "Made a lasting peace with Copán"
+      ],
+      "explanation": "Driven out by Kanul in 650, he became Yuknomch'en's ally. His brother Nunujolchahk, the Mutul king, burned Dos Pilas in 672 and chased him into exile at Hixwitz, until Kanul and Bajlaj destroyed Nunujolchahk's army in 679.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": true,
+      "feature": "p1-dos-pilas"
+    },
+    {
+      "id": "classic-maya-lady-kabel",
+      "prompt": "Who was Lady K'abel, portrayed on the Cleveland stela?",
+      "answer": "A Kanul princess married to El Perú's king",
+      "distractors": [
+        "Pakal's mother and regent at Palenque",
+        "A Naranjo queen who conquered Ucanal",
+        "A Tikal queen captured by raiders from Kanul"
+      ],
+      "explanation": "Probably a daughter of Yuknomch'en II, she married K'inich Bahlam of El Perú-Waka' around 675. Her stela, holding a war shield, overshadows her husband's, and she seems to have been the real power there.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-el-peru-waka"
+    },
+    {
+      "id": "classic-maya-wakjalam-chanlem-naranjo",
+      "prompt": "On 28 August 682 Lady Wakjalam Chanlem ('Lady Six Sky') arrived at which city to revive its old alliance with Kanul?",
+      "answer": "Naranjo",
+      "distractors": [
+        "La Corona",
+        "Caracol",
+        "El Perú-Waka'"
+      ],
+      "explanation": "Naranjo had been silent since its defeat in 631. Her arrival with an entourage was remembered there as a new beginning, and the city became a power in the east again.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": true,
+      "feature": "p1-wakjalam-chanlem"
+    },
+    {
+      "id": "classic-maya-wakjalam-chanlem-father",
+      "prompt": "Whose daughter was Lady Wakjalam Chanlem ('Lady Six Sky')?",
+      "answer": "Bajlaj Chank'awil of Dos Pilas",
+      "distractors": [
+        "Yuknomch'en II, king of Calakmul",
+        "Nunujolchahk, the Mutul king",
+        "Tumyohl K'inich of Caracol"
+      ],
+      "explanation": "A Mutul princess raised under Kanul's patronage, she joined the two great dynasties in one person. Naranjo's texts always call her 'holy Mutul lord'.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-naranjo"
+    },
+    {
+      "id": "classic-maya-wakjalam-chanlem-regent",
+      "prompt": "What role did Lady Wakjalam Chanlem take after her son K'ahk'tiliw Chanchahk was crowned king at about five?",
+      "answer": "She ruled as regent and led its wars",
+      "distractors": [
+        "She retired to Dos Pilas as a priestess",
+        "She ruled Calakmul in his name",
+        "She was sent as a bride to Tikal"
+      ],
+      "explanation": "Her stelae show her trampling captives like a warrior king. Mother and son waged a run of wars to the east and south, including the burning of Ucanal; she died in 741.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-wakjalam-chanlem"
+    },
+    {
+      "id": "classic-maya-naranjo-burns-ucanal",
+      "prompt": "Which city, anciently K'anwitznal, did the boy-king K'ahk'tiliw Chanchahk and his mother burn, capturing its king?",
+      "answer": "Ucanal",
+      "distractors": [
+        "Caracol",
+        "Holmul",
+        "Tikal"
+      ],
+      "explanation": "Naranjo Stela 22 shows the young king with the Ucanal captive. A century later Ucanal would rise again under the outsider Papmalil.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-ucanal"
+    },
+    {
+      "id": "classic-maya-jasaw-defeats-kanul-695",
+      "prompt": "On 6 August 695 Jasaw Chank'awil of Tikal defeated which Kanul king?",
+      "answer": "Yuknom Yich'ahkk'ahk'",
+      "distractors": [
+        "Yuknomch'en II",
+        "Tok' K'awil",
+        "Wamaw K'awil"
+      ],
+      "explanation": "It avenged the destruction of Jasaw's father Nunujolchahk sixteen years before. The defeated king survived but died in 697, and Kanul's grip on the central lowlands loosened.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": true,
+      "feature": "p1-tikal-resurgence"
+    },
+    {
+      "id": "classic-maya-temple-i-victory",
+      "prompt": "What did Tikal's Temple I, where Jasaw Chank'awil was later buried, commemorate?",
+      "answer": "His victory over Kanul in 695",
+      "distractors": [
+        "Tikal's founding by Yax Ehbxok",
+        "Sihyaj K'ahk''s arrival in 378",
+        "The k'atun ending of 692"
+      ],
+      "explanation": "A carved lintel shows Jasaw on a litter beneath a huge jaguar figure, probably a Kanul patron god taken in battle. He was buried beneath the temple around 734 with a collar of jade beads, among jaguar pelts.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-temple-i-anniversary",
+      "prompt": "Tikal's celebration of its victory of 695 was timed to an anniversary of whose death?",
+      "answer": "Spearthrower Owl's",
+      "distractors": [
+        "Chaktokich'ahk I's",
+        "Yax Ehbxok's",
+        "Sihyaj K'ahk''s"
+      ],
+      "explanation": "The ceremony fell thirteen k'atuns, about 256 years, after the death in 439 of the Teotihuacan ruler, Jasaw's distant ancestor. The timing tied his victory to the old hegemony of Teotihuacan.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-tikal-resurgence"
+    },
+    {
+      "id": "classic-maya-calakmul-structure-1",
+      "prompt": "What did the Kanul king Tok' K'awil rebuild to mark the k'atun ending of 731?",
+      "answer": "Calakmul's great pyramid, Structure 1",
+      "distractors": [
+        "Dzibanche's stairway of captives",
+        "Calakmul's painted market pyramid and plaza",
+        "The E Group at Uaxactun"
+      ],
+      "explanation": "Its stelae call it a sacred mountain. The day was a 4 Ahau, like the day of creation, and three round stones in the plaza echo the city's name, Uxte'tun, \"Three Stones\". Stuart also writes the king's name K'awil Tok'.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-calakmul"
+    },
+    {
+      "id": "classic-maya-temple-iv",
+      "prompt": "Which pyramid, the tallest at Tikal, did Yik'in Chank'awil dedicate in 746, facing east toward his defeated enemies?",
+      "answer": "Temple IV",
+      "distractors": [
+        "Temple I",
+        "Temple III",
+        "Temple VI"
+      ],
+      "explanation": "It followed his wars on Yaxha in 743 and Naranjo in 744, where he seized a royal prisoner and Naranjo's sacred litter. Stuart sees it as an answer to Calakmul's great Structure 1.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": true,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-kanul-never-recovered",
+      "prompt": "After which campaigns, according to Stuart, did the Kanul kings at Calakmul never fully recover?",
+      "answer": "Yik'in Chank'awil's wars of 736–746",
+      "distractors": [
+        "Jasaw Chank'awil's raids of 682–686",
+        "Sihyaj K'ahk''s entrada of 378",
+        "Papmalil's campaigns of the 820s"
+      ],
+      "explanation": "Calakmul kept raising stelae, but fewer, and the far-flung alliance network of Yuknomch'en came apart. After 750 Maya history is no longer a two-sided struggle between Mutul and Kanul.",
+      "book": "stuart",
+      "chapter": 7,
+      "core": false,
+      "feature": "p1-calakmul"
+    },
+    {
+      "id": "classic-maya-lakamha",
+      "prompt": "What was Palenque's ancient name, deciphered by Stuart?",
+      "answer": "Lakamha', 'Wide Waters'",
+      "distractors": [
+        "Uxte'tun, 'Three Stones'",
+        "Saknikte', 'White Flower'",
+        "Baxwitz, 'Hammerstone Hill'"
+      ],
+      "explanation": "The name refers to the streams and falls that run through the city. The Bakel dynasty settled there in 490.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-gods-lost-613",
+      "prompt": "What did a Palenque text say happened at the k'atun ending of 613, after Kanul's second attack?",
+      "answer": "'The gods were lost, the lords were lost'",
+      "distractors": [
+        "'The sun was eaten at midday'",
+        "'The river ran red with blood for twenty days'",
+        "'Fire came down from the west'"
+      ],
+      "explanation": "The phrase may mean the rulers and their patron gods abandoned the city for a while. Two leading lords, Ajen Yohlmat and an older Janabpakal, died in 612, perhaps violently.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-pakal-crowned-age",
+      "prompt": "How old was K'inich Janabpakal (Pakal) when he was crowned at Palenque in 615?",
+      "answer": "Twelve",
+      "distractors": [
+        "Six",
+        "Eighteen",
+        "Twenty-four"
+      ],
+      "explanation": "Born in 603, he came to the throne four years after Kanul's second attack, and Stuart wonders whether he was installed as a Kanul vassal. Like Yaxnunayin at Tikal and Ajnumsaj at Naranjo, he was a child king in a time of upheaval.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": true,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-lady-sakkuk",
+      "prompt": "Who held real power at Palenque during the first decades of Pakal's reign?",
+      "answer": "His mother, Lady Sakk'uk'",
+      "distractors": [
+        "His wife, Lady Tz'akab Ajaw",
+        "The former queen Lady Yohlik'nal",
+        "The war captain Chaksutz'"
+      ],
+      "explanation": "On the Oval Palace Tablet she hands her son his headdress. She presided over the k'atun ending of 633, when he was thirty, and only after her death in 640 did Pakal set his own course.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-pipa-captives-659",
+      "prompt": "In 659 Pakal captured nobles of Pipa', near Pomona. Where are their portraits?",
+      "answer": "In a courtyard of Palenque's palace",
+      "distractors": [
+        "On the stairs of his funerary temple",
+        "On stelae in Pomona's plaza",
+        "On Tonina's carved terraces"
+      ],
+      "explanation": "Six kneeling captives, each named, line the courtyard. The text sets their capture beside Kanul's conquest of Palenque in 599: Pakal's war was revenge on Kanul's allies.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-pomona"
+    },
+    {
+      "id": "classic-maya-nunujolchahk-at-palenque",
+      "prompt": "Which exiled Mutul king arrived at Palenque in August 659 with his gods and followers, days after Pakal's war on Pipa'?",
+      "answer": "Nunujolchahk",
+      "distractors": [
+        "Bajlaj Chank'awil",
+        "Jasaw Chank'awil",
+        "Yik'in Chank'awil"
+      ],
+      "explanation": "Defeated by Kanul in 657, he had wandered west, taking the title of lord of Santa Elena. Palenque's texts treat his visit as one of the great events of Pakal's reign; Stuart reads it as an alliance against Kanul.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-pomona"
+    },
+    {
+      "id": "classic-maya-red-queen",
+      "prompt": "Who was probably the 'Red Queen', whose cinnabar-covered skeleton was found in 1994 beside Pakal's pyramid?",
+      "answer": "Pakal's wife, Lady Tz'akab Ajaw",
+      "distractors": [
+        "Pakal's mother, Lady Sakk'uk'",
+        "The queen Lady Yohlik'nal",
+        "Lady K'abalxok of Yaxchilan"
+      ],
+      "explanation": "She died in 672, the mother of three sons who shaped Palenque's later history, and was laid in a small temple next to the Temple of the Inscriptions. Her identity is the usual reading, not a certainty.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-pakal-reign-length",
+      "prompt": "How long did Pakal reign at Palenque?",
+      "answer": "68 years (615–683)",
+      "distractors": [
+        "41 years (615–656)",
+        "52 years (631–683)",
+        "29 years (654–683)"
+      ],
+      "explanation": "His reign turned Palenque into a regional power. He was buried in 683 deep inside the Temple of the Inscriptions, whose tomb Alberto Ruz opened in 1952.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-pakal-sarcophagus",
+      "prompt": "According to Stuart, what does the carved lid of Pakal's sarcophagus show?",
+      "answer": "The dead king reborn like the rising sun",
+      "distractors": [
+        "The king steering a canoe into the land of the dead",
+        "A sky god handing Pakal the k'awil",
+        "Pakal's battle against the Kanul king"
+      ],
+      "explanation": "Pakal lies in a sacrificial dish like a seed planted in the earth, with a jade tree rising behind him; death is 'entering the path' of the sun. His ancestors emerge as fruit trees on the coffin's sides.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": true,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-cross-group-builder",
+      "prompt": "Which ruler built Palenque's Cross Group, three temples for the city's patron gods, finished early in 692?",
+      "answer": "K'inich Kanbahlam, Pakal's son",
+      "distractors": [
+        "K'inich Janabpakal himself",
+        "K'inich Ahkul Mo'nahb, his grandson",
+        "K'uk'bahlam, the dynasty's founder"
+      ],
+      "explanation": "The Temples of the Cross, the Foliated Cross and the Sun housed the Palenque Triad (GI, Unen K'awil and GIII). They were finished two months before the great k'atun ending of 9.13.0.0.0, on the eighth anniversary of his accession.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": true,
+      "feature": "p1-palenque"
+    },
+    {
+      "id": "classic-maya-tonina-captures-kanjoykitam",
+      "prompt": "What happened to Palenque's king K'inich K'anjoykitam in 711?",
+      "answer": "He was captured by Tonina",
+      "distractors": [
+        "He was killed by a Kanul army",
+        "He fled west to Comalcalco",
+        "He abdicated for his nephew"
+      ],
+      "explanation": "Tonina carved his portrait as a bound prisoner still wearing his jewels. Yet Palenque texts show him ruling afterwards, perhaps as Tonina's vassal; the war had begun when his brother Kanbahlam defeated Tonina in 687.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-tonina"
+    },
+    {
+      "id": "classic-maya-lord-of-fire",
+      "prompt": "What did the title Yajawk'ahk', 'Lord of Fire', borne by Palenque's war captain Chaksutz', signify?",
+      "answer": "A keeper of Teotihuacan's war cult",
+      "distractors": [
+        "Overseer of royal maize stores",
+        "Guardian of the ancestral tombs",
+        "A captive kept for sacrifice"
+      ],
+      "explanation": "Such lords appear in western kingdoms after Teotihuacan's fall, as if keeping its flame alive. The title turns up again at ninth-century Chichen Itza, which Stuart takes as a link to Tabasco and the Gulf coast.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false
+    },
+    {
+      "id": "classic-maya-yatahk-helmet",
+      "prompt": "Piedras Negras Panel 2 shows its king Yatahk 'taking the helmet' around 510 before whom?",
+      "answer": "A 'West Kalomte'' linked to Teotihuacan",
+      "distractors": [
+        "The Kanul king Tunk'abhix of Dzibanche",
+        "The Mutul king of Tikal, his overlord",
+        "Copán's founder, Yaxk'uk'mo'"
+      ],
+      "explanation": "The overlord, Tajom Uk'abtun, bore the titles Sihyaj K'ahk' had used, and kneeling warriors from Yaxchilan, Bonampak and Lacanja wear Teotihuacan armour. Teotihuacan was still meddling in Maya affairs in the sixth century; the panel was carved in 667, looking back.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-piedras-negras"
+    },
+    {
+      "id": "classic-maya-shield-jaguar-kanul-wife",
+      "prompt": "Shield Jaguar of Yaxchilan (681–742) married Lady Uhchanlem, a princess of which dynasty?",
+      "answer": "Kanul, probably Yuknomch'en's daughter",
+      "distractors": [
+        "Mutul, Jasaw Chank'awil's sister",
+        "Bakel, Pakal's granddaughter",
+        "Sa'al, a daughter of Naranjo"
+      ],
+      "explanation": "The match, like Lady K'abel's at El Perú, brought Yaxchilan into Kanul's western alliances. Shield Jaguar, perhaps Kokaj Bahlam, was the first Yaxchilan king called West Kalomte'; her son became Yaxun Bahlam IV (Bird Jaguar IV).",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-yaxchilan"
+    },
+    {
+      "id": "classic-maya-lintel-24",
+      "prompt": "What does Yaxchilan's Lintel 24 show Lady K'abalxok (Lady Xoc) doing before Shield Jaguar?",
+      "answer": "Drawing a thorned rope through her tongue",
+      "distractors": [
+        "Presenting him with a bound and kneeling captive",
+        "Receiving the royal headband",
+        "Pouring cacao for visiting lords"
+      ],
+      "explanation": "The bloodletting rite took place by the light of the king's fiery spear. Probably his first wife, she had her own palace, Structure 23, dedicated in 723, and was buried beneath it.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-yaxchilan"
+    },
+    {
+      "id": "classic-maya-yaxchilan-interregnum",
+      "prompt": "Why does Stuart think Yaxchilan had no recorded king for ten years after Shield Jaguar died in 742?",
+      "answer": "Two half-brothers fought over the throne",
+      "distractors": [
+        "Piedras Negras occupied the city",
+        "A plague struck the royal family",
+        "The heir was still too young to be crowned king"
+      ],
+      "explanation": "A 'holy lord of Pa'chan' named Yopat Bahlam attended a celebration at Piedras Negras in 749, perhaps Lady K'abalxok's son. Lady Uhchanlem's son, Yaxun Bahlam IV, was crowned in 752 and erased any rival from the record.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-yaxchilan"
+    },
+    {
+      "id": "classic-maya-captive-count-titles",
+      "prompt": "Which new kind of royal title appeared around 740, a sign to Stuart of growing warfare?",
+      "answer": "Counts of captives taken",
+      "distractors": [
+        "Directional kalomte' titles",
+        "Ranks in a royal council",
+        "Numbers in a royal line"
+      ],
+      "explanation": "Titles such as 'He of Sixteen Prisoners' or 'He of Twenty Prisoners' were never used before. Yaxun Bahlam IV of Yaxchilan was proud to be 'He of Twenty Prisoners'.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-yaxchilan"
+    },
+    {
+      "id": "classic-maya-motagua-jadeite",
+      "prompt": "What made the Motagua valley around Quirigua especially valuable?",
+      "answer": "Mesoamerica's only known jadeite source",
+      "distractors": [
+        "Tuff quarries for carving stelae",
+        "Salt flats on the Caribbean shore",
+        "The Pacific coast's richest cacao groves"
+      ],
+      "explanation": "Jade was prized from Olmec times on, and the valley was a great trade route to Central America. Stuart thinks it helps explain why Maya dynasties planted themselves at Copán and Quirigua.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-quirigua"
+    },
+    {
+      "id": "classic-maya-yaxkukmo-from-caracol",
+      "prompt": "Which city does Copán's Stela 63 suggest the dynasty's founder came from?",
+      "answer": "Caracol, in Belize",
+      "distractors": [
+        "Tikal, in Guatemala",
+        "Kaminaljuyu, in the highlands",
+        "Teotihuacan, in central Mexico"
+      ],
+      "explanation": "The stela calls him 'Lord of the Three-Mountain Waters', the name of Caracol, and strontium in his teeth shows he grew up in the Petén region, not at Copán. The Caracol origin is Stuart's reading, not a consensus.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-copan"
+    },
+    {
+      "id": "classic-maya-ilopango-eruption",
+      "prompt": "Around 431, a few years after Copán's dynasty was founded, what disaster struck about 130 km to the south?",
+      "answer": "The eruption of Ilopango volcano",
+      "distractors": [
+        "A great earthquake in the Motagua",
+        "A hurricane on the Caribbean coast",
+        "The eruption of Popocatépetl"
+      ],
+      "explanation": "One of the largest eruptions of the last 10,000 years, it devastated everything within about 40 km of what is now a lake near San Salvador. The 431 date is the latest estimate (others proposed 539), and no Maya text mentions it.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-ilopango"
+    },
+    {
+      "id": "classic-maya-altar-q",
+      "prompt": "What does Copán's Altar Q (776) show on its four sides?",
+      "answer": "All sixteen kings of the dynasty",
+      "distractors": [
+        "Sixteen captives from Quirigua",
+        "The four directional rain gods",
+        "Sixteen patron gods of Copán"
+      ],
+      "explanation": "Each king sits on his own name glyph, four to a side. On the west side the founder Yaxk'uk'mo' faces the sixteenth king, Yaxpasaj Chanyopat, who set up the altar over the founder's shrine.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": true,
+      "feature": "p1-copan"
+    },
+    {
+      "id": "classic-maya-south-kalomte-first",
+      "prompt": "Which Copán king (628–695) first took the title 'South Kalomte'' and extended Copán's sway to Quirigua and El Salvador?",
+      "answer": "K'ahk'uti'witz' K'awil",
+      "distractors": [
+        "K'inich Yaxk'uk'mo'",
+        "Waxaklajun Ubahk'awil",
+        "Yaxpasaj Chanyopat"
+      ],
+      "explanation": "The twelfth king, known to older books as Smoke Imix, reigned 67 years and died at about ninety. Stuart sees him as the southern counterpart of his contemporary Pakal, the 'West Kalomte''.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-copan"
+    },
+    {
+      "id": "classic-maya-hieroglyphic-stairway",
+      "prompt": "What was the first purpose of Copán's Hieroglyphic Stairway, dedicated in 710?",
+      "answer": "A king list set over the old king's tomb",
+      "distractors": [
+        "A boast of Copán's great conquest of Quirigua",
+        "A calendar of the city's market days",
+        "A list of tribute owed by El Salvador"
+      ],
+      "explanation": "Waxaklajun Ubahk'awil built it over his father's tomb, the longest known Maya text. After the disaster of 738 it was rebuilt in 755 as a shrine to war and ancestry, with Teotihuacan imagery.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-copan"
+    },
+    {
+      "id": "classic-maya-copan-king-beheaded-738",
+      "prompt": "What happened to Copán's king Waxaklajun Ubahk'awil ('18 Rabbit') on 30 April 738?",
+      "answer": "His vassal at Quirigua beheaded him",
+      "distractors": [
+        "He fell in battle against a Kanul army",
+        "He drowned crossing the Motagua river",
+        "He abdicated after a crop failure"
+      ],
+      "explanation": "K'ahk'tiliw Chanyopat, whom Copán had installed at Quirigua in 724, captured and sacrificed him. Copán's scribes later wrote that the city was left with no territory, no pyramids, no altars.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": true,
+      "feature": "p1-copan-king-executed"
+    },
+    {
+      "id": "classic-maya-quirigua-kanul-ally",
+      "prompt": "What ties Quirigua's king K'ahk'tiliw Chanyopat to the Kanul–Mutul struggle, according to Stuart?",
+      "answer": "He performed a rite with the Kanul king in 736",
+      "distractors": [
+        "He was a Mutul prince sent south from Tikal",
+        "He had fought for Tikal against Calakmul in 695",
+        "He sent his captives as gifts to Palenque"
+      ],
+      "explanation": "Quirigua Stela I says that in 736, less than two years before his war on Copán, he dedicated a monument together with the Kanul king Wamaw K'awil. Stuart sees the revolt against Copán as part of the old Kanul–Mutul contest, reaching as far as the Motagua.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-quirigua"
+    },
+    {
+      "id": "classic-maya-el-palmar-embassy",
+      "prompt": "What does the hieroglyphic stairway found in 2009 at El Palmar, near Calakmul, record?",
+      "answer": "A lord's visit to the king of Copán in 726",
+      "distractors": [
+        "Calakmul's alliance with Tikal in 726",
+        "The capture of Copán's king in 738",
+        "Copán's founder passing through on his way west"
+      ],
+      "explanation": "Its lord Ajpach'wal, a lakam (perhaps an envoy), 'went up' to Copán, some 350 km away. The steps were dedicated under the Kanul king Tok' K'awil, a sign of Kanul's interest in the southeast before Quirigua's revolt.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-el-palmar-embassy"
+    },
+    {
+      "id": "classic-maya-quirigua-monuments",
+      "prompt": "What is Quirigua best known for, under its eighth-century king K'ahk'tiliw Chanyopat?",
+      "answer": "The tallest Maya stelae ever carved",
+      "distractors": [
+        "The longest Maya hieroglyphic text",
+        "Murals of a battle in the forest",
+        "A painted pyramid in its market"
+      ],
+      "explanation": "From 751 he raised giant stelae and carved boulders shaped as cosmic creatures. He took Copán's title 'South Kalomte'' and claimed to be fourteenth in its royal line.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-quirigua"
+    },
+    {
+      "id": "classic-maya-copan-stairway-two-scripts",
+      "prompt": "How was the inscription in the temple atop Copán's rebuilt Hieroglyphic Stairway (755–756) written?",
+      "answer": "In parallel Maya and 'Teotihuacan-style' glyphs",
+      "distractors": [
+        "Entirely in Nahuatl, the language of central Mexico",
+        "In Yucatec instead of Ch'olan",
+        "With royal portraits and no words at all"
+      ],
+      "explanation": "Both versions are in Maya, but one uses a foreign-looking 'font' that recalls the founder's Teotihuacan ties. The rebuilding by K'ahk'yipyaj Chank'awil marked Copán's recovery after 738.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-copan"
+    },
+    {
+      "id": "classic-maya-yaxpasaj-corulers",
+      "prompt": "What do inscribed incense-burner lids found in Copán town suggest about the rule of Yaxpasaj Chanyopat (from 763)?",
+      "answer": "Others were 'seated' with him, as co-rulers",
+      "distractors": [
+        "He ruled Copán as the vassal of the Kanul king",
+        "He ruled from Quirigua, not Copán",
+        "His mother was regent for years"
+      ],
+      "explanation": "Three other men were 'seated' on his inauguration day and another in 780, two of them with the title 'holy lord'. Stuart sees a council with Yaxpasaj first among equals; unusually, he never raised a stela.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-copan"
+    },
+    {
+      "id": "classic-maya-ukhanal",
+      "prompt": "What was Ukha'nal, 'Place of the Seven Waters', in Maya myth?",
+      "answer": "The waters of the Maize God's rebirth",
+      "distractors": [
+        "The lake of the underworld lords",
+        "The source of Palenque's streams",
+        "The chain of lakes at Coba"
+      ],
+      "explanation": "The Maize God, Jun Ixim, was reborn there; Copán's last temple bore its glyph. Later sources give the same name to the great cenote of Chichen Itza, a link between Classic myth and the pilgrimage centre.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-chichen-itza"
+    },
+    {
+      "id": "classic-maya-coba-sacbe",
+      "prompt": "Coba's longest causeway ran about 100 km west to which site?",
+      "answer": "Yaxuna",
+      "distractors": [
+        "Chichen Itza",
+        "Ek Balam",
+        "Izamal"
+      ],
+      "explanation": "More than seventy raised 'white roads' (sacbes) radiate from Coba, a sign of its reach across the northeast. Like the much older causeways of El Mirador, they bound distant centres to the city.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-coba-yaxuna-sacbe"
+    },
+    {
+      "id": "classic-maya-lady-chakchen",
+      "prompt": "Who was Lady Ch'akch'en, known from an inscription found at Coba in 2024?",
+      "answer": "Coba's first ruler to bear the title Kalomte'",
+      "distractors": [
+        "A Kanul princess who married into the Calakmul court",
+        "The founder of Ek Balam's dynasty",
+        "The regent for the boy Junpiktok'"
+      ],
+      "explanation": "The text, cut into bedrock at a sacred reservoir, marks her start in 569. A stairway at Yo'okop pairs her name with the Kanul king Sky Witness, so she was perhaps installed in Kanul's expansion; she is shown with an inkpot and brush.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-coba"
+    },
+    {
+      "id": "classic-maya-lord-of-tiho",
+      "prompt": "Around 790 a Dzibilchaltun ruler called himself 'Lord of Tiho''. What is Tiho' today?",
+      "answer": "Mérida",
+      "distractors": [
+        "Campeche",
+        "Valladolid",
+        "Progreso"
+      ],
+      "explanation": "Uk'uw Chanchahk, a Kalomte', ruled the city just north of modern Mérida, which still bears the Maya name Tiho'. It is one of the few ancient place names that survives.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-dzibilchaltun"
+    },
+    {
+      "id": "classic-maya-ek-balam-770",
+      "prompt": "Who arrived at Ek Balam on 8 April 770, shortly before Ukitkanlek was crowned there?",
+      "answer": "Chakjutuw Kanek', a 'North Kalomte''",
+      "distractors": [
+        "K'inich Junpiktok', a lord of Chichen",
+        "Papmalil, a 'West Kalomte''",
+        "Lady Ch'akch'en, queen of Coba"
+      ],
+      "explanation": "He outranked the new king, but his 'possum' emblem matches no known city. Ukitkanlek's Acropolis, with its almost intact stucco facade and rich tomb, is one of the best-preserved Maya buildings.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-ek-balam"
+    },
+    {
+      "id": "classic-maya-rio-bec-false-pyramids",
+      "prompt": "What were the 'false pyramids' of Río Bec-style buildings?",
+      "answer": "Towers with stairs no one could climb",
+      "distractors": [
+        "Earthen mounds faced to look like stone",
+        "Pyramids hidden inside later palaces",
+        "Shrines carved from the living rock"
+      ],
+      "explanation": "After 750, as Calakmul faded, nobles spread into small country seats north of it. Their low many-roomed buildings may have stored maize and cacao, and Stuart links their serpent imagery to the Kanul dynasty.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-rio-bec"
+    },
+    {
+      "id": "classic-maya-chenes-serpent-doorway",
+      "prompt": "How did one enter the main room of a Chenes-style building in Campeche?",
+      "answer": "Through the open jaws of a serpent",
+      "distractors": [
+        "Down a ladder through the roof",
+        "Through a vaulted tunnel in a hill",
+        "Up a stair hidden behind a stela"
+      ],
+      "explanation": "The serpent-mouth doorways spread with the Río Bec and Chenes styles into central Campeche, at sites such as Santa Rosa Xtampak, and fed into the Puuc style farther north.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-rio-bec"
+    },
+    {
+      "id": "classic-maya-puuc-boom-dates",
+      "prompt": "Within what span do the dated inscriptions of the Puuc hill cities, such as Uxmal, fall?",
+      "answer": "About 850–910",
+      "distractors": [
+        "About 550–610",
+        "About 700–760",
+        "About 1100–1160"
+      ],
+      "explanation": "Population in the Puuc surged after 800, perhaps with people from the failing south. These cities boomed while most southern kingdoms were being abandoned, yet still drew on Classic ideas of kingship.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": true,
+      "feature": "p1-uxmal"
+    },
+    {
+      "id": "classic-maya-kahkbablaj-chanchahk",
+      "prompt": "Which Uxmal king, named in texts of 905–907, still had himself portrayed as a Classic warrior-king?",
+      "answer": "K'ahk'bablaj Chanchahk",
+      "distractors": [
+        "K'ahk'upakal K'inich",
+        "Uk'uw Chanchahk",
+        "K'ahk'tiliw Chanchahk"
+      ],
+      "explanation": "His name invokes the storm god Chahk. The Nunnery Quadrangle, the ballcourt and the last phase of the House of the Governor belong to his time, and his stelae show him with a K'awil axe and captives.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-uxmal"
+    },
+    {
+      "id": "classic-maya-puuc-masks-water-serpent",
+      "prompt": "Stuart reads most long-nosed masks on Puuc buildings as which being, rather than the rain god Chahk?",
+      "answer": "The Water Serpent",
+      "distractors": [
+        "The Maize God",
+        "The Sun God K'inich",
+        "The Jaguar of the Underworld"
+      ],
+      "explanation": "He traces them back through the Chenes and Río Bec serpent masks to much older images of a waterlily-crowned serpent. In the riverless north, water may have been one of the bases of royal power; others see Chahk or mountains in the masks.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-uxmal"
+    },
+    {
+      "id": "classic-maya-feathered-serpent-uxmal",
+      "prompt": "The feathered serpents on Uxmal's Nunnery Quadrangle and ballcourt echo serpents first seen where?",
+      "answer": "On Teotihuacan's Feathered Serpent Pyramid",
+      "distractors": [
+        "On the painted walls of the San Bartolo pyramid",
+        "On Palenque's Temple of the Cross",
+        "On Copán's Hieroglyphic Stairway"
+      ],
+      "explanation": "The motif is ancestral to Quetzalcoatl in central Mexico and K'uk'ulkan at Chichen Itza. Stuart sees its use around 900 as the revival of an old watery symbol of rule.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-uxmal"
+    },
+    {
+      "id": "classic-maya-chichen-text-dates",
+      "prompt": "Chichen Itza's dated hieroglyphic texts fall, with one exception, within which span?",
+      "answer": "The later 800s",
+      "distractors": [
+        "The later 600s",
+        "The early 1000s",
+        "The later 1100s"
+      ],
+      "explanation": "Stuart puts them at about 860–890 here and 850–890 in ch. 12. They are on Puuc-style buildings such as Las Monjas (880) and the Casa Colorada. The famous 'Mexican' buildings near the cenote, such as the Castillo, seem to be only a little later.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-chichen-itza"
+    },
+    {
+      "id": "classic-maya-kahkupakal",
+      "prompt": "Who is the most prominent figure in Chichen Itza's ninth-century texts?",
+      "answer": "K'ahk'upakal K'inich",
+      "distractors": [
+        "Uk'uw Chanchahk",
+        "Chakjutuw Kanek'",
+        "Ukitkanlek"
+      ],
+      "explanation": "His name means 'Fire Is the Shield of the Sun God'. He and his associates, among them a lord of Ek Balam, dedicated shrines and conjured gods and ancestors with fire, alongside officials called Lords of Fire.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-chichen-itza"
+    },
+    {
+      "id": "classic-maya-cenote-jades",
+      "prompt": "Jades dredged from Chichen Itza's great cenote include pieces once owned by whom?",
+      "answer": "Kings of Piedras Negras and Palenque",
+      "distractors": [
+        "Moctezuma and other Mexica lords",
+        "Spanish friars of the 1500s",
+        "Teotihuacan's Spearthrower Owl"
+      ],
+      "explanation": "Many jades are Early and Late Classic, older than the buildings nearby, so the cenote drew pilgrims long before Chichen grew. One belonged to K'inich Kanbahlam of Palenque.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-chichen-itza"
+    },
+    {
+      "id": "classic-maya-chichen-itza-name",
+      "prompt": "What does the name Chichen Itza mean?",
+      "answer": "Edge of the Well of the Itzas",
+      "distractors": [
+        "City of the Feathered Serpent",
+        "Place of the Great Jaguar",
+        "Mountain of the Lords of Fire"
+      ],
+      "explanation": "The well is the great cenote. Stuart suspects the name was given in the Postclassic, when the Itza lineage claimed the cenote; in Classic myth the waters were Ukha'nal.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-chichen-itza"
+    },
+    {
+      "id": "classic-maya-collapse-vs-abandonment",
+      "prompt": "How does Stuart distinguish the 'collapse' of Classic cities from their 'abandonment'?",
+      "answer": "Courts fell fast; commoners left slowly",
+      "distractors": [
+        "Commoners fled first; the courts lingered on",
+        "Both happened in a single decade",
+        "Drought caused one, war the other"
+      ],
+      "explanation": "The royal courts of Copán, Tikal and most other centres broke up between about 800 and 850. Ordinary people often lived on among the ruins for generations, robbing temple stones for their houses.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true
+    },
+    {
+      "id": "classic-maya-no-disappearance",
+      "prompt": "Why does Stuart reject the idea that the Classic Maya 'disappeared'?",
+      "answer": "Millions still speak Mayan languages",
+      "distractors": [
+        "The cities were never really abandoned",
+        "Classic kings ruled on into the 1500s",
+        "Most Maya moved to central Mexico"
+      ],
+      "explanation": "Close to five million people speak Mayan languages today, and the Spaniards met dense Maya towns. What ended was the world of the royal courts; the myth grew from nineteenth-century romance about lost cities.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true
+    },
+    {
+      "id": "classic-maya-monte-alban-800",
+      "prompt": "Which other Mesoamerican capital collapsed around 800, alongside the Maya upheavals?",
+      "answer": "Monte Albán in Oaxaca",
+      "distractors": [
+        "Tula in Hidalgo",
+        "Tenochtitlan in the Basin of Mexico",
+        "Cholula in Puebla"
+      ],
+      "explanation": "Cacaxtla ended by 900 and Xochicalco was burned and abandoned around then. Stuart argues that any explanation of the Maya collapse must fit this wider, violent turn across Mesoamerica.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false
+    },
+    {
+      "id": "classic-maya-last-dates-cluster",
+      "prompt": "The last royal dates at Coba, Piedras Negras, Palenque, Copán, Yaxchilan and Quirigua fall between which years?",
+      "answer": "780 and 810",
+      "distractors": [
+        "680 and 710",
+        "880 and 910",
+        "580 and 610"
+      ],
+      "explanation": "Coba's last stela is of 780, Piedras Negras's 795, Palenque's 799, Copán's 805, Yaxchilan's 808 and Quirigua's 810. Tikal held out to 869. So tight a cluster points to a collapse of the whole system.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true
+    },
+    {
+      "id": "classic-maya-tonina-last-long-count",
+      "prompt": "Which Classic kingdom kept carving Long Count dates the longest, into the tenth century?",
+      "answer": "Tonina",
+      "distractors": [
+        "Tikal",
+        "Copán",
+        "Yaxchilan"
+      ],
+      "explanation": "Isolated in the Chiapas highlands, Tonina set up its last stela on the k'atun ending 10.4.0.0.0. Soon afterwards its sculptures were deliberately smashed, and the last portrait of a Classic king is broken in two.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-tonina"
+    },
+    {
+      "id": "classic-maya-aguateca-abandoned",
+      "prompt": "What did excavators find in Aguateca's burned elite houses?",
+      "answer": "Pots, jade and tools left where they lay",
+      "distractors": [
+        "Mass graves of the royal family",
+        "Hoards of cacao buried for later",
+        "Walls built across the old hieroglyphic stairways"
+      ],
+      "explanation": "When the fortress was overrun around 810, its people grabbed what they could and ran, and no one came back. Stuart links such scenes to the glyph ani, 'he ran', used for fleeing kings.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-aguateca"
+    },
+    {
+      "id": "classic-maya-cholan-collapse-zone",
+      "prompt": "Where, according to Stuart, did dynasties collapse earliest and most completely?",
+      "answer": "The Ch'olan-speaking southern lowlands",
+      "distractors": [
+        "The Yucatec-speaking north of the peninsula",
+        "The Guatemalan highlands",
+        "The Gulf coast of Veracruz"
+      ],
+      "explanation": "The zone from Tabasco through the Petén to Belize and Honduras matches the area of Ch'olan speech, the language of the script and of the old dynastic order. Outside it, the timing of change varied more.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-maya-lowlands"
+    },
+    {
+      "id": "classic-maya-bonampak-murals",
+      "prompt": "What do the Bonampak murals, painted for king Yajaw Chanmuwan, show besides court pageantry?",
+      "answer": "A chaotic forest battle and tortured captives",
+      "distractors": [
+        "The king's funeral and his journey to the underworld",
+        "A busy market and its traders",
+        "Bonampak's founding by Yaxchilan"
+      ],
+      "explanation": "Painted in three rooms around the end of the 700s (Stuart dates them both 790 and 801), they probably show war against Saktz'i', Bonampak's old overlord. Their violence is far more explicit than the usual images of kneeling captives.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true,
+      "feature": "p1-bonampak"
+    },
+    {
+      "id": "classic-maya-bonampak-patron",
+      "prompt": "Under whose patronage was Yajaw Chanmuwan crowned at Bonampak in 776?",
+      "answer": "Yaxchilan (Pa'chan)",
+      "distractors": [
+        "Saktz'i' (White Dog)",
+        "Piedras Negras (Yokib)",
+        "Palenque (Lakamha')"
+      ],
+      "explanation": "His father and grandfather had been allies of Saktz'i', Yaxchilan's rival to the north. He sealed his new loyalty by marrying a Yaxchilan woman in 789.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-bonampak"
+    },
+    {
+      "id": "classic-maya-yaxchilan-eleven-wars",
+      "prompt": "What does a stairway text of Yaxchilan's king Chelew Chank'inich list for the years 796–800?",
+      "answer": "Eleven wars and the nobles captured",
+      "distractors": [
+        "Gifts from eleven allied kings",
+        "Rituals for eleven ancestors",
+        "Tribute owed by eleven towns"
+      ],
+      "explanation": "Yaxchilan's late history is almost nothing but war. Stuart reads such lists as a world in which no peace was to be found.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-yaxchilan"
+    },
+    {
+      "id": "classic-maya-sajal-lords",
+      "prompt": "Who were the sajal (Saajal) lords of Yaxchilan and its neighbours?",
+      "answer": "War captains who ran satellite towns",
+      "distractors": [
+        "Scribes who carved royal inscriptions",
+        "Priests who kept the 260-day calendar",
+        "Foreign envoys from the Gulf coast"
+      ],
+      "explanation": "They led raids and presented captives to their kings. As they grew more powerful, with new court offices alongside them, they may have loosened the bonds that held kingdoms together.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-yaxchilan"
+    },
+    {
+      "id": "classic-maya-yaxchilan-808",
+      "prompt": "Yaxchilan's last known inscription, of 808, records the capture of which ruler?",
+      "answer": "K'inich Yatahk of Piedras Negras",
+      "distractors": [
+        "Yajaw Chanmuwan of Bonampak",
+        "K'inich K'uk'bahlam of Palenque",
+        "Kokaj K'awil of Naranjo"
+      ],
+      "explanation": "Kings were rarely captured; most prisoners were junior nobles. After this final blow to its old rival downstream, Yaxchilan itself falls silent.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-piedras-negras"
+    },
+    {
+      "id": "classic-maya-xubchahk-two-masters",
+      "prompt": "Why is Xubchahk, king of Ucanal, unusual among Maya captives?",
+      "answer": "He is shown as captive of two masters",
+      "distractors": [
+        "He escaped and returned to rule",
+        "He was later crowned at Caracol",
+        "He was freed in a peace treaty"
+      ],
+      "explanation": "Yaxha's king K'inich Lakamtun captured him in 796. When Naranjo routed Yaxha in 799 he ended up at Caracol, where an altar of 800 shows him bound.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-ucanal"
+    },
+    {
+      "id": "classic-maya-komkom-vase",
+      "prompt": "What story does the Komkom Vase, found at Baking Pot in Belize, tell?",
+      "answer": "A Yaxha king's flight between burning refuges",
+      "distractors": [
+        "The founding of Naranjo's dynasty",
+        "A merchant's journey to Teotihuacan",
+        "A long drought and the rain rites that ended it"
+      ],
+      "explanation": "Naranjo attacked Yaxha in 799 and hunted K'inich Lakamtun through the summer, burning one hiding place after another. Stuart sees such flight as a key part of the collapse.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-yaxha"
+    },
+    {
+      "id": "classic-maya-cancuen-massacre",
+      "prompt": "What did archaeologists find in a cistern beside the palace at Cancuen?",
+      "answer": "The bodies of at least 31 massacred nobles",
+      "distractors": [
+        "Thousands of jade offerings made to the rain god",
+        "The tomb of Yuknomch'en II",
+        "A cache of jade from the Motagua"
+      ],
+      "explanation": "Men, women and children, most killed by blows to the head, were thrown in around 800 and the palace was ritually closed. Founded as a Kanul trading outpost, Cancuen had been one of the strongest southern kingdoms in 790.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true,
+      "feature": "p1-cancuen"
+    },
+    {
+      "id": "classic-maya-katun-790-810",
+      "prompt": "Stuart sees which k'atun as the time when war overwhelmed the southern lowlands?",
+      "answer": "790–810 (9.18.0.0.0 to 9.19.0.0.0)",
+      "distractors": [
+        "692–711 (9.13.0.0.0 to 9.14.0.0.0)",
+        "731–751 (9.15.0.0.0 to 9.16.0.0.0)",
+        "830–849 (10.0.0.0.0 to 10.1.0.0.0)"
+      ],
+      "explanation": "Yaxchilan's eleven wars, the hunting of Yaxha's king, Xubchahk's captivity and the Cancuen massacre all fall within these twenty years, when pressures that had built for decades came to a head.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false
+    },
+    {
+      "id": "classic-maya-caracol-population",
+      "prompt": "How did Caracol's population change between about 550 and 700, according to Arlen and Diane Chase?",
+      "answer": "From about 30,000 to over 100,000",
+      "distractors": [
+        "From about 100,000 to 30,000",
+        "From about 5,000 to 20,000",
+        "From about 50,000 to 60,000"
+      ],
+      "explanation": "The growth followed Caracol's victories over Tikal's allies and Naranjo, but almost every lowland centre grew very fast after 700. A few centuries later the same land was nearly empty.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-caracol"
+    },
+    {
+      "id": "classic-maya-top-heavy-elite",
+      "prompt": "What does Stuart mean by calling late Classic Maya society 'top-heavy'?",
+      "answer": "Too many nobles claimed elite rank and goods",
+      "distractors": [
+        "Kings built temples too tall and costly to maintain",
+        "Taxes fell too heavily on farmers",
+        "Cities were overbuilt on steep hills"
+      ],
+      "explanation": "New court offices such as sajal, ajk'uhun and ti'sakhun multiplied the nobility until elite status lost its meaning. Too many royals undercut the idea that a single sacred ruler kept the cosmos going.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true
+    },
+    {
+      "id": "classic-maya-war-motives-unmentioned",
+      "prompt": "Which motive for war do Classic Maya inscriptions never mention?",
+      "answer": "Seizing land or crops",
+      "distractors": [
+        "Taking captives",
+        "Capturing enemy gods' images",
+        "Seizing courtly treasure"
+      ],
+      "explanation": "Texts speak of captures, burnings and flight, and of seizing a king's ikatz, his bundled jade and treasure. Whether hunger for land or food lay behind the wars, they never say.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false
+    },
+    {
+      "id": "classic-maya-tikal-reservoirs",
+      "prompt": "What fouled Tikal's central reservoirs by the ninth century?",
+      "answer": "Mercury from cinnabar paint, and algae",
+      "distractors": [
+        "Salt water seeping in underground from the coast",
+        "Ash from a volcanic eruption",
+        "Lime washed off new plaster floors"
+      ],
+      "explanation": "Rain washed cinnabar from painted buildings into the pools, and food waste fed toxic cyanobacteria. The royal household depended on this water; commoners nearby could more easily move away.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-comalcalco-drought",
+      "prompt": "What is unique about the inscribed stingray spine from Comalcalco dated 783?",
+      "answer": "It plainly records drought and famine",
+      "distractors": [
+        "It records a total eclipse of the sun",
+        "It names the last king of Palenque",
+        "It is the oldest text on Maya bone"
+      ],
+      "explanation": "Buried with the priest Ajpakaltahn, whose rituals invoked the rain god Chahk, it is the only Classic text to speak so directly of hardship. A branch of Palenque's dynasty seems to have moved to Comalcalco after the 780s.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true,
+      "feature": "p1-comalcalco"
+    },
+    {
+      "id": "classic-maya-drought-not-alone",
+      "prompt": "Why does Stuart doubt that drought alone caused the Classic collapse?",
+      "answer": "The intense wars began before the droughts",
+      "distractors": [
+        "No ancient drought has been detected",
+        "The droughts struck only the far north of Yucatán",
+        "Granaries held food for many years"
+      ],
+      "explanation": "Long droughts hit parts of the lowlands between 800 and 1000, after the wars of the late 700s were already raging. Stuart prefers a mix: war, population growth, climate and the failure of kingship's ideology.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true
+    },
+    {
+      "id": "classic-maya-kuhulajaw-survives",
+      "prompt": "Where does Stuart find the Classic royal title k'uhul ajaw surviving into the twentieth century?",
+      "answer": "Among Tzotzil officials in Chiapas",
+      "distractors": [
+        "Among K'iche' kings of the highlands",
+        "In Lacandon prayers in the forest",
+        "Among Yucatec priests at Mérida"
+      ],
+      "explanation": "In the Tzotzil town of Chenalhó, religious officials were called ch'ul ojow, the same title in a later pronunciation. Stuart doubts that Maya rule simply turned secular after 900; the texts that named holy lords stopped being made.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false
+    },
+    {
+      "id": "classic-maya-baktun-bracket",
+      "prompt": "Which calendar span does Stuart note neatly brackets the history of the Classic dynasties?",
+      "answer": "The bak'tun from 435 to 830",
+      "distractors": [
+        "The bak'tun from 41 to 435",
+        "The k'atun from 790 to 810",
+        "The 52-year round of 778–830"
+      ],
+      "explanation": "Copán's founder celebrated the bak'tun ending of 435, and its sixteenth king's last date was 810, twenty years before the next. Stuart suspects Maya elites expected an era to end, much as the later Chilam Balam books cycle through k'atuns.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false
+    },
+    {
+      "id": "classic-maya-court-mobility",
+      "prompt": "Which old Maya habit does Stuart think turned destructive at the end of the Classic period?",
+      "answer": "Moving a court to a new seat",
+      "distractors": [
+        "Building new temples over old ones",
+        "Dating monuments in the Long Count",
+        "Burning forest to plant maize"
+      ],
+      "explanation": "Maya courts and villages had long moved every few generations, as Kanul and Dos Pilas did. Amid constant war, moving became frantic flight, the 'flee factor' that Stuart places at the heart of the collapse.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false
+    },
+    {
+      "id": "classic-maya-papmalil",
+      "prompt": "Who was Papmalil, who ruled from Ucanal around 820?",
+      "answer": "A foreign-named overlord of old kingdoms",
+      "distractors": [
+        "The last Mutul king, ruling in exile",
+        "A Kanul prince who refounded the court at Calakmul",
+        "A Copán noble who seized Quirigua"
+      ],
+      "explanation": "His odd name may be non-Maya or Chontal, from Tabasco. Calling himself West and North Kalomte', he held sway over Tikal, Naranjo and Caracol, and in 859 oversaw a Mutul king's ceremony at Ixlu.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true,
+      "feature": "p1-ucanal"
+    },
+    {
+      "id": "classic-maya-olom-uaxactun-830",
+      "prompt": "Where did the outsider Olom, a 'West Kalomte'', preside over the bak'tun ending of 830?",
+      "answer": "Uaxactun",
+      "distractors": [
+        "Tikal",
+        "Ceibal",
+        "Copán"
+      ],
+      "explanation": "He is named again at Nakum in 840, whose huge palace may have been his base. Like Papmalil, he seems to have been an outsider from the western edge of the Maya world.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-nakum"
+    },
+    {
+      "id": "classic-maya-ceibal-849-kings",
+      "prompt": "Ceibal's stelae of 849 name visiting kings of which three northern dynasties?",
+      "answer": "Kanul, Mutul and Ik'a'",
+      "distractors": [
+        "Bakel, Pa'chan and Yokib",
+        "Kanul, Sa'al and Pa'chan",
+        "Mutul, Bakel and Sa'al"
+      ],
+      "explanation": "Lords from Lakamtun in the west and an unknown place to the south also took part. Stuart sees the gathering as a last effort to restart the old order, under western overlords.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-ceibal"
+    },
+    {
+      "id": "classic-maya-tikal-810-stela-smashed",
+      "prompt": "What happened to the stela set up before Tikal's Temple III in 810?",
+      "answer": "It was deliberately smashed within years",
+      "distractors": [
+        "It was carried off as a trophy to Calakmul",
+        "It was buried intact in the temple",
+        "It was recarved for a later king"
+      ],
+      "explanation": "Simon Martin sees a violent overthrow of Tikal soon after 810, perhaps linked to the newcomers at Ucanal and Nakum. Late Mutul lords moved to lakeside sites such as Ixlu and Sacpeten; Tikal's last date is 869.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-tikal"
+    },
+    {
+      "id": "classic-maya-terminal-classic-newcomers",
+      "prompt": "Where did the foreign newcomers of the Terminal Classic (after about 830) most likely come from?",
+      "answer": "The Gulf coast (Tabasco, Veracruz)",
+      "distractors": [
+        "Teotihuacan, in the Basin of Mexico",
+        "The highlands of central Guatemala",
+        "The Zapotec valleys of Oaxaca"
+      ],
+      "explanation": "Their pottery appears at Ceibal, Nakum, Ucanal and near Tikal. Teotihuacan had long since fallen, so the 'western' lords of this era came from the Maya borderlands, not central Mexico.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": true
+    },
+    {
+      "id": "classic-maya-where-dzibanche",
+      "kind": "where",
+      "prompt": "Where was the Classic Maya city of Dzibanche?",
+      "answer": "Dzibanche, in southern Quintana Roo, west of Chetumal",
+      "explanation": "The huge site lies in a once densely settled, terraced region near the Caribbean side of the peninsula, northeast of Calakmul.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-dzibanche",
+      "tolerance_km": 50
+    },
+    {
+      "id": "classic-maya-where-calakmul",
+      "kind": "where",
+      "prompt": "Where was the Classic Maya city of Calakmul?",
+      "answer": "Calakmul, in southern Campeche near the Guatemalan border",
+      "explanation": "From here the Kanul kings were closer to the central Petén and to their rival Tikal, about 100 km to the south.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": true,
+      "feature": "p1-calakmul",
+      "tolerance_km": 30
+    },
+    {
+      "id": "classic-maya-where-caracol",
+      "kind": "where",
+      "prompt": "Where was the Classic Maya city of Caracol?",
+      "answer": "Caracol, in the Maya Mountains of western Belize",
+      "explanation": "Caracol (Uxwitza') lay southeast of Tikal and about 40 km south of Naranjo, its rival among Kanul's eastern allies.",
+      "book": "stuart",
+      "chapter": 6,
+      "core": false,
+      "feature": "p1-caracol",
+      "tolerance_km": 35
+    },
+    {
+      "id": "classic-maya-where-palenque",
+      "kind": "where",
+      "prompt": "Where was the Classic Maya city of Palenque?",
+      "answer": "Palenque, in northern Chiapas, above the Tabasco plain",
+      "explanation": "Its terraces sit against the first ridge of the Chiapas hills, looking north over the plains that linked the Maya to the rest of Mesoamerica.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": true,
+      "feature": "p1-palenque",
+      "tolerance_km": 30
+    },
+    {
+      "id": "classic-maya-where-yaxchilan",
+      "kind": "where",
+      "prompt": "Where was the Classic Maya city of Yaxchilan?",
+      "answer": "Yaxchilan, in a loop of the Usumacinta on the Mexico–Guatemala border",
+      "explanation": "Its rival Piedras Negras lay downstream to the north, and Bonampak a short way to the southwest.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-yaxchilan",
+      "tolerance_km": 20
+    },
+    {
+      "id": "classic-maya-where-tonina",
+      "kind": "where",
+      "prompt": "Where was the Classic Maya city of Tonina?",
+      "answer": "Tonina, in the Ocosingo valley of the Chiapas highlands",
+      "explanation": "Tonina lay about 65 km south of Palenque, high in the mountains, which may have shielded it from the turmoil of the lowlands.",
+      "book": "stuart",
+      "chapter": 8,
+      "core": false,
+      "feature": "p1-tonina",
+      "tolerance_km": 30
+    },
+    {
+      "id": "classic-maya-where-quirigua",
+      "kind": "where",
+      "prompt": "Where was the Classic Maya city of Quirigua?",
+      "answer": "Quirigua, in the lower Motagua valley of eastern Guatemala",
+      "explanation": "Quirigua lay about 50 km north of Copán, on the great river route between the highlands and the Caribbean.",
+      "book": "stuart",
+      "chapter": 9,
+      "core": false,
+      "feature": "p1-quirigua",
+      "tolerance_km": 25
+    },
+    {
+      "id": "classic-maya-where-coba",
+      "kind": "where",
+      "prompt": "Where was the Classic Maya city of Coba?",
+      "answer": "Coba, in the northeast of the peninsula (Quintana Roo), among lakes",
+      "explanation": "The city spread around a chain of five lakes inland from the Caribbean coast, with causeways reaching far across the plain.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-coba",
+      "tolerance_km": 30
+    },
+    {
+      "id": "classic-maya-where-uxmal",
+      "kind": "where",
+      "prompt": "Where was the Puuc city of Uxmal?",
+      "answer": "Uxmal, in the Puuc hills of western Yucatán, south of Mérida",
+      "explanation": "The low Puuc hills run across western Yucatán and northern Campeche, where fertile soils supported a population boom after 800.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-uxmal",
+      "tolerance_km": 40
+    },
+    {
+      "id": "classic-maya-where-ek-balam",
+      "kind": "where",
+      "prompt": "Where was the Maya city of Ek Balam?",
+      "answer": "Ek Balam, in eastern Yucatán state, north of Valladolid",
+      "explanation": "It lay about 45 km east of Chichen Itza, which rose as Ek Balam faded.",
+      "book": "stuart",
+      "chapter": 10,
+      "core": false,
+      "feature": "p1-ek-balam",
+      "tolerance_km": 40
+    },
+    {
+      "id": "classic-maya-where-cancuen",
+      "kind": "where",
+      "prompt": "Where was the Classic Maya city of Cancuen?",
+      "answer": "Cancuen, on the upper Río Pasión in southern Petén",
+      "explanation": "It stood where the river becomes navigable, at the foot of the highlands, ideal for trading jade and other highland goods north into the lowlands.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-cancuen",
+      "tolerance_km": 30
+    },
+    {
+      "id": "classic-maya-where-comalcalco",
+      "kind": "where",
+      "prompt": "Where was the Maya city of Comalcalco, built of fired brick?",
+      "answer": "Comalcalco, on the Tabasco plain near the Gulf coast",
+      "explanation": "The westernmost Maya city lies northwest of Villahermosa, where there was no building stone, so its builders fired bricks.",
+      "book": "stuart",
+      "chapter": 11,
+      "core": false,
+      "feature": "p1-comalcalco"
+    }
+  ]
+}

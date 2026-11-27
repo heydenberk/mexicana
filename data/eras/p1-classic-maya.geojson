@@ -1,0 +1,1503 @@
+{
+  "type": "FeatureCollection",
+  "name": "The Maya kingdoms (-1000–900)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-maya-lowlands",
+        "title": "The Maya lowlands",
+        "label": "Maya lowlands",
+        "start": "-1000",
+        "end": "900",
+        "type": "boundary",
+        "description": "The limestone lowlands of the Yucatán Peninsula and its base, from the Gulf coast of Tabasco to Belize and the foot of the Chiapas and Guatemalan highlands, were the heartland of the kingdoms of this era. The south is a country of rivers, lakes and seasonal swamps (bajos) under tropical forest; the drier north has no rivers, and its people drew water from cenotes. Copán and Quirigua, founded as outposts of lowland dynastic culture, lie on the southeastern edge.",
+        "confidence": "schematic",
+        "note": "A schematic outline of the lowlands as Stuart uses the term (chs. 3, 10, 11), extended up the Motagua valley to take in Copán and Quirigua. The inland edge roughly follows the foot of the highlands; the lowlands shaded into the highlands with no border. Coasts are clipped to the modern shoreline.",
+        "clip": "land",
+        "style": {
+          "color": "#6f8f5a"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 3, 10, 11."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-93.75,18.75],[-93.1,17.6],[-92.6,17.15],[-92.25,16.75],[-91.75,16.45],[-91.0,16.0],[-90.3,15.7],[-89.75,15.45],[-89.4,15.0],[-89.25,14.7],[-88.95,14.65],[-88.75,15.0],[-88.3,15.6],[-87.6,15.95],[-86.6,16.3],[-86.6,21.8],[-90.6,21.8],[-91.3,19.3],[-92.5,18.9],[-93.75,18.75]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-kanul-hegemony",
+        "title": "Kanul (Snake) hegemony under Yuknomch'en II, c. 636–695",
+        "label": "Kanul hegemony",
+        "start": "636",
+        "end": "695",
+        "type": "boundary",
+        "description": "From Calakmul, Yuknomch'en II and his son Yuknom Yich'ahkk'ahk' hemmed in their Mutul (Tikal) rivals with a ring of client courts, bound to them by royal installations, marriages to Kanul princesses and war. Stuart counts Naranjo, Dos Pilas, La Corona, Hixwitz (Zapote Bobal), El Perú-Waka' and Cancuen among Yuknomch'en's vassals, and Caracol was a long-standing ally. It was a network of allied and subject kingdoms rather than a territory, and it began to come apart after Tikal defeated Yich'ahkk'ahk' in 695.",
+        "confidence": "schematic",
+        "note": "Schematic: the outline simply encloses the two Kanul seats (Dzibanche and Calakmul) and the client courts Stuart names (chs. 6–7), and cuts out Tikal's own kingdom. Courts lying between them were not necessarily subject to Kanul, and loyalties shifted (Naranjo was attacked by Kanul in 631 and brought back into its fold in 682). Yaxchilan, whose king Shield Jaguar married a Kanul princess, and Tonina, a Kanul ally in the early 700s, are left outside. Coasts are clipped.",
+        "clip": "land",
+        "exclude": [
+          "p1-mutul-realm"
+        ],
+        "style": {
+          "color": "#8a4f7d"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 6, 7."
+          },
+          {
+            "citation": "Simon Martin, Ancient Maya Politics: A Political Anthropology of the Classic Period 150–900 CE (Cambridge University Press, 2020), for the Kanul hegemony and the Terminal Classic newcomers."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-88.45,18.95],[-88.25,18.55],[-88.55,17.95],[-88.85,17.4],[-88.9,16.9],[-88.95,16.55],[-89.4,16.3],[-89.85,15.9],[-90.25,15.9],[-90.5,16.35],[-90.6,16.9],[-90.65,17.3],[-90.6,17.7],[-90.1,18.25],[-89.75,18.45],[-89.2,18.85],[-88.45,18.95]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-mutul-realm",
+        "title": "Mutul (Tikal) kingdom",
+        "label": "Mutul (Tikal)",
+        "start": "100",
+        "end": "869",
+        "type": "boundary",
+        "description": "The home territory of the Mutul dynasty, whose founder Yax Ehbxok probably lived in the first or second century CE. Tikal and its neighbours were ringed in the troubled sixth century by ditches and earthen ramparts. Mutul's fortunes swung from Teotihuacan's takeover in 378 through defeat by Kanul in 562 and the wanderings of rival Mutul princes to a great eighth-century revival, before the last Tikal monument in 869.",
+        "confidence": "schematic",
+        "note": "Schematic: a circle of about 20 km around Tikal, taking in nearby Uaxactun, which Tikal defeated before 376 and which lay in its orbit for much of the Classic period. Drawn mainly so that Tikal is cut out of the Kanul hegemony; Mutul's power at its height reached much farther, through allies rather than territory.",
+        "style": {
+          "color": "#3d6f8f"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 4, 6, 7, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-89.83,17.24],[-89.77,17.38],[-89.62,17.45],[-89.47,17.38],[-89.41,17.24],[-89.47,17.1],[-89.62,17.03],[-89.77,17.1],[-89.83,17.24]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-aguada-fenix",
+        "title": "Aguada Fénix",
+        "start": "-1000",
+        "end": "-800",
+        "type": "city",
+        "description": "Found by lidar and announced in 2020, this earthen platform in eastern Tabasco is about 1.4 km long and 400 m wide, with an E Group at its centre and causeways and canals reaching out from it. Built around 1000–800 BCE, it is the largest known monument of the Maya area, and for Stuart it shows that vast communal works could come at the very start of social complexity rather than as its product. Like its neighbours it was abandoned within two or three centuries.",
+        "confidence": "precise",
+        "note": "Stuart (ch. 3) gives a volume of 2.8 million m³ and calls it the largest construction in all of Mesoamerica; Inomata et al. (2020) estimate 3.2–4.3 million m³ and call it the largest in the Maya area. His timeline dates the platform itself to 900–800 BCE.",
+        "modern_place": "Aguada Fénix, Tabasco",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 3."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          },
+          {
+            "citation": "Takeshi Inomata et al., \"Monumental architecture at Aguada Fénix and the rise of Maya civilization,\" Nature 582 (2020): 530–533."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-91.1486,17.8009]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-ceibal",
+        "title": "Ceibal",
+        "start": "-950",
+        "end": "849",
+        "type": "city",
+        "description": "On the Río Pasión, Ceibal has one of the oldest monumental buildings in the Maya lowlands, a small earthen E Group of about 950–900 BCE buried under the later plaza. Almost two thousand years later it staged the last revival of Classic kingship: Wat'ulk'atel, a newcomer installed under the authority of Ucanal, arrived on 12 March 829, a year before the bak'tun ending, and in 849 set up stelae around a four-sided pyramid. Their texts name kings of Kanul, Mutul and Ik'a' as taking part in his period-ending rites.",
+        "confidence": "precise",
+        "note": "Stuart (ch. 11) also lists a lord of Lakamtun and an unidentified southern king among the participants. The Ik'a' kingdom is usually placed at Motul de San José, on the north side of Lake Petén Itzá; Stuart (ch. 4) links it to Tayasal.",
+        "modern_place": "Seibal, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 3, 11."
+          },
+          {
+            "citation": "Simon Martin, Ancient Maya Politics: A Political Anthropology of the Classic Period 150–900 CE (Cambridge University Press, 2020), for the Kanul hegemony and the Terminal Classic newcomers."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-90.0627,16.5108]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-nixtun-chich",
+        "title": "Nixtun Ch'ich': a planned town (c. 800 BCE)",
+        "label": "Nixtun Ch'ich'",
+        "start": "-800",
+        "end": "-100",
+        "type": "city",
+        "description": "Around 800 BCE a village on the western shore of Lake Petén Itzá was rebuilt as a planned ceremonial town laid out on a grid, a plan unique in the Maya world, with three E Groups and a ball court strung along one east–west axis. It lasted into the Late Preclassic before being abandoned. Stuart wonders whether it was the ancestral seat of the later lake kingdoms, the Classic court of Ik'a' and the Postclassic Itza.",
+        "confidence": "approximate",
+        "note": "Placed on the Candelaria peninsula at the western end of the lake, a short way by boat from Tayasal (Flores); OpenStreetMap does not list the site, so the point is approximate. The span starts at the town's replanning; its end is approximate, since Stuart says only that it lasted well into the Late Preclassic (about 400 BCE–100 CE) before it was abandoned, and its ruins were revered again in the Late Postclassic.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 3."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.95,16.94]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-nakbe",
+        "title": "Nakbe",
+        "start": "-700",
+        "end": "150",
+        "type": "city",
+        "description": "One of the oldest large centres of the Mirador basin in northern Petén, where masonry platforms up to 18 m high rose after about 700 BCE, faced with thick lime plaster. Around 300–200 BCE its neighbour El Mirador, 13 km away and joined to it by a causeway, overtook it, and building at both stopped around 100–200 CE. In the eighth century CE a lord named Yopat Bahlam lived among its ancient ruins with the title 'holy man of Chatahn', perhaps the name of the old Mirador polity.",
+        "confidence": "precise",
+        "note": "The span runs from Nakbe's first monumental building to the Preclassic collapse; it was reoccupied in the Late Classic, after 600. The reading 'Chatahn' is provisional (Stuart, ch. 3).",
+        "modern_place": "Nakbe, San José, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 3."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.8421,17.6811]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-el-mirador",
+        "title": "El Mirador",
+        "start": "-300",
+        "end": "150",
+        "type": "city",
+        "description": "The greatest of the Late Preclassic cities and perhaps the largest in Mesoamerica in its day. Its La Danta complex rises more than 70 m, triadic temples and huge stucco masks proclaim an early ideology of rule, and causeways tied it to Nakbe, Tintal and other centres across some 2,000 km² of northern Petén. Building stopped around 100–200 CE as the surrounding wetlands dried into bajos, a collapse centuries before the famous one; no legible royal texts survive, so who ruled it is unknown.",
+        "confidence": "precise",
+        "note": "Placed at the centre of the site, between the El Tigre (west) and La Danta (east) complexes. OpenStreetMap lists only modern places of the same name, so there is no modern_place.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 3, 11."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.9206,17.755]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-mirador-causeways",
+        "title": "Causeways of the Mirador basin",
+        "label": "Mirador causeways",
+        "start": "-300",
+        "end": "150",
+        "type": "route",
+        "directional": false,
+        "description": "Seven or more raised causeways radiated from El Mirador across the seasonal swamps to outlying centres. The longest ran south to Tintal and on to the newly found site of Balamnal, and another reached Nakbe. Building them took coordinated labour on a scale that implies a strong central authority, whether or not it was a kingship.",
+        "confidence": "schematic",
+        "note": "Only the causeways to Nakbe and Tintal are drawn, as straight lines between the sites; the others on Stuart's Map 2, including the extension to Balamnal, are omitted. Stuart gives 15 km for the road to Tintal; the two sites are about 20 km apart.",
+        "style": {
+          "color": "#6b5a45"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 3."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiLineString","coordinates":[[[-89.9206,17.755],[-89.8421,17.6811]],[[-89.9206,17.755],[-89.9958,17.5744]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-san-bartolo",
+        "title": "San Bartolo murals",
+        "label": "San Bartolo",
+        "start": "-300",
+        "end": "1",
+        "type": "city",
+        "description": "Tunnelling into a pyramid at this small site in northeastern Petén in 2001 found a chamber painted between about 100 BCE and the turn of the era with Maya creation myths: the Maize God, the Principal Bird Deity alighting on trees at the four directions, and a ruler crowned on a scaffold. Painted labels, and a text of about 300 BCE found in the same pyramid, are among the oldest Maya writing known and already include the title ajaw, 'lord'. The murals show that the imagery of Classic kingship was in place centuries before the first dated monuments.",
+        "confidence": "approximate",
+        "note": "Coordinates from published site listings (Wikipedia); OpenStreetMap does not list the site.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 2, 3."
+          },
+          {
+            "citation": "William A. Saturno, David Stuart and Boris Beltrán, \"Early Maya Writing at San Bartolo, Guatemala,\" Science 311 (2006): 1281–1283."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.4089,17.5517]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-izamal",
+        "title": "Izamal",
+        "start": "-200",
+        "end": "600",
+        "type": "city",
+        "description": "With Ake and Dzilam, Izamal was one of the great centres of northern Yucatán from about 200 BCE, its megalithic platforms rivalling El Mirador's in scale. It remained a pilgrimage centre of the creator god Itzamna up to the Spanish conquest, and the Franciscans built their great convent on top of its Preclassic platform, turning it into a shrine of the Virgin.",
+        "confidence": "precise",
+        "note": "Marked at the Kinich Kak Moo pyramid. The span covers the Late Preclassic and Early Classic heyday that Stuart describes (ch. 3).",
+        "modern_place": "Zona Arqueológica de Izamal",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 3."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.0177,20.9292]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-chiapa-de-corzo",
+        "title": "Chiapa de Corzo: an early Long Count date",
+        "label": "Chiapa de Corzo",
+        "date": "-36",
+        "type": "city",
+        "description": "A fragment of a stela at this centre on the Grijalva River in central Chiapas bears the oldest surviving Long Count date written at the time it records, 7.16.3.2.13, in December 36 BCE. The town lay west of the Maya area proper and its people probably spoke a Mixe-Zoquean language, a reminder that the calendar and writing were shared across southern Mesoamerica.",
+        "confidence": "precise",
+        "note": "Stuart mentions the date only in his timeline (Appendix B). The bak'tun digit is restored, so the reading is widely accepted rather than certain. By the Martin–Skidmore correlation the date falls on 11 December 36 BCE.",
+        "modern_place": "Zona Arqueológica de Chiapa de Corzo",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-93.0039,16.7028]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-izapa",
+        "title": "Izapa",
+        "start": "-200",
+        "end": "100",
+        "type": "city",
+        "description": "On the Pacific piedmont of southern Chiapas, Izapa carved dozens of narrative stelae between about 200 BCE and 100 CE. Stuart sees their imagery as essentially lowland Maya in origin, adopted by a linguistically mixed region; Takalik Abaj and Kaminaljuyu did the same.",
+        "confidence": "precise",
+        "note": "Many scholars instead treat the Izapan style as a distinct tradition that influenced the lowlands; Stuart (ch. 3) argues the influence ran mainly the other way.",
+        "modern_place": "Izapa",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 3."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-92.1803,14.9269]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-kaminaljuyu",
+        "title": "Kaminaljuyu",
+        "start": "-200",
+        "end": "550",
+        "type": "city",
+        "description": "The great highland centre in what is now Guatemala City. In the Late Preclassic its sculpture drew on lowland Maya imagery; in the Early Classic it was Teotihuacan's focal point in the south, where local elites copied Teotihuacan's buildings and pottery, perhaps around a trading enclave or garrison interested in cacao.",
+        "confidence": "precise",
+        "note": "Most of the site has been destroyed by the growth of Guatemala City; the point marks the archaeological park.",
+        "modern_place": "Kaminal Juyú",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 3, 5."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-90.547,14.629]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-teotihuacan",
+        "title": "Teotihuacan",
+        "start": "100",
+        "end": "650",
+        "type": "city",
+        "description": "The vast grid-planned city of the Basin of Mexico, home to perhaps 100,000 people at its height around 400–500 CE, with Maya residents and Maya painters among them. Stuart argues it had kings, and that the ruler Maya texts call Spearthrower Owl (crowned 374, died 439) directed the takeover of Tikal in 378 and invested other Maya lords, among them Copán's founder in 426. The city was burned and largely abandoned between about 550 and 650, yet Maya kings invoked its warrior symbols for centuries afterward.",
+        "confidence": "precise",
+        "note": "Marked on the Avenue of the Dead beside the Pyramid of the Sun. The existence of a single paramount ruler at Teotihuacan is debated; Cowgill (2015) and others favour more collective forms of government at various periods. Dates for the city's fall vary between about 550 and 650.",
+        "modern_place": "Zona Arqueológica de Teotihuacán",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 4, 5, 9."
+          },
+          {
+            "citation": "George L. Cowgill, Ancient Teotihuacan: Early Urbanism in Central Mexico (Cambridge University Press, 2015)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.8438,19.6925]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-entrada",
+        "title": "The Entrada: Sihyaj K'ahk' reaches Tikal (378)",
+        "label": "Entrada 378",
+        "start": "378-01-08",
+        "end": "378-01-16",
+        "type": "route",
+        "description": "Sihyaj K'ahk' ('Fire Is Born'), the agent of Teotihuacan's ruler Spearthrower Owl, came from the west, reached El Perú-Waka' on 8 January 378 and Tikal eight days later. That same day the Mutul king Chaktokich'ahk died, and in 379 Spearthrower Owl's young son Yaxnunayin was made king with Sihyaj K'ahk' as the power behind the throne. Remembered as the 'arrival', the takeover reshaped politics across the central lowlands and was commemorated for centuries.",
+        "confidence": "schematic",
+        "note": "Only the last two stops are dated (El Perú Stela 15 and Tikal Stela 31). The line west of Waka' is a sketch: Stuart (ch. 8) notes a hint in Pakal's palace that Palenque was a stopover, and the line passes along the Gulf lowlands from the Basin of Mexico, but the actual route is unknown. Uaxactun, Tikal's rival, sided with the newcomers.",
+        "style": {
+          "color": "#b5523b"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 5, 8."
+          },
+          {
+            "citation": "David Stuart, \"'The Arrival of Strangers': Teotihuacan and Tollan in Classic Maya History,\" in Mesoamerica's Classic Heritage: From Teotihuacan to the Aztecs, ed. Davíd Carrasco, Lindsay Jones and Scott Sessions (University Press of Colorado, 2000)."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"LineString","coordinates":[[-98.8438,19.6925],[-97.6,19.0],[-96.3,18.45],[-94.8,18.05],[-93.4,17.75],[-92.0464,17.4839],[-91.3,17.55],[-90.3806,17.2783],[-89.6237,17.2222]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-uaxactun",
+        "title": "Uaxactun",
+        "start": "-600",
+        "end": "889",
+        "type": "city",
+        "description": "Tikal's neighbour 23 km to the north, with the E Group that gave this kind of solar complex its name and some of the earliest dated stelae. Sometime between 357 and 376 Tikal's king Chaktokich'ahk captured Uaxactun's ruler, the earliest war known in Maya history; Uaxactun then welcomed Sihyaj K'ahk' in 378, and its later ruler called himself his vassal. In 830 the outsider Olom presided at the bak'tun ending here.",
+        "confidence": "precise",
+        "note": "The war is inferred from the same captive's name on Tikal Stela 39 and a Uaxactun monument (Stuart, ch. 5, after Beliaev and Safronov). The E Group's penultimate phase dates to about 150 CE.",
+        "modern_place": "Uaxactún, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 4, 5, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.6346,17.3922]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-tikal",
+        "title": "Tikal (Mutul)",
+        "label": "Tikal",
+        "start": "100",
+        "end": "869",
+        "type": "city",
+        "description": "Seat of the Mutul dynasty, founded by Yax Ehbxok around the first or second century CE, and home of the earliest dated stela in the Maya lowlands (292). Taken over by Teotihuacan's envoy in 378 and defeated by Kanul in 562, it revived under Jasaw Chank'awil, who beat Kanul in 695 and was buried in Temple I, and his son Yik'in Chank'awil, who built the towering Temple IV in 746. Its last dated monument is of 869; by then its reservoirs were badly polluted and its people were leaving.",
+        "confidence": "precise",
+        "note": "Marked at the Great Plaza between Temples I and II. Stuart (ch. 5) also discusses a Teotihuacan-style enclave south of the Mundo Perdido, buried soon after 439.",
+        "modern_place": "Tikal, Flores, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 4, 5, 6, 7, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.6237,17.2222]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-el-peru-waka",
+        "title": "El Perú-Waka'",
+        "label": "Waka'",
+        "start": "378",
+        "end": "743",
+        "type": "city",
+        "description": "The kingdom west of Tikal where Sihyaj K'ahk' stopped on 8 January 378, eight days before taking Tikal; its next king was probably his ally. In 556 the Kanul king K'ahk'uti'ch'ich' installed a ruler here, and around 675 Lady K'abel, probably Yuknomch'en's daughter, married its king K'inich Bahlam and dominated its monuments. In 743 Tikal's Yik'in Chank'awil captured the image of its patron god.",
+        "confidence": "precise",
+        "note": "Coordinates from published site listings. Stuart (ch. 7) explains that the 743 attack fell on Yaxha, which by then was governed from Waka' as an eastern seat of its dynasty; the image taken was that of Waka's own patron deity.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 5, 6, 7."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-90.3806,17.2783]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-la-sufricaya",
+        "title": "La Sufricaya murals",
+        "label": "La Sufricaya",
+        "date": "379-01",
+        "type": "political",
+        "description": "A palace at this small kingdom near Holmul was dedicated a year after the Entrada, its painted text recalling that 'the k'awil arrived at Tikal' 364 days before. Its murals of rows of warriors in central Mexican dress suggest that the takeover of 378 was a forceful intrusion by many men, not the work of a few.",
+        "confidence": "approximate",
+        "note": "La Sufricaya lies about a kilometre from Holmul; the point is approximate. Stuart (ch. 5) gives the dedication as 16 January 379, exactly one year after the Entrada, but the text's count of 364 days points to 15 January 379, which is what the timeline's Long Count date also gives.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 5."
+          },
+          {
+            "citation": "Francisco Estrada-Belli, The First Maya Civilization: Ritual and Power before the Classic Period (Routledge, 2011), for Holmul and La Sufricaya."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.267,17.302]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-holmul",
+        "title": "Holmul",
+        "start": "-800",
+        "end": "744",
+        "type": "city",
+        "description": "A large old centre of the eastern Petén. A stucco frieze of about 590 shows its ruler Tzab Chanyopat on a sacred mountain, calls him a vassal of the Kanul king and names his wife as a daughter of Ajnumsaj of Naranjo, a layered hierarchy of clients; it also counts him in a line going back to the Teotihuacan-linked lineage of the fourth century. Holmul was among the Kanul allies attacked by Tikal's Yik'in Chank'awil in the 740s.",
+        "confidence": "precise",
+        "modern_place": "Holmul, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 6, 7."
+          },
+          {
+            "citation": "Francisco Estrada-Belli, The First Maya Civilization: Ritual and Power before the Classic Period (Routledge, 2011), for Holmul and La Sufricaya."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.256,17.3]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-copan",
+        "title": "Copán (Uxwitik)",
+        "label": "Copán",
+        "start": "416",
+        "end": "822",
+        "type": "city",
+        "description": "Founded as a dynastic seat in a fertile valley of western Honduras by K'inich Yaxk'uk'mo', a lord from the central lowlands, perhaps Caracol, who was invested at Teotihuacan in 426. Sixteen kings followed, shown in order on Altar Q (776); K'ahk'uti'witz' K'awil (628–695) made Copán the 'South Kalomte'' power of the southeast, and his son built the Hieroglyphic Stairway, the longest Maya text. After the king's execution by Quirigua in 738 the city recovered, but its last date is 822.",
+        "confidence": "precise",
+        "note": "Marked at the Great Plaza and Acropolis, about 1.5 km east of the modern town of Copán Ruinas. Yaxk'uk'mo' was already ruling by 416; strontium isotopes show he grew up in the central lowlands, and Stuart (ch. 9) links him to Caracol through the title 'Lord of the Three-Mountain Waters' on Stela 63.",
+        "modern_place": "Copán Ruinas, Copán, Honduras",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 5, 9, 11."
+          },
+          {
+            "citation": "E. Wyllys Andrews and William L. Fash, eds., Copán: The History of an Ancient Maya Kingdom (School for Advanced Research Press, 2005)."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.1418,14.8376]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-yaxkukmo-journey",
+        "title": "K'inich Yaxk'uk'mo' brings the 'western k'awil' to Copán (426–427)",
+        "label": "Yaxk'uk'mo' 426–27",
+        "start": "426-09-06",
+        "end": "427-02-09",
+        "type": "route",
+        "description": "On 6 September 426 Copán's ruler 'received the k'awil' (royal authority) at a building called the Winte'nah, probably at Teotihuacan, where Spearthrower Owl still reigned. He arrived back at Copán on 9 February 427 and from then on bore the title West Kalomte'. The journey, of more than 1,000 km, made Copán a distant southern outpost of the order Teotihuacan had imposed on Tikal.",
+        "confidence": "schematic",
+        "note": "Dates from Altar Q (Long Count 8.19.10.10.17 and 8.19.11.0.13). The route is unknown and the line is a sketch across the Isthmus and the Guatemalan highlands. Stuart describes the trip as taking six months (ch. 5) and three months (ch. 9); the dates are about five months apart. Some scholars place the Winte'nah at the Ciudadela rather than the Pyramid of the Sun.",
+        "style": {
+          "color": "#b5523b"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 5, 9."
+          },
+          {
+            "citation": "E. Wyllys Andrews and William L. Fash, eds., Copán: The History of an Ancient Maya Kingdom (School for Advanced Research Press, 2005)."
+          }
+        ]
+      },
+      "geometry": {"type":"LineString","coordinates":[[-98.8438,19.6925],[-97.5,18.4],[-95.6,17.2],[-94.3,16.4],[-92.6,15.4],[-91.2,14.9],[-90.2,14.75],[-89.1418,14.8376]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-ilopango",
+        "title": "Eruption of Ilopango",
+        "label": "Ilopango",
+        "date": "431",
+        "type": "political",
+        "description": "Around 431 CE the Ilopango volcano in El Salvador blew out one of the largest eruptions of the last 10,000 years, devastating everything within about 40 km and dropping ash over a wide region; its caldera is now a lake. It came only a few years after Copán's founding, about 130 km to the north. No Maya text mentions it, and whether refugees moved north is unproven.",
+        "confidence": "precise",
+        "note": "The point marks the caldera lake. The date (431 ± 2) follows Smith et al. (2020) and Stuart (ch. 9); Dull et al. (2019) had argued for an eruption in 539/540.",
+        "modern_place": "Lago de Ilopango",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 9."
+          },
+          {
+            "citation": "Victoria C. Smith et al., \"The magnitude and impact of the 431 CE Tierra Blanca Joven eruption of Ilopango, El Salvador,\" Proceedings of the National Academy of Sciences 117 (2020): 26061–26068."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.0491,13.6694]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-dzibanche",
+        "title": "Dzibanche (Kanul)",
+        "label": "Dzibanche",
+        "start": "141",
+        "end": "635",
+        "type": "city",
+        "description": "The huge ruin in southern Quintana Roo was probably the original Kanul, 'Place of Snakes', seat of the Snake dynasty that became the great rival of Tikal. Its Stairway of the Captives, probably of the late fifth century, displays the prisoners of an early Yuknomch'en, and its sixth-century kings Tunk'abhix and Sky Witness built a web of clients across the lowlands. Infighting in the 630s ended with Kanul's authority moved to Calakmul.",
+        "confidence": "precise",
+        "note": "Stuart (ch. 6) groups Kinichna, Tutil, Pol Box and El Resbalón with Dzibanche as parts of the Kanul polity, and suggests nearby Ichkabal as an older Preclassic seat. Pol Box records an event of 141 CE that may be a dynastic founding.",
+        "modern_place": "Zona Arqueológica Dzibanché",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 4, 6."
+          },
+          {
+            "citation": "Simon Martin, Ancient Maya Politics: A Political Anthropology of the Classic Period 150–900 CE (Cambridge University Press, 2020), for the Kanul hegemony and the Terminal Classic newcomers."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-88.7591,18.6394]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-calakmul",
+        "title": "Calakmul (Uxte'tun)",
+        "label": "Calakmul",
+        "start": "579",
+        "end": "810",
+        "type": "city",
+        "description": "The Kanul lord known as Scroll Serpent took up authority here in 579, and on 10 April 635 Yuknomch'en II formally made it the dynasty's capital, defeating and later executing a rival Kanul king; a Caracol text sums it up: authority was removed from Kanul and set up at Uxte'tun. Yuknomch'en built a market plaza whose murals show everyday buying and selling, and ruled a vast network of clients until about 686. His successors lost to Tikal in 695 and the 730s, and Calakmul's records thin out after about 750.",
+        "confidence": "precise",
+        "note": "Calakmul's ancient names were Uxte'tun ('Three Stones') and Chihknahb. It was a large centre long before the Kanul court arrived. Tok' K'awil's rebuilding of Structure 1 for the k'atun ending of 731 is one of the largest Maya constructions.",
+        "modern_place": "Calakmul archaeological site",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 6, 7, 10."
+          },
+          {
+            "citation": "Ramón Carrasco Vargas, Verónica A. Vázquez López and Simon Martin, \"Daily life of the ancient Maya recorded on murals at Calakmul, Mexico,\" Proceedings of the National Academy of Sciences 106 (2009): 19245–19249."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.8106,18.1053]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-la-corona",
+        "title": "La Corona (Saknikte')",
+        "label": "La Corona",
+        "start": "520",
+        "end": "721",
+        "type": "city",
+        "description": "Long known only as 'Site Q' from looted carvings, this small court was tied to the Kanul kings by marriage for two centuries: Kanul princesses arrived in 520, 679 and 721. Stairway blocks found in 2012 record the founding of the Kanul seat at Calakmul in 635, a ballgame between Yuknomch'en and La Corona's ruler, and the death of Yuknom Yich'ahkk'ahk' in 697.",
+        "confidence": "approximate",
+        "note": "Coordinates from published site listings; OpenStreetMap does not list the site. Stuart helped identify it as Site Q in 1997 (Preface). The 520 date follows his text; the Long Count he gives in the timeline converts to 518.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Preface."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 6, 7."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-90.3722,17.5197]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-caracol",
+        "title": "Caracol (Uxwitza')",
+        "label": "Caracol",
+        "start": "553",
+        "end": "859",
+        "type": "city",
+        "description": "A great city in the Maya Mountains of Belize, its population growing from perhaps 30,000 to over 100,000 in the seventh century. Installed under Tikal in 553, its king Yajawte' K'inich switched to Kanul after Tikal's defeat in 562; his son Tumyohl K'inich, crowned under Kanul, defeated Naranjo in 626 and recorded Kanul's civil war on a great stairway in 642. Naranjo later broke up the stairway and carried off its blocks.",
+        "confidence": "precise",
+        "note": "Stuart (ch. 9) also identifies Caracol's ancient name in a title of Copán's founder. Older readings credited Caracol itself with the 562 defeat of Tikal; Stuart follows the current reading that names Kanul's Sky Witness. The end date marks Caracol's last monuments, around 859.",
+        "modern_place": "Caracol",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 6, 7, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.1175,16.7639]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-naranjo",
+        "title": "Naranjo (Sa'al)",
+        "label": "Naranjo",
+        "start": "546",
+        "end": "820",
+        "type": "city",
+        "description": "An ancient dynasty of the eastern Petén. Installed as a boy under Kanul's Tunk'abhix in 546, Ajnumsaj reigned for about 69 years as Kanul's loyal vassal; after his death Naranjo was crushed by Caracol (626) and Kanul (631). Revived in 682 by the arrival of the Dos Pilas princess Lady Wakjalam Chanlem, it fought a string of wars under her and her son K'ahk'tiliw Chanchahk, lost to Tikal in 744, and was still raiding Yaxha in 799.",
+        "confidence": "precise",
+        "note": "No modern_place: OpenStreetMap's 'Naranjo' entries in Petén are modern villages. Coordinates are those of the main plaza.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 4, 6, 7, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.2475,17.1325]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-kanul-wars",
+        "title": "Kanul's long-distance wars, 562–657",
+        "label": "Kanul wars",
+        "start": "562-04-30",
+        "end": "657-01-13",
+        "type": "route",
+        "description": "For a century the Kanul kings struck far from their seats: Sky Witness defeated Tikal on 30 April 562 and conquered Palenque in 599; Scroll Serpent took Palenque again in 611; Kanul forces from Calakmul crushed Naranjo in 631, drove Bajlaj Chank'awil out of Dos Pilas in 650, and defeated his brother Nunujolchahk, the Mutul king, in 657. Palenque lay some 250 km from Calakmul, and why Kanul kept attacking it is unknown.",
+        "confidence": "schematic",
+        "note": "Each line runs from the Kanul seat of the time to the defeated kingdom; where the battles were actually fought is mostly unknown (the 657 battle is drawn to Tikal, Nunujolchahk's capital). Dates: 562-04-30, 599-04-22, 611-04-05, 631-12-25, 650-12-21, 657-01-13 (Stuart's timeline, Martin–Skidmore correlation). Stuart credits the 599 attack on Palenque to Sky Witness; Martin and Grube's Chronicle gives both Palenque attacks to Scroll Serpent.",
+        "style": {
+          "color": "#8a4f7d"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 6, 7, 8."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiLineString","coordinates":[[[-88.7591,18.6394],[-89.6237,17.2222]],[[-88.7591,18.6394],[-90.9,17.9],[-92.0464,17.4839]],[[-89.8106,18.1053],[-92.0464,17.4839]],[[-89.8106,18.1053],[-89.2475,17.1325]],[[-89.8106,18.1053],[-90.2724,16.4513]],[[-89.8106,18.1053],[-89.6237,17.2222]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-caracol-stairway",
+        "title": "The Caracol stairway carried off as a trophy (c. 680)",
+        "label": "Caracol stairway",
+        "date": "680",
+        "type": "route",
+        "description": "Tumyohl K'inich's hieroglyphic stairway of 642, which chronicled Caracol's part in Kanul's wars and the defeat of Naranjo, was dismantled within decades. Most blocks went to Naranjo, probably after its attack on Caracol in 680, where they were reset deliberately out of order so that the old story of Naranjo's defeat could no longer be read; others turned up at Xunantunich, where excavation in 2016 recovered missing passages on Kanul's civil war, and one at Ucanal.",
+        "confidence": "schematic",
+        "note": "Who moved the blocks to Xunantunich and Ucanal, and when, is unknown; Stuart (ch. 7) places the removal to Naranjo around 680, just before Lady Wakjalam Chanlem's arrival.",
+        "style": {
+          "color": "#6b5a45"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 6, 7."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiLineString","coordinates":[[[-89.1175,16.7639],[-89.2475,17.1325]],[[-89.1175,16.7639],[-89.1418,17.0897]],[[-89.1175,16.7639],[-89.3628,16.8416]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-dos-pilas",
+        "title": "Dos Pilas",
+        "start": "632",
+        "end": "761",
+        "type": "city",
+        "description": "Set up in 632 as a southern outpost of the Mutul dynasty for the six-year-old prince Bajlaj Chank'awil, whose life is told on its hieroglyphic stairway. Driven out by Kanul in 650 and burned out by his brother Nunujolchahk in 672, he went over to Kanul's side, returned in 677 and in 679 helped Kanul destroy his brother's army. The court moved to Aguateca after about 761, and late squatters walled themselves in among the broken monuments.",
+        "confidence": "precise",
+        "note": "Stuart (ch. 7) dates the switch of sides to the 660s. His timeline dates Bajlaj Chank'awil's birth to 26 October 625, but its Long Count (9.9.12.11.2) gives 16 October.",
+        "modern_place": "Dos Pilas, Sayaxché, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 7, 11."
+          },
+          {
+            "citation": "Arthur A. Demarest, The Petexbatun Regional Archaeological Project: A Multidisciplinary Study of the Maya Collapse (Vanderbilt University Press, 2006)."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-90.2724,16.4513]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-aguateca",
+        "title": "Aguateca (K'inich Pa'witz)",
+        "label": "Aguateca",
+        "start": "650",
+        "end": "810",
+        "type": "city",
+        "description": "A fortress on an escarpment above Lake Petexbatun, where Bajlaj Chank'awil took refuge after Kanul's attack in 650 and where his successors moved their court after about 761. Around 810 it was overrun and burned; its elite houses were abandoned with pots, grinding stones, jade and instruments still on the floors, a snapshot of the flight that ended so many Classic courts.",
+        "confidence": "precise",
+        "note": "Stuart (ch. 11) does not date the end; about 810 follows the excavators (Inomata).",
+        "modern_place": "Aguateca, Sayaxché, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 7, 11."
+          },
+          {
+            "citation": "Arthur A. Demarest, The Petexbatun Regional Archaeological Project: A Multidisciplinary Study of the Maya Collapse (Vanderbilt University Press, 2006)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-90.2036,16.397]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-wakjalam-chanlem",
+        "title": "Lady Wakjalam Chanlem arrives at Naranjo (682)",
+        "label": "Lady Six Sky 682",
+        "date": "682-08-28",
+        "type": "route",
+        "description": "The daughter of Bajlaj Chank'awil of Dos Pilas, a Mutul princess under Kanul patronage, entered Naranjo with an entourage on 28 August 682 to marry its king and restore its old alliance with Kanul. Her son K'ahk'tiliw Chanchahk, born in 688, was crowned at five; she ruled as regent, was portrayed trampling captives, and led Naranjo through a series of wars, including the burning of Ucanal in the 690s.",
+        "confidence": "schematic",
+        "note": "She may have come by way of Calakmul (Stuart, ch. 7); the line is drawn direct. Also known as Lady Six Sky. Stuart's text puts her son's crowning both in 691 and in 693; the Long Count in his timeline gives 29 May 693. On the same day as her arrival a new ruler, possibly a queen, was crowned at Coba (ch. 10).",
+        "style": {
+          "color": "#8a4f7d"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 7, 10."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"LineString","coordinates":[[-90.2724,16.4513],[-89.9,16.75],[-89.2475,17.1325]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-tikal-resurgence",
+        "title": "Tikal's revival: wars against Kanul and its allies, 695–744",
+        "label": "Tikal's wars 695–744",
+        "start": "695-08-06",
+        "end": "744-02-05",
+        "type": "route",
+        "description": "On 6 August 695 Jasaw Chank'awil of Tikal defeated the Kanul king Yuknom Yich'ahkk'ahk', avenging his father, and celebrated in Temple I with a captured Kanul god. His son Yik'in Chank'awil apparently captured Kanul's Tok' K'awil before 736, then attacked Yaxha in 743 and Naranjo in 744, clearing away Kanul's eastern allies. Temple IV (746), the tallest at Tikal, faced east toward these defeated enemies.",
+        "confidence": "schematic",
+        "note": "The lines show the direction of the wars, not their battlefields, which are unknown for the 695 battle and the capture of Tok' K'awil. The capture is inferred from a damaged altar at Temple VI (Stuart, ch. 7).",
+        "style": {
+          "color": "#3d6f8f"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 7."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiLineString","coordinates":[[[-89.6237,17.2222],[-89.75,17.65],[-89.8106,18.1053]],[[-89.6237,17.2222],[-89.4026,17.075]],[[-89.6237,17.2222],[-89.2475,17.1325]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-yaxha",
+        "title": "Yaxha",
+        "start": "710",
+        "end": "799",
+        "type": "city",
+        "description": "A great city on a bluff above Lake Yaxha, once tied to Tikal. Naranjo conquered it in 710 and Tikal retook it in 743. In 796 its king K'inich Lakamtun captured Xubchahk of Ucanal, but in 799 Naranjo attacked Yaxha and hunted him down through the summer; the Komkom Vase tells of his flight between burning refuges, a picture of the endemic wars of the 790s.",
+        "confidence": "precise",
+        "note": "The span covers the wars described here; Yaxha itself was occupied from the Preclassic. Stuart's text dates the Naranjo attack to 16 July 799; the Long Count in his timeline (9.18.8.8.18) gives 21 February 799.",
+        "modern_place": "Yaxhá, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 7, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.4026,17.075]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-ucanal",
+        "title": "Ucanal (K'anwitznal)",
+        "label": "Ucanal",
+        "start": "698",
+        "end": "859",
+        "type": "city",
+        "description": "Burned by Naranjo's boy-king K'ahk'tiliw and his mother in the 690s, Ucanal had its own king Xubchahk captured by Yaxha in 796 and later held prisoner at Caracol. Around 820 it rose as the seat of Papmalil, an outsider with a non-Maya-sounding name who called himself West Kalomte' and North Kalomte' and oversaw rulers at Tikal, Naranjo and Caracol; Ucanal also sponsored the new king of Ceibal in 829.",
+        "confidence": "approximate",
+        "note": "Placed on the Mopan River south of Naranjo, as Stuart describes it; one online listing puts Ucanal near Sayaxché, which does not fit the texts. Papmalil was still overseeing a Mutul lord at Ixlu in 859. Stuart (ch. 11), following Simon Martin, suggests a link to Chontal-speaking Tabasco.",
+        "modern_place": "Ucanal, Melchor de Mencos",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 7, 11."
+          },
+          {
+            "citation": "Simon Martin, Ancient Maya Politics: A Political Anthropology of the Classic Period 150–900 CE (Cambridge University Press, 2020), for the Kanul hegemony and the Terminal Classic newcomers."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.3628,16.8416]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-nakum",
+        "title": "Nakum",
+        "start": "-800",
+        "end": "900",
+        "type": "city",
+        "description": "A centre of the eastern Petén built over a Middle and Late Preclassic town. Unusually it flourished after 800, when its huge palace may have housed Olom, another western outsider with the title West Kalomte', named here in 840 after presiding at Uaxactun's bak'tun ceremony in 830.",
+        "confidence": "precise",
+        "note": "Stuart (ch. 11) suggests Nakum as Olom's base, with caution.",
+        "modern_place": "Sitio arqueológico Nakum",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 3, 11."
+          },
+          {
+            "citation": "Simon Martin, Ancient Maya Politics: A Political Anthropology of the Classic Period 150–900 CE (Cambridge University Press, 2020), for the Kanul hegemony and the Terminal Classic newcomers."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.4055,17.1765]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-xultun",
+        "title": "Xultun (Baxwitz): the last stela",
+        "label": "Xultun",
+        "start": "-100",
+        "end": "889",
+        "type": "city",
+        "description": "Baxwitz, 'Hammerstone Hill', was an old kingdom of northeastern Petén, probably the successor of nearby San Bartolo. Holding out after its neighbours had gone, it raised one of the last Classic stelae, Stela 10, showing a young king cradling his patron gods, in 889. Stuart opens his book with the city's abandonment soon afterward, an emblem of the 'Rupture' in Maya memory that followed.",
+        "confidence": "approximate",
+        "note": "Coordinates approximate (published listings give only whole minutes); OpenStreetMap does not list the site. Stuart dates Stela 10 to 889 in ch. 1 but to 899 in ch. 11 and his timeline, whose Long Count (10.3.10.0.0) gives 899; 889 (10.3.0.0.0) is the usual reading and is followed here. Tonina's monument of 909 is later.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 1, 11."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.38,17.5]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-cancuen",
+        "title": "Massacre at Cancuen (c. 800)",
+        "label": "Cancuen",
+        "date": "800",
+        "type": "battle",
+        "description": "Founded under Yuknomch'en II as a Kanul outpost at the head of navigation on the Río Pasión, Cancuen controlled trade in jade and other highland goods and was one of the strongest southern kingdoms by 790. Around 800 its royal family was wiped out: at least 31 men, women and children, many killed by blows to the head, were thrown into a cistern beside the palace, which was then ritually closed.",
+        "confidence": "precise",
+        "note": "The massacre is dated archaeologically, not by inscription.",
+        "modern_place": "Cancuén, Sayaxché, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 11."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-90.0433,16.0123]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-palenque",
+        "title": "Palenque (Lakamha')",
+        "label": "Palenque",
+        "start": "490",
+        "end": "799",
+        "type": "city",
+        "description": "The Bakel dynasty, founded in 431 elsewhere, settled at Lakamha', 'Wide Waters', in 490. Conquered by Kanul in 599 and 611, it rose under K'inich Janabpakal (Pakal), crowned at twelve in 615 and buried in 683 in the Temple of the Inscriptions, who took the title West Kalomte' and fought back against Kanul's allies. His son Kanbahlam built the Cross Group temples (692) and his grandson's line held on until the record falls silent after 783 and a last date in 799.",
+        "confidence": "precise",
+        "note": "Pakal's mother Lady Sakk'uk' was the real power until her death in 640. Stuart (ch. 11) suggests a branch of the court moved to Comalcalco after the 780s.",
+        "modern_place": "Zona Arqueológica de Palenque",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 8, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-92.0464,17.4839]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-pomona",
+        "title": "Pakal's war on Pipa' (659)",
+        "label": "Pipa' 659",
+        "date": "659-08-08",
+        "type": "battle",
+        "description": "On 8 August 659 Pakal of Palenque captured several nobles of Pipa', a kingdom near Pomona on the Usumacinta that belonged to Kanul's network; their kneeling portraits still line the palace courtyard, a revenge for Kanul's conquest of 599. Six days later the exiled Mutul king Nunujolchahk arrived at Palenque with his gods and followers, apparently as Pakal's ally.",
+        "confidence": "approximate",
+        "note": "Pipa' is placed at or near Pomona (Pakbul); where the fighting took place is unknown.",
+        "modern_place": "Zona Arqueológica de Pomoná",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 7, 8."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-91.5705,17.485]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-tonina",
+        "title": "Tonina (Po')",
+        "label": "Tonina",
+        "start": "514",
+        "end": "909",
+        "type": "city",
+        "description": "A mountain kingdom in the Ocosingo valley of Chiapas, south of Palenque. After losing a war to Palenque in 687, its king K'inich Baknal Chahk took Palenque nobles captive, and in 711 Tonina captured Palenque's king K'anjoykitam, whose portrait as a bound prisoner survives. Isolated from the central wars, Tonina outlasted nearly every other Classic court: its monument of 909 bears the last known Long Count date.",
+        "confidence": "precise",
+        "note": "Stuart dates the Tonina captures to 693; the Long Count in his timeline (9.13.0.10.3) gives October 692. Tonina's sculptures were smashed in a violent overthrow in the tenth century.",
+        "modern_place": "Toniná, Ocosingo",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 8, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-92.0096,16.9006]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-piedras-negras",
+        "title": "Piedras Negras (Yokib)",
+        "label": "Piedras Negras",
+        "start": "300",
+        "end": "808",
+        "type": "city",
+        "description": "An old dynasty on the Usumacinta, the leading power of the west around 510–514, when its king Yatahk received a war helmet from a 'West Kalomte'' linked to Teotihuacan and displayed captives from Yaxchilan and its neighbours. Here Tatiana Proskouriakoff worked out in 1960 that Maya monuments record history. The long rivalry with Yaxchilan ended in 808, when Yaxchilan captured its king K'inich Yatahk.",
+        "confidence": "precise",
+        "note": "The last date at Piedras Negras itself is 795.",
+        "modern_place": "Piedras Negras, Petén",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 2, 8, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-91.2618,17.1684]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-yaxchilan",
+        "title": "Yaxchilan (Pa'chan)",
+        "label": "Yaxchilan",
+        "start": "359",
+        "end": "808",
+        "type": "city",
+        "description": "Seat of the Pa'chan dynasty in a loop of the Usumacinta, founded by Yopat Bahlam around 359, perhaps as an offshoot of a lineage at El Zotz near Tikal. Shield Jaguar (681–742), married to a Kanul princess, and his son Yaxun Bahlam IV, who won the throne after a ten-year gap, filled it with carved lintels of war and bloodletting. Its last text records the capture of the Piedras Negras king in 808.",
+        "confidence": "precise",
+        "note": "Stuart gives the founder's accession as 358 (ch. 8) and as a possible 359 (timeline). He dates Tilom's capture of the Piedras Negras prince T'ulchihk to 783 (ch. 8), but the timeline's Long Count gives 759, when Yaxun Bahlam IV (r. 752–768) was still alive.",
+        "modern_place": "Zona Arqueológica de Yaxchilán",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 4, 5, 8, 11."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-90.965,16.8986]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-bonampak",
+        "title": "Bonampak murals",
+        "label": "Bonampak",
+        "start": "776",
+        "end": "792",
+        "type": "city",
+        "description": "Yajaw Chanmuwan was crowned in 776 under Yaxchilan's patronage and married a Yaxchilan woman in 789, breaking with his family's old overlord Saktz'i'. His three painted rooms show court pageantry, a chaotic battle in the forest and bleeding captives judged on a stairway: an unusually brutal record of war that Stuart reads as part of the violence of the late eighth century.",
+        "confidence": "precise",
+        "note": "Stuart's text says the murals were dedicated in 801; his timeline dates the dedication to 790 (9.18.0.3.4, 11 December 790), the date usually given. The paintings were probably finished soon after 790.",
+        "modern_place": "Zona Arqueológica de Bonampak",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 11."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          },
+          {
+            "citation": "Mary Miller and Claudia Brittenham, The Spectacle of the Late Maya Court: Reflections on the Murals of Bonampak (University of Texas Press, 2013)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-91.0635,16.7047]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-comalcalco",
+        "title": "Comalcalco: 'drought and famine' (783)",
+        "label": "Comalcalco",
+        "date": "783",
+        "type": "city",
+        "description": "The westernmost Maya city, built of fired brick in the Tabasco plain, where a branch of Palenque's Bakel dynasty seems to have settled after the 780s. A stingray-spine bloodletter buried with the priest Ajpakaltahn notes that in 783 'there was drought, there was famine', the only Classic text to speak so plainly of hardship, in the years when Palenque fell silent.",
+        "confidence": "precise",
+        "note": "The drought is dated about 783 in Stuart's timeline.",
+        "modern_place": "Zona Arqueológica de Comalcalco",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 11."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-93.201,18.2793]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-quirigua",
+        "title": "Quirigua",
+        "start": "426",
+        "end": "810",
+        "type": "city",
+        "description": "A smaller sister of Copán in the Motagua valley, home of the only jadeite source in Mesoamerica. Copán installed K'ahk'tiliw Chanyopat as its ruler in 724, but he turned on his overlord in 738, then claimed Copán's 'South Kalomte'' title and raised the tallest stelae and great carved boulders of the Maya world. Its last building was dedicated in 810 with the participation of Copán's king.",
+        "confidence": "precise",
+        "note": "Marked at the Great Plaza, about 4 km from the village of Quiriguá.",
+        "modern_place": "Quiriguá, Los Amates",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 9."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.0405,15.2696]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-copan-king-executed",
+        "title": "Quirigua executes Copán's king (738)",
+        "label": "Copán's king beheaded",
+        "date": "738-04-30",
+        "type": "battle",
+        "description": "On 30 April 738 Waxaklajun Ubahk'awil, the Copán king who had built the Hieroglyphic Stairway's first phase and the great ballcourt, was captured and beheaded by his own vassal K'ahk'tiliw Chanyopat of Quirigua. Quirigua had just allied itself with the Kanul king Wamaw K'awil, so Stuart sees the war as part of the old Kanul–Mutul struggle. Copán's scribes later wrote that it was left with 'no territory'.",
+        "confidence": "approximate",
+        "note": "Where the king was captured is unknown (the Copán stairway may name a 'Turtle Mountain'); the point marks Quirigua, where the beheading is recorded.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 9."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for rulers, dates and site histories."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.0395,15.2715]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-el-palmar-embassy",
+        "title": "Ajpach'wal's embassy from El Palmar to Copán (726)",
+        "label": "El Palmar to Copán 726",
+        "date": "726-06-26",
+        "type": "route",
+        "description": "A stairway found in 2009 at El Palmar, near Calakmul, records that its lord Ajpach'wal, a lakam (perhaps an envoy), went up to Copán and its king Waxaklajun Ubahk'awil on 26 June 726, some 350 km away. The steps were dedicated under the Kanul king Tok' K'awil (Stuart also writes K'awil Tok'), so the journey suggests Kanul was involved in the southeast twelve years before Quirigua's revolt.",
+        "confidence": "schematic",
+        "note": "The route is unknown; the line is drawn through the eastern Petén. El Palmar is placed near the modern village of that name, south-east of Calakmul.",
+        "style": {
+          "color": "#8a4f7d"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 9."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          }
+        ]
+      },
+      "geometry": {"type":"LineString","coordinates":[[-89.3428,18.0763],[-89.5,16.9],[-89.3,15.6],[-89.1418,14.8376]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-coba",
+        "title": "Coba",
+        "start": "505",
+        "end": "780",
+        "type": "city",
+        "description": "Built around a chain of lakes in northeastern Yucatán, Coba was probably the strongest power north of the Kanul lands in the sixth and seventh centuries. A ruler named Junpiktok' built its ballcourt in 505; in 569 Lady Ch'akch'en, apparently installed with the backing of Kanul's Sky Witness, began a new era as its first Kalomte'. More than seventy causeways radiate from the city; its last stela dates to 780.",
+        "confidence": "precise",
+        "note": "The text naming Lady Ch'akch'en, carved in bedrock near the Nohoch Mul group, was found in 2024. As a child Stuart lived with his family in a village at Coba (Preface).",
+        "modern_place": "Zona Arqueológica de Cobá",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 10, 11."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-87.73,20.4925]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-coba-yaxuna-sacbe",
+        "title": "Sacbe from Coba to Yaxuna",
+        "label": "Coba–Yaxuna sacbe",
+        "start": "600",
+        "end": "780",
+        "type": "route",
+        "directional": false,
+        "description": "The longest of Coba's raised white roads runs about 100 km west to Yaxuna in central Yucatán. Like the much older causeways of El Mirador, it shows a city binding distant centres to itself, and it pointed Coba's reach toward the heart of the peninsula, where Chichen Itza later rose.",
+        "confidence": "approximate",
+        "note": "The road runs almost straight; the line follows its general course. Stuart does not date it; archaeologists usually place it in the early Late Classic, around 600–700.",
+        "style": {
+          "color": "#6b5a45"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 10."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"LineString","coordinates":[[-87.73,20.4925],[-88.15,20.515],[-88.45,20.528],[-88.6728,20.534]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-oxkintok",
+        "title": "Oxkintok",
+        "start": "475",
+        "end": "850",
+        "type": "city",
+        "description": "A long-lived dynasty in western Yucatán at the edge of the Puuc hills; one Late Classic ruler was counted as its twenty-seventh. A Coba stela of 623 shows a bound captive from Oxkintok, a sign of an east–west rivalry across the north. Oxkintok was a forerunner of the Puuc cities that boomed after 800.",
+        "confidence": "precise",
+        "note": "Coordinates from published site listings; OpenStreetMap does not list the site under this name.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 10."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.95385,20.5603]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-dzibilchaltun",
+        "title": "Dzibilchaltun",
+        "start": "600",
+        "end": "830",
+        "type": "city",
+        "description": "A sprawling city just north of Mérida that became a regional power after about 600, perhaps in the wake of Coba's war on Oxkintok. Around 790 its Kalomte' Uk'uw Chanchahk took the title 'Lord of Tiho'', the Maya name still used for Mérida.",
+        "confidence": "precise",
+        "modern_place": "Zona Arqueológica de Dzibilchaltún",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 10."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.5969,21.0911]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-ek-balam",
+        "title": "Ek Balam",
+        "start": "770",
+        "end": "870",
+        "type": "city",
+        "description": "An outsider titled North Kalomte', Chakjutuw Kanek', arrived at Ek Balam on 8 April 770, and soon afterward Ukitkanlek was crowned. His Acropolis, with its almost intact stucco facade, painted texts and rich tomb, is one of the best-preserved Maya buildings. Ek Balam's monuments end around 830; in 870 one of its lords, K'inich Junpiktok', appears at Chichen Itza, which was rising as Ek Balam faded.",
+        "confidence": "precise",
+        "note": "The home of Chakjutuw Kanek', whose emblem (a 'possum' sign) is otherwise unknown, has not been identified. Ukitkanlek's last known date is 802.",
+        "modern_place": "Zona Arqueológica de Ek Balam",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 10."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), Appendix B (timeline), for dates."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-88.1351,20.8882]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-edzna",
+        "title": "Edzna",
+        "start": "-600",
+        "end": "900",
+        "type": "city",
+        "description": "One of the northern centres that rose suddenly in the Middle Preclassic, Edzna in the fertile valleys of Campeche became a Late Classic dynastic seat; its kings included Janabyok K'inich, ruling in 682. One monument shows a captive from Coba. In the late 700s and 800s the region filled with new settlements as population boomed.",
+        "confidence": "precise",
+        "modern_place": "Zona Arqueológica de Edzná",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 3, 10."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-90.2311,19.5976]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-rio-bec",
+        "title": "Río Bec 'country estates'",
+        "label": "Río Bec",
+        "start": "750",
+        "end": "850",
+        "type": "city",
+        "description": "After 750, as Calakmul's power waned, nobles spread over the countryside north of it in small centres such as Río Bec, Xpuhil and Hormiguero. Their low, many-roomed buildings with serpent-mouth doorways and towers shaped like unclimbable pyramids may have stored maize and cacao; Stuart links their serpent imagery to the Kanul dynasty and sees the style feeding the Chenes and Puuc architecture farther north.",
+        "confidence": "approximate",
+        "note": "The point stands for the Río Bec region, placed near the site that gave the style its name.",
+        "modern_place": "Río Bec archaeological site",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 10."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.3585,18.3793]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-uxmal",
+        "title": "Uxmal and the Puuc boom",
+        "label": "Uxmal",
+        "start": "850",
+        "end": "910",
+        "type": "city",
+        "description": "The greatest Puuc city, in the hills of western Yucatán, where population surged after 800, perhaps partly with refugees from the failing south. Its Nunnery Quadrangle, ballcourt (dedicated 905) and House of the Governor carry stone-mosaic serpent masks and feathered serpents, and its king K'ahk'bablaj Chanchahk, named in texts of 905–907, still had himself portrayed as a Classic warrior-king.",
+        "confidence": "precise",
+        "note": "The Puuc cities' dates cluster between about 850 and 910. A causeway linked Uxmal with Nohpat and Kabah. Uxmal's later history belongs to the next era.",
+        "modern_place": "Uxmal, Santa Elena, Yucatán",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 10."
+          },
+          {
+            "citation": "Jeff Karl Kowalski, The House of the Governor: A Maya Palace of Uxmal, Yucatan, Mexico (University of Oklahoma Press, 1987)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-89.7713,20.3594]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "classic-maya",
+        "id": "p1-chichen-itza",
+        "title": "Chichen Itza in the 800s",
+        "label": "Chichen Itza",
+        "start": "860",
+        "end": "890",
+        "type": "city",
+        "description": "Long a pilgrimage place because of its great cenote, Ukha'nal, the place of the Maize God's rebirth, Chichen Itza grew quickly after 800. Its dated texts, all from about 860–890 on Puuc-style buildings such as Las Monjas (880), name K'ahk'upakal K'inich and associates, including a lord of Ek Balam who performed a fire-conjuring rite in 870, and 'Lords of Fire', a western title. Stuart sees it as the climax of the western influences entering the Maya world in the 800s.",
+        "confidence": "precise",
+        "note": "Its 'Mexican'-style buildings and its dominance of Yucatán belong to the next era.",
+        "modern_place": "Chichén Itzá",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 10, 11."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-88.5687,20.6829]}
+    }
+  ]
+}

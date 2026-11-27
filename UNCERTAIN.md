@@ -3,11 +3,13 @@
 These are the places where the atlas makes a judgment call, the sources disagree, or the drawing is looser than
 it looks. Each item names the feature id so you can find it in `data/eras/`.
 
-**Eras:** [1](#era-1-conquest-15191521) · [2](#era-2-expansion-and-early-colony-15211600) ·
-[3](#era-3-mature-colony-16001760) · [4](#era-4-bourbon-reforms-17601810) · [5](#era-5-war-of-independence-18101821) ·
-[6](#era-6-early-republic-and-territorial-loss-18211854) · [7](#era-7-reform-and-french-intervention-18541876) ·
-[8](#era-8-porfiriato-18761911) · [9](#era-9-revolution-19101920) · [10](#era-10-consolidation-19201940) ·
-[11](#era-11-pri-era-19402000) · [12](#era-12-2000-to-the-present-20002026)
+**Eras:** [1](#era-1-the-maya-kingdoms-1000-bce900-ce) · [2](#era-2-postclassic-mesoamerica-9001428) ·
+[3](#era-3-the-triple-alliance-14281519) · [4](#era-4-conquest-15191521) ·
+[5](#era-5-expansion-and-early-colony-15211600) · [6](#era-6-mature-colony-16001760) ·
+[7](#era-7-bourbon-reforms-17601810) · [8](#era-8-war-of-independence-18101821) ·
+[9](#era-9-early-republic-and-territorial-loss-18211854) · [10](#era-10-reform-and-french-intervention-18541876) ·
+[11](#era-11-porfiriato-18761911) · [12](#era-12-revolution-19101920) · [13](#era-13-consolidation-19201940) ·
+[14](#era-14-pri-era-19402000) · [15](#era-15-2000-to-the-present-20002026)
 
 ## How the data was checked
 
@@ -19,6 +21,11 @@ it looks. Each item names the feature id so you can find it in `data/eras/`.
   sources disagree, the atlas keeps the best-supported value, the feature's note gives Gillingham's, and each era
   below lists them under "Differences from Gillingham". Some are slips in the book (e.g. Cananea dated 1907); most
   are ordinary disagreements between sources.
+- The three eras before 1519, and the material added to eras 4–6 from the same books, accompany Camilla Townsend,
+  *Fifth Sun: A New History of the Aztecs* (Oxford University Press, 2019), and David Stuart, *The Four Heavens: A
+  New History of the Ancient Maya* (Princeton University Press, 2026). They were written from those books and then
+  checked against the chapter text by an independent second reader. Each era lists where Townsend, Stuart and
+  Gillingham differ, from each other or from other scholarship, under "Differences between the books".
 - Every point with a `modern_place` was geocoded against OpenStreetMap (`npm run check:places`). All are within
   5 km except a few that are explained in their notes and below (e.g. `e1-centla`, `e2-hawikuh`,
   `e3-fort-st-louis`, `e8-tres-castillos`), where the geocoder can only find a nearby town or marker.
@@ -27,10 +34,534 @@ it looks. Each item names the feature id so you can find it in `data/eras/`.
   place name of every cached geocode, not just the distance.
 - Territories drawn from modern states (`from_states`) use modern lines as a stand-in for historical ones; each
   one's note says which states it uses and where the historical unit differed.
-- Era 12 includes events from 2025–26. Each was confirmed in at least two independent news organisations, but
+- Era 15 includes events from 2025–26. Each was confirmed in at least two independent news organisations, but
   recent events have little scholarship behind them yet, and figures may still be revised.
 
-## Era 1: Conquest (1519–1521)
+## Era 1: The Maya kingdoms (1000 BCE–900 CE)
+
+Written from Stuart, *The Four Heavens* (Preface, chs. 1–11 and Appendices B and C), then checked against the text by
+a second reader. Stuart is the only book for this era. 59 features and 230 cards.
+
+### Dating
+
+- Long Counts are converted with the Martin–Skidmore correlation (584286), as in Stuart's timeline. The checker
+  reconverted every Long Count in the features and in Appendix B; all the feature dates match.
+- Where Stuart contradicts himself, the features take the Long Count and give the other figure in the note, and the
+  cards give no date or are worded to be true either way:
+  - **Bonampak murals**: dedicated in 801 (ch. 11) or 790 (timeline, 9.18.0.3.4, the usual date). **`p1-bonampak`**
+    gives both; **`classic-maya-bonampak-murals`** says "around the end of the 700s" and names both dates.
+  - **Xultun Stela 10**: 889 (ch. 1) or 899 (ch. 11 and the timeline, which give 10.3.10.0.0). The usual reading,
+    10.3.0.0.0, is 889, which **`p1-xultun`** keeps. **`classic-maya-baxwitz`** says "the late 800s".
+  - **K'ahk'tiliw Chanchahk's accession**: 691 and 693 in ch. 7; the Long Count gives 29 May 693. In the note of
+    **`p1-wakjalam-chanlem`**; **`classic-maya-wakjalam-chanlem-regent`** gives no year.
+  - **The burning of Ucanal**: 701, with the king aged 14 (ch. 7); Naranjo Stela 22 is usually dated 698.
+    **`p1-ucanal`** starts in 698; **`classic-maya-naranjo-burns-ucanal`** gives no date.
+  - **Copán's last date**: 805 at Copán (chs. 9 and 11), 9.19.0.0.0 (810) at Quirigua, and 822 on an unfinished
+    monument. **`classic-maya-last-dates-cluster`** uses 805, **`classic-maya-baktun-bracket`** 810 and **`p1-copan`**
+    ends in 822.
+  - **The Long Count's base date**: Stuart gives 13 August 3114 BCE, which is the date under 584285; under
+    Martin–Skidmore it is 14 August. **`classic-maya-base-date`** says "August 3114 BCE".
+  - **Ukohkanchan**: the book gives his birth and accession as 992 and 966 BCE; his Long Counts convert to 993 and
+    967 BCE, so the book seems to use astronomical years. No card now uses them.
+  - **Sakhixmut's bak'tun ending**: 1143 BCE in one place in ch. 3 and 1142 elsewhere; 5.0.0.0.0 is 10 December
+    1143 BCE (Julian). **`classic-maya-sakhixmut`** says "the 1140s BCE".
+  - **Yaxk'uk'mo''s journey**: six months (ch. 5) or three (ch. 9); the two Altar Q dates are 156 days apart.
+    **`p1-yaxkukmo-journey`** gives the Altar Q dates; **`classic-maya-winte-nah`** says "some five months later".
+  - **Teotihuacan's fall**: 550–650 (ch. 5), "as early as 550" (ch. 8), "around 600" (ch. 11). **`p1-teotihuacan`**
+    ends in 650, with the range in its note.
+  - **The Tonina captures**: 693 in the text; 9.13.0.10.3 is October 692 (**`p1-tonina`**'s note).
+
+### Territories (all schematic)
+
+- **`p1-maya-lowlands`**: the lowlands as Stuart uses the term, extended up the Motagua to Copán and Quirigua. The
+  inland edge roughly follows the foot of the highlands, which shaded into the lowlands with no border.
+- **`p1-kanul-hegemony`** (636–695): an envelope round Dzibanche, Calakmul and the client courts Stuart names
+  (chs. 6–7), with Tikal cut out.
+  - Courts lying between them were not necessarily subject, and loyalties shifted (Naranjo was attacked in 631 and
+    brought back in 682). Yaxchilan and Tonina, both tied to Kanul, are left outside.
+- **`p1-mutul-realm`**: a circle of about 20 km round Tikal, taking in Uaxactun. It is drawn mainly to cut Tikal out of
+  the hegemony; Mutul's reach at its height ran much farther, through allies.
+
+### Dates and places
+
+- **`p1-nakbe`** (−700 to 150): from the first monumental platforms, which Stuart dates "after about 700 BCE", to the
+  Preclassic collapse of 100–200 CE. The description defines the span. Sharer and Traxler date its first settlement
+  to about 1000 BCE.
+- **`p1-nixtun-chich`** (−800 to −100): from the town's replanning about 800 BCE. The end is approximate, as Stuart
+  says only "well into the Late Preclassic". The point is approximate too: neither OSM nor Wikipedia lists the site.
+- **`p1-la-corona`**, **`p1-el-peru-waka`**, **`p1-san-bartolo`**, **`p1-oxkintok`**, **`p1-el-mirador`** and
+  **`p1-naranjo`**: coordinates from published listings, as OSM has no site entry; no `modern_place`.
+- **`p1-xultun`** (listings give whole minutes only), **`p1-la-sufricaya`** (about a kilometre from Holmul) and
+  **`p1-el-palmar-embassy`** (El Palmar near the modern village): approximate points.
+- **`p1-ucanal`**: OSM's Ucanal on the Mopan River, south of Naranjo, which fits Stuart. One listing puts it near
+  Sayaxché, which does not fit the texts.
+- **`p1-copan-king-executed`**: the capture site is unknown, so the point marks Quirigua. **`p1-pomona`**: Pipa' is
+  placed "near Pomona", as Stuart says.
+- **`p1-aguateca`** (end about 810) and **`p1-cancuen`** (the massacre about 800): dates from the excavators, not
+  Stuart.
+- **`p1-yaxha`** (710–799) covers the events described, not the life of the site.
+- **`p1-teotihuacan`** (3.5 km) and **`p1-quirigua`** (4.0 km) are farther from their geocoded matches than most; both
+  notes explain why.
+- **Overlap with era 2**: **`p1-teotihuacan`** (to 650), **`p1-tonina`** (to 909), **`p1-uxmal`** and
+  **`p1-chichen-itza`** cover only the time before 900; era 2 takes up their later history.
+
+### Routes
+
+- **`p1-entrada`** (378): only the last two stops are dated (El Perú Stela 15 and Tikal Stela 31). West of Waka' the
+  line is a sketch along the Gulf lowlands.
+- **`p1-yaxkukmo-journey`** (426–27): dated from Altar Q; the line across the Isthmus and the highlands is a sketch.
+- **`p1-kanul-wars`** (562–657): each line runs from the Kanul seat of the time to the defeated kingdom; where the
+  battles were fought is mostly unknown.
+- **`p1-tikal-resurgence`**, **`p1-caracol-stairway`**, **`p1-wakjalam-chanlem`** and **`p1-el-palmar-embassy`**: the
+  lines show direction only. Lady Wakjalam Chanlem may have travelled by way of Calakmul.
+- **`p1-mirador-causeways`**: only the roads to Nakbe and Tintal, drawn straight.
+- **`p1-coba-yaxuna-sacbe`** (600–780): Stuart does not date it; the archaeological literature puts its building
+  about 600–700.
+
+### Not mapped
+
+- **Cival**: the only geocode was doubtful, and the site adds little beyond Nakbe and Nixtun Ch'ich'.
+- **Santa Rosa Xtampak, Lamanai, Santa Elena, Chochkitam, Yo'okop, Ichkabal, Pol Box, Kinichna and El Resbalón**:
+  minor in the book. The Kanul satellites are named in **`p1-dzibanche`**'s note.
+- **Hixwitz (Zapote Bobal)**: its place is uncertain. **El Zotz**, **Ixlu**, **Balamnal**, **Kabah** and **Nohpat**
+  are named in other features' text.
+- **Nunujolchahk's wanderings** (Tikal, Yaxha, Palenque, Hixwitz): too uncertain to draw as a route.
+- **The Uxmal–Kabah sacbe**: mostly after 900.
+
+### Cards
+
+- 230 cards: 210 fact and 20 map (9%); 64 core (28%). All cite Stuart.
+- Two writers' decks (Preface to ch. 5, and chs. 6–11) were merged into 308 cards. The checker deleted 78: duplicates
+  from the merge, cards whose answers other prompts gave away, a contested answer (who attacked Palenque in 599),
+  trivia such as bare Long Counts and minor lords, and 8 map cards.
+- Three Appendix C cards have no chapter, since the appendix has no number in `books.json`:
+  **`classic-maya-base-date`**, **`classic-maya-coba-grand-count`** and **`classic-maya-goodman`**. A fourth was
+  deleted as a duplicate.
+- **Overlap with era 2**: this deck keeps the cards on Uxmal and the Puuc, Chichen's name, the Sacred Cenote,
+  K'ahk'upakal, Tonina, Teotihuacan, the tzolk'in and the Calendar Round, and era 2 dropped its own. Era 2 keeps the
+  Chichen Itza map card.
+  - **`classic-maya-tonina-last-long-count`** no longer says "to 909", which answered
+    **`postclassic-last-long-count-year`**.
+- **Map tolerances**, set below the distance to the nearest site a reader could confuse:
+  - **`classic-maya-where-yaxchilan`** 20 km (Bonampak is 24 km away; the river border helps).
+  - **`classic-maya-where-copan`** and **`classic-maya-where-quirigua`** 25 km (49 km apart);
+    **`classic-maya-where-izamal`** 25 km (Chichen Itza, 54 km).
+  - **`classic-maya-where-tikal`** 30 km (Naranjo, 41 km), **`classic-maya-where-calakmul`** 30 km (El Mirador,
+    41 km), **`classic-maya-where-caracol`** 35 km (Naranjo, 43 km).
+  - **`classic-maya-where-palenque`**, **`classic-maya-where-tonina`**, **`classic-maya-where-coba`** and
+    **`classic-maya-where-cancuen`** 30 km; **`classic-maya-where-ek-balam`** 40 km (Chichen Itza, 51 km).
+  - **`classic-maya-where-uxmal`** 40 km (only minor Oxkintok is inside); **`classic-maya-where-dzibanche`** 50 km
+    (Río Bec, 70 km).
+  - Aguada Fénix, Izapa, Chiapa de Corzo, Kaminaljuyu, Teotihuacan and Comalcalco keep the default 100 km, as nothing
+    confusable lies within it.
+  - Map cards for San Bartolo (Xultun 7 km away), Nixtun Ch'ich', Naranjo, El Mirador, El Perú, Dos Pilas (Aguateca
+    10 km away) and Bonampak were deleted as pixel hunts, and Chichen Itza's as a duplicate of era 2's.
+- **`classic-maya-pakal-tomb`** asks who reached the tomb (Alberto Ruz), as most accounts say, and gives Stuart's credit
+  to the mason Juan Chablé in the explanation.
+- **`classic-maya-four-heavens-title`**: *chan* means both "sky" and "four", so the answer covers the four quarters of
+  the sky and their kings.
+
+### Stuart's own readings
+
+The cards attribute these to Stuart, and their explanations give the other views:
+
+- **Kalomte' as "plant-maker"** (**`classic-maya-kalomte-meaning`**): others read a military title. "Axe-bearer" was
+  dropped as a distractor because it is too close to that reading.
+- **Teotihuacan's kings** (**`classic-maya-teotihuacan-kings`**) and **Spearthrower Owl as its ruler**
+  (**`classic-maya-spearthrower-owl`**): Cowgill, Manzanilla and others favour shared rule. **`p1-teotihuacan`** says
+  so.
+- **The Winte'nah at Teotihuacan**, perhaps the Sun Pyramid (**`classic-maya-winte-nah`**): others place it at the
+  Ciudadela or doubt it was at Teotihuacan at all.
+- **Izapa's imagery as lowland Maya in origin** (**`classic-maya-izapa`**): many treat Izapan as an independent style.
+- **A "pre-dynastic" Preclassic** (**`classic-maya-predynastic`**): Freidel and Schele saw sacred kingship already in
+  Late Preclassic art.
+- **The Red Queen as Pakal's wife, Lady Tz'akab Ajaw** (**`classic-maya-red-queen`**): the usual identification, but
+  debated; the card says "probably".
+- **Caracol as Yaxk'uk'mo''s home** (**`classic-maya-yaxkukmo-from-caracol`**, **`classic-maya-copan-founder`**,
+  **`p1-copan`**): from a title on Stela 63. Strontium isotopes show only an upbringing in the central lowlands.
+- **The Puuc masks as the Water Serpent** (**`classic-maya-puuc-masks-water-serpent`**): others see Chahk or mountains.
+- **Ajaw from "one who sows"** (**`classic-maya-ajaw-sower`**): "one who shouts", another proposed origin, is kept out
+  of the distractors.
+
+### Differences from other scholarship
+
+- **Aguada Fénix.** Stuart: 2.8 million m³, the largest construction "in all of Mesoamerica". Inomata et al. (2020):
+  3.2–4.3 million m³, the largest "in the Maya area"; Cholula's pyramid is probably larger.
+  - **`p1-aguada-fenix`** and **`classic-maya-aguada-fenix-lidar`** use Inomata's wording; the note gives Stuart's.
+- **Tikal's defeat in 562.** Stuart and current readings credit Kanul, probably under Sky Witness; older readings
+  credited Caracol (**`classic-maya-tikal-defeated-562`**, **`p1-caracol`**).
+- **The attack on Palenque in 599.** Stuart credits Sky Witness; Martin and Grube give both Palenque attacks (599 and
+  611) to Scroll Serpent, whose accession Stuart's own timeline puts in 579. In **`p1-kanul-wars`**; no card asks it.
+- **Ik'a'.** Stuart places the kingdom at Tayasal on Lake Petén Itzá; it is usually put at Motul de San José, on the
+  lake's north shore (**`p1-ceibal`**, **`p2-tayasal`**).
+- **Ilopango.** Stuart follows 431 (Smith et al. 2020); Dull et al. (2019) argued for 539/540 (**`p1-ilopango`**,
+  **`classic-maya-ilopango-eruption`**).
+- **Lady Wakjalam Chanlem's husband.** Stuart names K'ahk' Ubalaw Chanchahk; Martin and Grube leave him unknown. No
+  card names him.
+- **The Caracol stairway at Naranjo**, reset out of order to erase the record of defeat: a widely shared reading, but
+  a reading (**`p1-caracol-stairway`**).
+
+### Names
+
+- **Tok' K'awil or K'awil Tok'.** Stuart writes the Kanul king of 698–736 both ways (Tok' K'awil in ch. 7, K'awil
+  Tok' in chs. 9–10, both in the timeline). The atlas uses Tok' K'awil, Martin and Grube's form, and gives the other
+  once in **`classic-maya-calakmul-structure-1`** and once in **`p1-el-palmar-embassy`**.
+- **Mutul and Kanul** are dynasties named by their emblem glyphs, not cities: Mutul is Tikal's royal house, and Kanul
+  ("Place of Snakes", the Snake dynasty) sat first at Dzibanche and from 635 at Calakmul
+  (**`classic-maya-emblem-glyphs`**, **`classic-maya-dzibanche-original-kanul`**, **`classic-maya-calakmul-capital-635`**).
+
+### Apparent errors in the book
+
+- Ch. 4 credits the jade mask with the sakhun headband to "Burial 48", a few lines after saying Burial 85. Burial 48
+  is the tomb of Sihyaj Chan K'awil. No card depends on it.
+- Ch. 4 gives the k'atun ending 8.6.0.0.0 as both 156 and 159 CE. It is 159, as the timeline has it.
+- Landa's *Relación* is said to have been found in Madrid in 1862 (ch. 1) and in 1860 (ch. 2). The usual account is
+  1862 (Brasseur, published 1864).
+- The number of dynasties is given three ways: "a dozen or so lineages" (Preface), "more than thirty individual royal
+  lines" and "about two dozen" (ch. 4). No card asks it.
+- Appendix C gives a bak'tun as "202 tuns" for 20² (400) tuns, and Coba's top unit as "2021" for 20²¹ years: lost
+  superscripts.
+- Ch. 11 calls the stela of 810 before Tikal's Temple III "Stela 29". It is Stela 24, with Altar 7; Stela 29 is the
+  early stela of 292. **`classic-maya-tikal-810-stela-smashed`** gives no number.
+- Ch. 7: "13 k'atun (260 year)". Thirteen k'atuns are 260 tuns, about 256 years; **`classic-maya-temple-i-anniversary`**
+  says about 256.
+- Timeline, the 1697 row: k'atun 8 Ahau given as 12.1.0.0.0, which falls in 1638. The k'atun ending of 1697 is
+  12.4.0.0.0 (see era 6).
+- Timeline: K'ahk'uti'witz' K'awil's birth is listed under 605; 9.8.11.6.19 is 12 November 604, as ch. 9 says.
+- Timeline: K'ankitam's accession is written 9.1.2.2.17 (October 457); the usual 9.1.2.17.17 is 9 August 458.
+  **`classic-maya-kankitam`** follows 458.
+- Timeline: K'inich Tatab Jol's accession (526) is written 9.5.11.8.16, which is 545; 9.4.11.8.16 gives 526.
+- Timeline: the bak'tun ending 9.0.0.0.0 is put in 436; it is 11 December 435, as ch. 5 says.
+- Timeline: Bajlaj Chank'awil's birth is given as 26 October 625; 9.9.12.11.2 is 16 October 625.
+- Other dates where the text and the Long Count disagree:
+  - Tilom's capture of T'ulchihk: 783 in ch. 8, 759 by the Long Count (in **`p1-yaxchilan`**'s note).
+  - Naranjo's attack on Yaxha: 16 July 799 in the text, 21 February 799 by the Long Count.
+  - La Sufricaya: 16 January 379, "a year" after the Entrada; the Long Count gives 15 January.
+  - The first Kanul princess at La Corona: 520 in the text, 518 by the Long Count (in **`p1-la-corona`**'s note).
+- Dates given two ways in the text: Tumyohl K'inich's accession at Caracol (618 and 619; the Long Count gives 618);
+  K'ahk'yipyaj's accession (744 and 749); Yaxpasaj's accession (762 and 763; cards use 763); Yaxchilan's founder
+  (358 in ch. 8, 359 in the timeline; **`classic-maya-pachan-origin`** says "perhaps 359").
+- Ch. 4 has Scroll Serpent reign "after 583"; the timeline puts his accession in 579.
+- Stuart gives 15 km for the causeway from El Mirador to Tintal; the sites are about 20 km apart
+  (**`p1-mirador-causeways`**).
+- Chichen Itza's dated texts are 860–890 in ch. 10 and 850–890 in ch. 12 (see era 2).
+  **`classic-maya-chichen-text-dates`** answers "the later 800s" and gives both spans.
+
+## Era 2: Postclassic Mesoamerica (900–1428)
+
+Written from Stuart, *The Four Heavens* (ch. 12 to "The Mayapan Confederacy", the end of ch. 10 and the pages on Tulan
+in ch. 13), and Townsend, *Fifth Sun* (Introduction, ch. 1 and ch. 2 up to 1428), then checked against the chapter
+text by a second reader. 37 features and 131 cards.
+
+### Territories (all schematic)
+
+- **`p2-chichen-domain`**: drawn over the northern lowlands where Chichen-style building and Sotuta pottery are found
+  (Sharer and Traxler). It marks a sphere of influence, not a border.
+- **`p2-mayapan-league`**: roughly the provinces that Roys (1957) lists as once tied to Mayapan. Cozumel and the east
+  coast are inside only because their late art and building follow Mayapan's.
+- **`p2-chontal-lowlands`**: the Chontalpa of Tabasco, the Laguna de Términos and Acalan, after Scholes and Roys (1948).
+  Its link to Chichen Itza is a hypothesis.
+- **`p2-tepanec-domain`**: the Basin of Mexico and the Toluca valley, after Carrasco (1999) and Santamarina Novillo
+  (2006); Townsend gives no outline.
+  - The northern edge stops at about 20°N so as not to make Tula Tepanec.
+  - Chalco, which resisted for long periods, is inside and may not belong.
+- **`p2-lake-texcoco`**: the 1519 shore of `e1-lake-texcoco`, kept because the lake levels of the 1300s are not known
+  well enough to redraw it. The island is a smaller, schematic islet, with no dike (1449) and no causeways yet.
+  - Chapultepec, Tlacopan and Xochimilco sit just inside the water, as in the conquest era.
+
+### Dates and places
+
+- **`p2-chichen-itza`** (900–1100): Stuart dates the end of Chichen's dominance "around 1100 or 1200, perhaps even
+  earlier" and gives 800–1200 for its whole career. 1100 follows his remark that nearly all its building predates it.
+- **`p2-mayapan`** and **`p2-mayapan-league`** (c. 1200–1441): both dates are from Stuart's timeline. Other authorities
+  put the fall as late as about 1461.
+  - The fall comes 13 years after the era ends. It stays here because era 3's map stops at 91.5°W and leaves out
+    Yucatán; so do the cards **`postclassic-mayapan-fall`** and **`postclassic-cocom-sotuta`**.
+- **`p2-tenochtitlan`** (c. 1325): Townsend says only "the mid-1300s"; 1325 is the Codex Mendoza's year Two House.
+  Marked approximate.
+- **`p2-tlatelolco`** (1337): the conventional year (Smith); Townsend gives none.
+- **`p2-acamapichtli`** (1370–1376): Townsend has "the middle of the 1300s", the Annals of Cuauhtitlan the 1370s, the
+  usual king lists 1372 or 1375–76.
+- **`p2-cuernavaca`** and **`p2-tlacopan`** start in 1391 to cover Huitzilihuitl's reign as variously given.
+- **`p2-tepanec-war-texcoco`** (1414–1418) and **`p2-nezahualcoyotl-flight`** (1418): the years come from Alva
+  Ixtlilxochitl's Texcocan chronology, not from Townsend (see below).
+- **`p2-tepanec-crisis`** (1426–1427): the annals disagree on where Chimalpopoca died, so the point marks Azcapotzalco
+  as the source of the crisis.
+- **`p2-chapultepec-1299`**: Townsend gives the year (Two Reed; one teller preferred One Rabbit) but no place.
+  Chapultepec comes from the Mexica annals (Smith, Boone).
+- **`p2-tayasal`**: on Flores island, the site of the later Itza capital. The Classic ruins Stuart calls Tayasal are a
+  few hundred metres away on the mainland. The span 900–1441 stands for the Itza homeland.
+- **`p2-xicalango`**: placed by hand near Punta Xicalango, as the pre-Hispanic town is not located and OpenStreetMap
+  lacks the village; no `modern_place`. The 1250 start is an estimate. Era 3's **`p3-xicallanco`** is 5 km away.
+- **`p2-cozumel`**, **`p2-tulum`** (from 1200) and **`p2-qumarkaj`** (from about 1400, after Carmack): the starts are
+  approximate. Tulum is in neither book and is there for orientation. Ix Chel on Cozumel comes from Landa.
+- **Long Count dates** (Martin–Skidmore), recomputed by the checker: Tonina's 10.4.0.0.0 = 16 January 909
+  (**`p2-tonina`**); the Uxmal ballcourt 11 January 905 and the Osario 9 May 998 (in notes); Mayapan Stela 1 = 13 April 1441.
+- **`p2-sacred-cenote`**: the checker corrected the description: only the jades are early; the gold and the human
+  victims came later.
+
+### Routes
+
+- **`p2-itza-move-north`**: Stuart's hypothesis, undated and unlocated. A straight line from Lake Petén Itzá to Chichen,
+  given 900–1200 because he says only "during the Postclassic era". Labelled as his view.
+- **`p2-twin-tollans`**: not a journey anyone made. It runs along the Gulf lowlands because Stuart (ch. 12 n. 4) and
+  Martin point to Tabasco and Veracruz, and it has no arrow because the direction of influence is disputed.
+- **`p2-nahua-migrations`**: a general direction only, starting at the map edge on purpose.
+- **`p2-mexica-migration`** (c. 1250–1325): stations after the Codex Boturini and Codex Aubin (Boone 2000). Townsend
+  names only Culhuacan and the island.
+
+### Not mapped
+
+- **Aztlan, Chicomoztoc and Tulan Zuyua**: mythical or unlocatable. Townsend says Aztlan cannot be found and the name
+  probably covers several migrations.
+- **Coatepec** (named in **`p2-mexica-migration`**'s note), **Tizaapan**, **Coyoacan** (Maxtla's seat before 1426) and
+  **Chakanputun/Champotón**: unlocated, unnamed by Townsend, or in neither book.
+- **Mani, Sotuta and the Itza return to the Petén**: after 1441 and outside era 3's map. **Iximche'** (c. 1470) and the
+  K'iche' expansion: after 1428.
+- **The Itza kingdom as a territory**: it ruled the central Petén only from the late 1400s; era 6 draws it
+  (**`e3-itza-kingdom`**).
+- **Ek Balam, Coba, Xultun, the Olmecs, Monte Albán, Cuicuilco and Alta Vista**: before 900 or in era 1. Alta Vista would
+  also need a wider map.
+- **The war on Azcapotzalco, Itzcoatl's book burning, the Flower Wars and the Chalco war**: after 1428, in era 3.
+
+### Cards
+
+- 131 cards: 123 fact and 8 map (6%); 35 core. Stuart 49 (mostly ch. 12), Townsend 82 (Introduction, chs. 1–2).
+- The checker deleted 29 of the writer's 160 cards:
+  - 14 on Stuart's ch. 10 and the calendar, which era 1's deck already asks (Uxmal, the Puuc, Chichen's name, the
+    cenote, K'ahk'upakal, the 260-day count, the 52-year round, and map cards for Tonina, Uxmal and Teotihuacan).
+  - 12 that other decks already ask (chinampa, tlatoani, Chichimec, the name Tayasal, Alvarado Tezozomoc, Cholula's
+    and Culhuacan's places, among others), and one that duplicated era 3's question on Itzcoatl's allies.
+  - A quotation-attribution card, and one on Chalchihuitl (c. 500, unmapped, resting on Townsend's "jade mine").
+- **The xiuhpohualli**: **`postclassic-xiuhpohualli`** is kept and the identical card in the expansion deck deleted.
+- **Three distractors changed because they answered era 3 cards:**
+  - **`postclassic-acamapichtli`** now asks what his name means; its old glossed distractors included Itzcoatl's
+    "Obsidian Snake" (**`triple-alliance-itzcoatl-name`**).
+  - **`postclassic-moctezuma-elder`** no longer offers "Tlacaelel, later the cihuacoatl", which answered
+    **`triple-alliance-cihuacoatl`** and was arguably right (Durán makes Tlacaelel Moctezuma's brother).
+  - **`postclassic-fallen-comet`** lost its name glosses; one gave Axayacatl as "Water Face", where
+    **`triple-alliance-axayacatl-name`** says "Water Beetle". The literal etymology supports both.
+- **Distractors that were older scholars' views** were replaced on **`postclassic-gulf-coast-origin`**,
+  **`postclassic-itza-homeland`**, **`postclassic-first-revelation`**, **`postclassic-teotihuacan-fall`**,
+  **`postclassic-why-mexica-lieutenants`**, **`postclassic-runaway-wife`** and **`postclassic-dawn-canoes`**.
+- **`postclassic-trade-north`**: Townsend says New Mexico and Arizona, not Utah; the explanation names tropical
+  feathers, as macaws are attested at Pueblo Bonito and jade hardly.
+- **Cross-era overlaps kept**: **`postclassic-cuernavaca-where`** and **`expansion-cuernavaca`** (same point);
+  **`postclassic-tonina-last-long-count`** and era 1's **`classic-maya-tonina-last-long-count`**;
+  **`postclassic-putun-chontal`** and **`conquest-chontal`** (same answer, different questions).
+- **Map tolerances**:
+  - **`postclassic-azcapotzalco-where`**: 5 km, so that a pin on Tenochtitlan (7.8 km) is wrong; Tlacopan (2.8 km)
+    still counts.
+  - **`postclassic-mayapan-where`**: 20 km, to exclude Maní (28 km).
+  - Map cards are 6% of the deck, under the 8–12% aim. Every other place the books support is carded in another
+    era or lies within a few km of one that is.
+
+### Differences between the books
+
+- **The foreigners at Chichen Itza.** The older model (Tozzer) has Toltecs from Tula invading. Stuart is reluctant to
+  call them Toltec, suggests some "Toltec" forms predate Tula's, and follows Martin in looking to the Gulf coast.
+  - Townsend mentions Chichen only in passing. The atlas follows Stuart, hedged, and names the older view
+    (**`p2-chichen-itza`**, **`postclassic-not-toltec`**, **`postclassic-old-new-chichen`**).
+- **Who the Itza were.** Thompson and Roys made them Chontal "Putun" from the Gulf coast; Stuart makes them Petén Maya
+  from Lake Petén Itzá. **`p2-itza-move-north`** and **`postclassic-itza-homeland`** give his view as his.
+- **Tula.** Townsend: a real but brief, modest city, and "Tula" in the migration stories largely a symbol. Stuart: Tollan
+  an idea that several cities filled. Compatible; **`p2-tula`** gives both, and **`postclassic-tula-symbol`** and
+  **`postclassic-tollans`** each follow their own book.
+- **The name Teotihuacan.** Townsend: "the place of those who had great gods"; usually "where the gods were made".
+  **`postclassic-teotihuacan-name`** asks for hers and does not use the usual one as a distractor.
+- **Teotihuacan's fall.** Townsend dates the revolt about 650; archaeologists put the burning between about 550 and
+  650. Both are in **`p2-teotihuacan`** and **`postclassic-teotihuacan-fall`**.
+- **Mayapan.** Stuart's "Wall of Maya" against the common "banner of the Maya" (**`postclassic-mayapan-name`**). The
+  Chilam Balam books put its founding in the 1300s, archaeology about 1200; the atlas follows the archaeology
+  (**`postclassic-mayapan-founded`**). The fall: 1441 (Stuart, and Landa's 120 years) or as late as about 1461.
+- **The founding of Tenochtitlan.** Townsend: "the mid-1300s". Codex Mendoza: 1325. Gillingham's Introduction has the
+  Mexica settle the swamps in the thirteenth century. The atlas uses c. 1325 (**`postclassic-tenochtitlan-when`**).
+- **Acamapichtli**: Townsend mid-1300s, Smith and Davies 1372, the Codex Mendoza 1375–76.
+- **Huitzilihuitl's reign**: Townsend 24 years; the Codex Mendoza 21 (1396–1417). **`postclassic-huitzilihuitl-reign`**
+  asks for Townsend's figure.
+- **Chimalpopoca's mother.** Townsend, after Chimalpahin, makes her a Tlacopan noblewoman. Durán and the Crónica
+  Mexicayotl make her Ayauhcihuatl, Tezozomoc's daughter, so Chimalpopoca was Tezozomoc's grandson.
+  - The atlas follows Townsend, attributed (**`p2-tlacopan`**, **`postclassic-tlacopan-wife`**).
+- **Chimalpopoca's death**: Townsend 1426, many chronologies 1427 (**`postclassic-chimalpopoca-death`**).
+- **The Tepanec war on Texcoco.** Townsend gives no year and implies the 1420s; Alva Ixtlilxochitl and most modern
+  accounts have 1414–1418. The atlas follows 1414–1418 (**`p2-tepanec-war-texcoco`**, **`postclassic-dawn-canoes`**).
+- **Tezozomoc's accession**: Townsend 1370; others differ by a few years. The atlas follows her (**`p2-azcapotzalco`**,
+  **`postclassic-tezozomoc`**).
+- **Tlacaelel's mother.** Chimalpahin gives him a different mother from Moctezuma I's; some accounts make the two full
+  brothers.
+
+### Apparent errors in the books
+
+- Townsend (ch. 1) gives Teotihuacan a peak of "fifty thousand"; the usual estimates (Millon and others) are about
+  100,000–125,000. Not used.
+- Townsend (ch. 1) has Xitle bury Cuicuilco in "the first century CE"; recent dating puts the eruption about 245–315
+  CE. **`postclassic-cuicuilco`** asks only what destroyed the city.
+- Townsend (ch. 1) calls Alta Vista (Chalchihuitl) a jade mine through which Chaco traded. The local green stones were
+  not jade, and Alta Vista had largely declined before Chaco's peak.
+- Townsend (ch. 2): "in the 1420s war had not really come" sits badly with the 1418 date of the Texcocan chronology she
+  follows for the dawn canoe attack. Perhaps loose wording.
+- Stuart (ch. 12) twice dates Cortés at Tayasal to 1524; his timeline's 1525 is right (see era 5).
+- Stuart (ch. 12) gives Chichen's building span as 250 years and, a few paragraphs on, 300.
+  **`postclassic-chichen-compressed`** answers "about 250 to 300 years".
+- Stuart dates Chichen's Puuc-style texts 860–890 in ch. 10 and 850–890 in ch. 12. **`postclassic-old-new-chichen`**
+  says "the later 800s".
+- Stuart (ch. 12): "Late Peten Itza" for Lake Petén Itzá.
+
+## Era 3: The Triple Alliance (1428–1519)
+
+Written from Townsend, *Fifth Sun* (ch. 2 from the death of Tezozomoc, ch. 3 and the Appendix), and Gillingham's
+Introduction and the opening of ch. 1, then checked against the text by a second reader. 39 features and 147 cards.
+
+### Territories (all schematic)
+
+- **The growth rings** (**`p3-growth-itzcoatl`**, **`p3-growth-moctezuma-i`**, **`p3-growth-axayacatl`** with Tizoc,
+  **`p3-growth-ahuitzotl`**, **`p3-growth-moctezuma-ii`**) each show what one reign added. They are drawn after
+  Hassig's (1988) conquests by ruler, the Codex Mendoza's conquest lists and Berdan et al. (1996).
+  - Towns rebelled and were reconquered, and the annals credit some conquests to different reigns, so the lines
+    between rings are only indicative.
+  - The outer edge is **`e1-triple-alliance`**, so all five rings together equal era 4's empire of 1519.
+  - The Gulf lowlands (Cuetlaxtlan, Tochtepec) are split between Moctezuma I and Ahuitzotl.
+  - The Valley of Oaxaca goes to Ahuitzotl, though Durán describes a first conquest of Huaxyacac under Moctezuma I.
+  - Moctezuma II's additions (the western Mixteca and the Mixe–Zapotec sierra) are hand-drawn.
+- **`p3-flower-war-states`**: era 4's Tlaxcala widened to take in Huexotzinco, Cholula and Atlixco, which era 4 leaves
+  inside the empire. Huexotzinco fought Tlaxcala in the 1510s, and Cholula leaned to the Mexica by 1519.
+- **`p3-tarascan-state`**, **`p3-metztitlan`**, **`p3-tututepec`**, **`p3-yopitzinco`**, **`p3-lakes`** and
+  **`p3-dike-nezahualcoyotl`** reuse era 4's geometry, with the same uncertainties (see era 4).
+
+### Dates and places
+
+- **`p3-azcapotzalco`** (1428): the date most sources give. Townsend has Maxtla flee and vanish in 1431; others have
+  him killed. The checker changed "more than a year of fighting" to "a year or so" (Townsend: the sources vary).
+- **`p3-chalco`** (1455–65): Townsend's main war; other annals start the fighting in the 1440s.
+- **`p3-coixtlahuaca`** (1458) and **`p3-toluca-valley`** (1474–76) follow Hassig; the annals put the Toluca conquest
+  anywhere from 1472 to 1478.
+- **`p3-tarascan-defeat`** (1478–79): at Taximaroa (Ciudad Hidalgo); the battlefield is not known.
+- **`p3-tehuantepec`** (1496–97): from Burgoa's later chronicle. The point is the fortress of Guiengola.
+- **`p3-xoconochco`**: spans Ahuitzotl's reign, as the sources agree on no year. The point is the village of
+  Soconusco; the old head town is not located.
+- **`p3-atlixco`** (1500–10): an estimate for Gillingham's undated "first major war of the sixteenth century".
+  **`p3-huexotzinco`**: 1512–18.
+- **`p3-huasteca`**: a representative point at Tuxpan for campaigns whose battle sites are unknown.
+- **`p3-amaquemecan`** (1479, the Chalca Woman's Song): marks the singer's home; he performed in Tenochtitlan.
+- **`p3-texcoco`**: Nezahualcoyotl's installation is usually dated 1431; Townsend gives no year.
+- **`p3-templo-mayor`**: stages after Matos Moctezuma (Stage III with a glyph for 1431, Stage IVb for 1469). The
+  phases of the huei tzompantli (about 1486–1502) follow INAH reports, but no URL was checked, so none is given.
+  - Durán's 80,400 victims for 1487 are flagged as doubted.
+- **`p3-xicallanco`**: placed by hand at Punta Xicalango, since Nominatim cannot find the site and "Xicalango" matches
+  a village in Veracruz.
+
+### Routes
+
+- **`p3-chapultepec-aqueduct`** and **`p3-acuecuexcatl-flood`** (1499 or 1500): schematic, along the causeways (after
+  Mundy 2015).
+- **`p3-southern-causeway`**: the southern branches of **`e1-causeways`**, following the later Calzada de Tlalpan. The
+  decade of building is approximate.
+- **`p3-famine-one-rabbit`** and **`p3-pochteca-routes`**: schematic lines. The merchants' actual roads are not known.
+
+### Not mapped
+
+- **Itzcoatl's book burning, Tlacaelel and the cihuacoatl, the succession, the schools, courts and markets**: they
+  cannot be placed beyond "Tenochtitlan", so they are left to the cards. The burning is told in **`p3-tenochtitlan`**.
+- **Tepemaxalco** (the Toluca-valley town with Mexica wards), **Oztuma** (Ahuitzotl's garrison facing the Tarascans)
+  and **Ecatepec**: not placed confidently, or minor. Tepemaxalco is named in **`p3-toluca-valley`**.
+- **Cozumel**: off the era's map, and already mapped as **`e1-cozumel`** and **`p2-cozumel`**.
+- **Malinalco, Texcotzingo and the Stone of Tizoc**: not in the books.
+- **Mayapan's fall and the Maya world after 1428**: the map stops at 91.5°W. The fall is in era 2.
+
+### Cards
+
+- 147 cards: 139 fact and 8 map (5%); 35 core. Townsend 138 (ch. 2, ch. 3 and the Appendix), Gillingham 9.
+- The checker deleted 16 of the writer's 163 cards:
+  - 13 that era 2's deck already asks or gives away, among them Itzcoatl's mother, Nezahualcoyotl's refuge, calpolli,
+    macehualli, the xiuhpohualli and the cotton of Cuauhnahuac, and map cards for Azcapotzalco, Cuauhnahuac and
+    Xicallanco.
+  - A Tlacopan map card: at 3 km it could be answered only by pixel-hunting, as Tacuba is 2.8 km from Azcapotzalco.
+  - A Río de Banderas map card: the place is in neither book, at 50 km it was the same click as
+    **`conquest-veracruz-where`**, and its prompt gave away two conquest cards.
+  - A card on Cacama, which **`conquest-ixtlilxochitl`** gives away.
+- **Left out on purpose**:
+  - What the conquest deck already asks: altepetl, tlatoani, the pochteca, chinampas, the main gods, the Tarascan dead,
+    and map cards for Tenochtitlan, Tlatelolco and Texcoco.
+  - Map cards for Coixtlahuaca, Cuetlaxtlan, Huaxyacac and Tochtepec, which neither book discusses.
+  - Gillingham's claim that the Mexica told the Spaniards they had lived in the valley "for millennia": Cortés has
+    Moctezuma say they came from far away, so no distractor would be safely wrong.
+- **`triple-alliance-maxtla-fate`** says "the Tepanec king of Azcapotzalco", not Maxtla, so that it does not answer
+  **`postclassic-maxtla`**. It avoids "sacrificed" as a distractor, since Ixtlilxochitl has him sacrificed.
+- **Prompts that said "after the fall of Azcapotzalco"** were reworded to "from 1428" or "the war against Maxtla",
+  because they answered **`conquest-azcapotzalco`**.
+- **Map tolerances**:
+  - **`triple-alliance-chalco-where`** and **`triple-alliance-amaquemecan-where`**: 15 km, answerable from the Mexico
+    City label and the volcanoes.
+  - **`triple-alliance-atlixco-where`** and **`triple-alliance-huexotzinco-where`**: 15 km; the two are 28 km apart.
+  - **`triple-alliance-guiengola-where`** asks for Tehuantepec while the point is at Guiengola, about 12 km away;
+    the 75 km tolerance covers both.
+  - Map cards are 5% of the deck. Other places are too close to Tenochtitlan, not in the books, or carded elsewhere.
+- **`triple-alliance-enveloped`**: two distractors now share one half of the answer, since the Tarascan and
+  Tehuantepec map cards together gave it away.
+- **`triple-alliance-one-rabbit`**: the explanation no longer calls the rabbit a metaphor for ill fortune, which
+  Townsend does not say. **`postclassic-one-rabbit`** makes the answer guessable; minor.
+- **`triple-alliance-townsend-method`**: "Accounts written by Spaniards". She quotes Durán once (on the Huaxtecs),
+  which the explanation notes.
+- **`triple-alliance-gladiatorial`** spells Tlacaxipehualiztli (Townsend: Tlacaxipeualtli).
+  **`triple-alliance-nezahualpilli-age`** ("seven to nine") covers her figure and the variant she reports.
+- **`triple-alliance-toluca-where`** leaves out Tlatelolco's tribute in the Toluca valley, which Townsend mentions
+  but which would predate the main conquest of 1474–76 if Tlatelolco lost its kingship in 1473.
+- **Overlap with the conquest deck kept**: **`triple-alliance-huexotzinco-refugees`** (answer Huexotzinco) and
+  **`conquest-cholula-huexotzinco`**; **`triple-alliance-flower-wars-origin`** rules out a distractor of
+  **`conquest-4`**.
+
+### Differences between the books
+
+- **Tenochtitlan's population.** Townsend: at most about 50,000 on the island in the 1470s–80s, perhaps 100,000 with
+  the lakeshore, and 250,000 impossible. Gillingham: "hundreds of thousands". Smith: about 200,000 in 1519.
+  - **`p3-tenochtitlan`** and **`triple-alliance-island-population`** give Townsend's figure as hers.
+    **`e1-tenochtitlan`** says "well over 100,000".
+- **The alliance's partners.** Gillingham's Introduction names Texcoco and Tlatelolco. Townsend and most scholars name
+  Tlacopan, with Tlatelolco conquered in 1473. The atlas follows Townsend (**`p3-tlatelolco`**,
+  **`triple-alliance-third-partner`**, which has no Tlatelolco distractor).
+- **The empire's age.** Gillingham's Introduction dates it to "the turn of the sixteenth century"; his ch. 1 and
+  Townsend date independence from Azcapotzalco to 1428. The atlas uses 1428.
+- **The Zapotecs.** Gillingham: enveloped but not conquered. Berdan et al.: the Valley of Oaxaca held through
+  Huaxyacac, only the Isthmus independent. **`p3-huaxyacac`** follows Berdan; **`triple-alliance-enveloped`** is
+  worded as Gillingham's view.
+- **The two-channel aqueduct.** Townsend: rebuilt under Axayacatl. Durán and Berdan (2014): about 1466 under
+  Moctezuma I, built by Nezahualcoyotl. **`p3-chapultepec-aqueduct`** uses 1466 and gives both;
+  **`triple-alliance-two-troughs`** names no king.
+- **The famine.** Townsend: from 1454 for four more years. Durán, the annals and Hassig: 1450–54, One Rabbit the
+  worst, recovery in 1455. **`p3-famine-one-rabbit`** uses 1450–55.
+- **Tribute shares.** Townsend: the Mexica took the largest share. Carrasco's colonial sources: two-fifths each to
+  Tenochtitlan and Texcoco, one-fifth to Tlacopan. **`triple-alliance-tribute-share`** asks Townsend's view.
+- **Provinces.** Townsend: Moctezuma II set up 38, later 55. Berdan et al.: 38 tributary provinces plus some twenty
+  strategic ones, built over several reigns (**`p3-growth-moctezuma-ii`**, **`triple-alliance-provinces`**).
+- **Chimalpopoca's mother**: Townsend's Tlacopan noblewoman against Durán's daughter of Tezozomoc (see era 2);
+  recorded in **`p3-tlacopan`**.
+- **Maxtla's fate.** Most sources: Azcapotzalco fell in 1428. Townsend: Maxtla fled and vanished in 1431. Others: he
+  was killed. **`triple-alliance-maxtla-fate`** follows Townsend and says so.
+- **The return of Chalco's kings.** Townsend: under Axayacatl. The Annals of Cuauhtitlan count 21 years of outside
+  rule after 1465, about 1486, under Tizoc. **`triple-alliance-song-outcome`** says only "eventually".
+- **The Tarascan defeat.** Gillingham: 1478, about 20,000 dead. Others: 1479. Townsend does not mention it.
+- **The Flower Wars.** Townsend: a stalled conquest turned into ritual. Durán: an arrangement to supply victims after
+  the famine. **`triple-alliance-flower-wars-origin`** asks Townsend's and avoids Durán's as a distractor.
+- **The execution of 1498.** Townsend puts it "just before" Moctezuma II took office, which was in 1502
+  (**`p3-texcoco`**).
+- **Ahuitzotl's death.** Gillingham doubts the lintel story and suspects murder after the flood; others tie it to a
+  head injury in the flood (**`triple-alliance-ahuitzotl-death`**).
+
+### Apparent errors in the books
+
+- Townsend (ch. 3 n. 27): 250,000 people on 5.4 square miles is about 46,000 per square mile, not 48,000; and her
+  figure of 67,000 for Manhattan undercuts her argument. The main text says 5.5 square miles.
+- Townsend (ch. 3) has the observers of 1518 watch strangers ride horses; Grijalva seems to have carried none. Noted
+  on **`p3-banderas-1518`**; **`triple-alliance-1518-observers`** leaves horses out.
+- Townsend (Appendix) calls the friar "Bartolomé" de Sahagún; he was Bernardino (**`triple-alliance-cantares`**).
+- Townsend (ch. 2 n. 57) dates Gibson's *Tlaxcala in the Sixteenth Century* to 1954; it was published in 1952, as
+  **`p3-flower-war-states`** cites it.
+- Townsend (ch. 2) puts Xicallanco "near to where the Olmecs had once lived"; it is about 150 km east of La Venta.
+  Loose rather than wrong.
+- Gillingham (Introduction) names Tlatelolco as a junior partner and dates the empire to the turn of the sixteenth
+  century (see above).
+
+## Era 4: Conquest (1519–1521)
 
 ### Territories (all schematic or approximate)
 
@@ -124,7 +655,81 @@ supports the existing features; Gillingham is added as a source on 24 of them. O
   - He places the outbreak of smallpox at Chalco at the end of September 1520. Most accounts trace it from
     Cempoala to Tenochtitlan in October.
 
-## Era 2: Expansion and early colony (1521–1600)
+### Townsend and Stuart pass (*Fifth Sun*, 2019; *The Four Heavens*, 2026)
+
+Read: Townsend chs. 4–5 with their notes. Added: 101 Townsend cards (5 of them
+map cards) and three features. Stuart is not used for this era.
+
+**Features added**
+
+- **`e1-coatzacoalcos`** (April 1519): Malintzin's homeland, which the fleet passed about three days after leaving
+  Potonchan. Marked at the modern city on the river mouth; her birthplace (Painala in Díaz) is not located.
+  Xicallanco is described in the note but not mapped, as it lies east of the era's map area.
+- **`e1-axayacatl-palace`** (8 November 1519 – 30 June 1520): the Spaniards' quarters, on the traditional site under
+  the Nacional Monte de Piedad. The note gives both views of when Moctezuma was made a prisoner (see below).
+- **`e1-tecoaque`** (1520): Zultepec–Tecoaque, where a Spanish convoy was captured and sacrificed (Townsend ch. 5
+  n. 27; INAH excavations). Precise for the site. Only the year is given: the capture came after Cortés went back
+  inland in June 1520, and the sacrifices seem to have gone on for months. The convoy's size varies and is not given.
+- Not mapped: Zoquipan and Xomolco (their places on the island are uncertain), the Tlaxcalan border wall (its line
+  is unknown) and Champotón 1517 (before the era and outside the map area).
+
+**Uncertain items**
+
+- **`conquest-tecoaque-where`**: tolerance 25 km, so that a pin on Texcoco (about 28 km away) is wrong.
+  **`conquest-iztapalapa-where`** (8 km) just excludes Tenochtitlan (9.3 km). A Tlatelolco map card was dropped
+  because the point is only 1.8 km from Tenochtitlan's.
+- **`conquest-narvaez-size`**: "about 800" follows Townsend ("at least eight hundred") and Cortés; other modern
+  accounts give 800–900 or more. The distractors are wrong under every estimate.
+- **`conquest-potonchan-horses`**: the "more than 220" Chontal dead is Cortés's first count, which Townsend follows on
+  purpose. Gómara raised it and Díaz gives 800. The explanation labels it as Cortés's.
+- **`conquest-farming-gap`**: "about 3,000 years" of full-time farming is Townsend's estimate and is labelled as
+  hers. Maize was domesticated about 9,000 years ago; settled farming villages date from about 2000–1500 BCE.
+- **`conquest-malinche-name`**: the explanation says the volcano La Malinche was named after her. This is the common
+  view but is not in Townsend.
+- **`conquest-toxcatl-god`**: Toxcatl was above all Tezcatlipoca's feast, but the Florentine Codex centres the 1520
+  festival in Tenochtitlan on the dough image of Huitzilopochtli, as Townsend does. Tezcatlipoca is not a distractor.
+- **`conquest-cuitlahuac-reign`**: the explanation says he "took power in 1520". Some sources have him leading the
+  Mexica while Moctezuma was still a prisoner.
+
+**Differences between the books**
+
+- **When Moctezuma was taken prisoner.** Gillingham, following Cortés and Bernal Díaz, says about a week after the
+  entry into Tenochtitlan. Townsend (ch. 5), following Francis Brooks (*HAHR* 75, 1995), argues that he governed
+  freely until news of Narváez came in spring 1520, and was then put in irons for about eighty days.
+  - **`conquest-kidnap`** and **`conquest-kidnap-pretext`** now attribute the early arrest to Cortés and Díaz.
+  - **`e1-meeting`** gives both views; **`conquest-hostage-trigger`** gives Townsend's and mentions the other.
+    **`e1-axayacatl-palace`**'s note gives both.
+- **The technology gap.** **`conquest-farming-gap`** (Townsend: the Old World's long head start in farming lies
+  behind the technology gap and the outcome) sits beside **`conquest-tech-least`** (Gillingham: the gap in military
+  technology was the least important Mexica disadvantage). Each card names its author, so both stand.
+- **How Cuauhtemoc was taken.** **`e1-tlatelolco-fall`** gives the Spanish account: captured on the lake while trying
+  to escape by canoe. Townsend (ch. 5 n. 61) says all the Indigenous annals have him going by canoe to surrender, and
+  doubts the Spanish version. **`conquest-cuauhtemoc-surrender`** asks what the annals say; **`conquest-fall-date`**
+  is true either way.
+- **Noche Triste losses.** Townsend: about two-thirds of the Spaniards, some 600, and 56 of about 80 horses.
+  Gillingham: about 900 (in **`e1-noche-triste`**'s note). Cortés: about 150 men and 45 horses. The feature keeps
+  "perhaps half"; no card asks a number, and **`conquest-narvaez-men-died`** gives Townsend's figure as hers.
+- **The Tlaxcalan emissaries.** **`conquest-hands`** (Gillingham) says Cortés cut off their hands. Townsend (ch. 4
+  n. 44, after Restall) reads this as fingers, since the men would otherwise have died. The card is unchanged.
+- **The ships.** **`conquest-3`** and **`e1-villa-rica`** say they were run aground and dismantled. Townsend (ch. 4
+  n. 40, after Restall 2018) says they were beached because they needed repair, not dismantled. Unchanged.
+- **Toxcatl.** **`conquest-toxcatl-why`** (Gillingham) has Tlaxcalans feed Alvarado a false story of a plot.
+  Townsend does not mention them; she doubts his claimed fear and suggests he meant to strike first. The two are
+  compatible. **`conquest-toxcatl-claim`** asks only what Alvarado claimed and gives both views.
+- **The end of the Tlaxcalan war.** **`conquest-tlaxcala-turn`** (Gillingham: a Mexica embassy reaching the
+  Spaniards) and **`conquest-tlaxcala-peace`** (Townsend: Malintzin calling out an offer of peace during a night raid)
+  are different emphases, and the second is attributed to Townsend.
+
+**Apparent errors in the books**
+
+- Townsend (ch. 5) dates Dürer's sight of the Mexica treasure in Brussels to July 1520; his diary puts it in late
+  August 1520. **`conquest-durer`** gives only the year.
+- Townsend (ch. 5) says the Tlaxcalans built twelve brigantines. Cortés and most sources say thirteen, which
+  **`e1-texcoco`** keeps. She may be counting differently.
+- Townsend (ch. 5 n. 60) cites Schwaller in "Americas 16, 2 (2009)"; it should be *The Americas* 66, no. 2. This
+  affects no card.
+
+## Era 5: Expansion and early colony (1521–1600)
 
 ### Territories (both schematic)
 
@@ -267,7 +872,7 @@ independent source:
 - **`e2-colegio-tlatelolco`** (6 January 1536): marked at Santiago Tlatelolco.
 - **`e2-tepeyac`**‡ (1556): dated by the Montúfar–Bustamante controversy of September 1556, the first secure
   documentation of the cult. The 1531 apparitions are given as tradition, first published in 1648–49 (Poole). The
-  Tonantzin link is attributed to Sahagún. The era-3 history of the cult is in the handoff file.
+  Tonantzin link is attributed to Sahagún. The era-6 history of the cult is in the handoff file.
 - **`e2-cuernavaca-marquesado`**‡ (1529–1547): sources give 2, 6 or 20 July 1529 for the grant, so only the year is
   shown. The 23,000 vassals figure is the usual one. The palace dates (core 1520s, completed 1535) are from INAH.
 - **`e2-mezquital`**‡ (1530–1600): Melville's thesis that sheep degraded the valley is influential but contested;
@@ -340,7 +945,82 @@ Descriptions extended from the book (with the existing sources):
   (already noted), or Velasco's 1557 preparations (not a contradiction with the 1564 sailing). The Juzgado General
   de Indios and the 1577 relaciones geográficas are not mappable.
 
-## Era 3: Mature colony (1600–1760)
+### Townsend and Stuart pass (*Fifth Sun*, 2019; *The Four Heavens*, 2026)
+
+Read: Townsend chs. 6–7 and ch. 8 up to 1600, with their notes; Stuart ch. 12 on the Spanish arrival in Yucatán and
+the Petén. Added: 63 cards (Townsend 55, Stuart 8; 5 of them map cards) and seven features. Cards go in the era of
+their date, so Chimalpahin's writing and the Itza conquest of 1697 are in era 6.
+
+**Features added**
+
+- **`e2-cuauhtinchan`** (1546–1560): Chimalpopoca (don Alonso de Castañeda), the 1546 lawsuit and the *Historia
+  Tolteca-Chichimeca*. The span is the usual dating of the manuscript; Townsend has him begin it after the lawsuit.
+- **`e2-amozoc-congregacion`** (1559): the burning of Amozoc when its people refused to move. Townsend gives both 1559
+  and 1558 (see below); **`expansion-amozoc`** says "late 1550s". The modern town may not be on the old site.
+- **`e2-olutla`** (1524): Malintzin's marriage to Jaramillo and her encomienda. Townsend makes Olutla her birthplace;
+  Díaz names Painala. **`expansion-olutla-gift`** says only "her home village".
+- **`e2-tlacopan-isabel`** (1526): Isabel Moctezuma's encomienda of Tlacopan. 1526 is the usual date; Townsend gives
+  no year.
+- **`e2-tribute-riot-1564`** (13 July 1564): placed in San Juan Moyotlan, as the tecpan's site in 1564 is uncertain.
+  The day is worked out from Townsend's narrative (the Thursday after Monday 10 July; checked for the Julian calendar).
+- **`e2-amaquemecan`** (1547–1593): from the 1547 hearing to Chimalpahin's entry into San Antonio Abad.
+- **`e2-nojpeten-1525`** (March 1525): Cortés meets Kanek'. The date follows Jones's (1998) reconstruction of the
+  Fifth Letter's chronology, not Stuart's text (see below).
+- Not mapped: Ajacán on the Chesapeake, where Paquiquineo had the Jesuits killed (outside every era's map area);
+  Tula; Tepeaca and Ecatepec, which are named only in descriptions.
+
+**Uncertain items**
+
+- **`expansion-paquiquineo`**: Townsend says he was taken in 1560, most accounts say 1561. The card says "1560 or
+  1561".
+- **`expansion-malintzin-death`**: "by early 1529" comes from the Mexico City council minutes cited by Townsend
+  (ch. 6 n. 44); some older works have her alive into the 1550s. The second wife's attempt to disinherit María
+  Jaramillo is not in Townsend but is well documented.
+- **`expansion-african-men-1570s`** (about 8,000 each, from the 1570 census): Townsend's figures, which she calls
+  debatable.
+- **`expansion-outsider-rulers`**: "the late 1560s" for don Francisco Jiménez. Townsend puts the decision in 1566;
+  Gibson dates his term 1568–73.
+- **`expansion-chalca-song`**: Townsend ties the Chalca Woman's Song to Quecholcohuatzin of Amaquemecan. Chimalpahin's
+  Seventh Relation is usually read as crediting Aquiauhtzin of Ayapanco. The card says only "a musician from Chalco".
+- **`expansion-martin-page`**: Townsend has Martín Cortés join Prince Philip's household as a page in 1528, when
+  Philip was an infant. The card says he grew up in it as a page, which is fair.
+- **`expansion-tizimin-katun`**: Stuart dates the k'atun ending 11.16.0.0.0 to 5 November 1539; the GMT correlation
+  (584283) gives 12 November Gregorian (2 November Julian). The card gives only the month.
+- **`expansion-coloquios`** (Gillingham) was reworded to ask what made Christianity foreign to the Mexica priests,
+  because **`expansion-colloquies-source`** and **`expansion-colloquies-reply`** now describe the 1524 debate itself.
+- Left out on purpose: Townsend's statement that Guzmán arrested Ixtlilxochitl of Texcoco in 1529 and that he died in
+  a Franciscan prison (not reconciled with other accounts), and her claim that until about 1600 more Africans were
+  brought to Mexico than anywhere else in the Americas (debatable; it would need checking against Slave Voyages).
+
+**Differences between the books**
+
+- **`e2-avila-conspiracy`**: Townsend (ch. 7), like Gillingham, says the Ávila brothers were hanged. The standard
+  accounts, and the atlas, say beheaded on 3 August 1566. No new card says how they died.
+- **`e2-cuauhtemoc-execution`**: the feature says the lord of Tlacopan was hanged with Cuauhtemoc. Townsend (ch. 6)
+  says at least one of his cousins, the ruler of Tlatelolco, and probably another noble. The names usually given
+  are Tetlepanquetzal of Tlacopan and Coanacoch of Texcoco. **`expansion-acalan`** and
+  **`expansion-cuauhtemoc-jokes`** name no companions.
+- **`expansion-cocoliztli-identity`**: Townsend (ch. 8) calls the 1576 epidemic "hemorrhagic smallpox". The card,
+  after the 2018 DNA study, says an enteric fever related to typhoid. No Townsend card asks what the disease was.
+- **The Juan Diego story.** In the Epilogue Townsend says it was set in 1528; the tradition, **`e2-tepeyac`** and
+  **`e3-guadalupe`** say December 1531. **`expansion-marcos-guadalupe`** says only that it was written down in the
+  seventeenth century.
+- **Velasco's death.** Townsend (ch. 7) gives 28 July 1564; the usual date is 31 July. **`expansion-go-home`** and
+  **`mature-colony-crises-parallel`** say only July 1564.
+- **Cortés at Nojpetén.** Stuart's text says 1524, his own timeline 1525. The atlas uses 1525
+  (**`e2-nojpeten-1525`**, **`expansion-nojpeten-1525`**).
+
+**Apparent errors in the books**
+
+- Stuart (ch. 12) dates Cortés's visit to Tayasal (Nojpetén) to 1524. His timeline (App. B) and the Fifth Letter give
+  1525.
+- Townsend (ch. 6) dates the burning of Amozoc to 1559 and, later in the chapter, to 1558.
+- Townsend (ch. 7) has the mestizo Martín Cortés "eight years old" when taken to Spain and, a few pages on, "just
+  seven" when he sailed in March 1528.
+- Townsend (ch. 7) says the Ávila brothers were hanged; they were beheaded.
+- Townsend (Epilogue) sets the Juan Diego apparition in 1528 rather than 1531.
+
+## Era 6: Mature colony (1600–1760)
 
 ### Territories
 
@@ -379,8 +1059,8 @@ Descriptions extended from the book (with the existing sources):
   defenders executed) are combined in one feature, dated 1692-09-14 to 1693-12-30.
 - **`e3-los-adaes`**: sources differ on whether it was the capital from 1721 or formally from 1729 (Handbook of Texas,
   "Los Adaes"), and on when it ceased to be (1770 in NPS, 1772 in the Handbook). Fact-check: it was shown as 1721–1772,
-  which ran into era 4, whose **`e4-los-adaes`** covers the abandonment (1773). It is now dated 1721 (the presidio's
-  founding), and the abandonment is left to era 4.
+  which ran into era 7, whose **`e4-los-adaes`** covers the abandonment (1773). It is now dated 1721 (the presidio's
+  founding), and the abandonment is left to era 7.
 - **`e3-monclova`**: a first settlement on the site dates from the 1570s; 1689 is Alonso de León's refounding as
   Santiago de la Monclova (standard, but not confirmed in a fetched source).
 - **`e3-fort-st-louis`**: the Handbook of Texas URL ("fort-st-louis") now only says the entry has moved; it was replaced
@@ -450,16 +1130,16 @@ Descriptions extended from the book (with the existing sources):
 
 ### Not mapped
 
-- **Real de Catorce** is left out: its silver was discovered about 1772–73, which belongs to era 4.
+- **Real de Catorce** is left out: its silver was discovered about 1772–73, which belongs to era 7.
 - **Mérida** has no separate city feature in this era. Yucatán appears through Campeche and the Itzá conquest.
 - **Martín de Ursúa's road** from Campeche to Petén (1695–97) is mentioned in **`e3-itza-conquest`** but not drawn; its
   route is not well enough documented to plot.
-- **The 1701–02 Kino journeys** to the Colorado delta and the **Anza expeditions** (1774–76, era 4) are mentioned only.
+- **The 1701–02 Kino journeys** to the Colorado delta and the **Anza expeditions** (1774–76, era 7) are mentioned only.
 - **La Bahía** (1722, moved to Goliad 1749) and the **Canary Islanders' villa of San Fernando** (1731) are mentioned in
   Texas features, not mapped separately.
 - **The 1740 Yaqui–Mayo revolt**, the **1660 Tehuantepec rebellion** and the **1690s Tarahumara risings** are not
   mapped as separate features.
-- **The galleon route** is drawn in era 2 and not repeated here.
+- **The galleon route** is drawn in era 5 and not repeated here.
 
 ### Sources
 
@@ -493,7 +1173,7 @@ Additions (‡ = book pass):
   (27 April 1737) and the 40,157 dead (Cabrera y Quintero, quoted by Gillingham, ch. 2) are given in the text and note
   without a fetched source for the exact day; Poole and Brading are cited from bibliographic knowledge.
 - **`e3-san-jose-del-cabo`**‡: founded 8 April 1730 (English Wikipedia, mission article). The galleon link follows
-  Gillingham (ch. 6) and Crosby. The 1769 transit-of-Venus observation (Gillingham ch. 8; Nunis 1982) lies in era 4's
+  Gillingham (ch. 6) and Crosby. The 1769 transit-of-Venus observation (Gillingham ch. 8; Nunis 1982) lies in era 7's
   years and is only mentioned.
 - **`e3-nayar-1722`**‡: "January 1722" follows Rojas Galván (Historelo) and the introduction to Güereca Durán (2022);
   no source checked gives the day. The geocoder's "Mesa del Nayar" (Youque'E) is about 33 km west of the coordinates
@@ -554,7 +1234,56 @@ Edits to existing features:
   geography; left out. The 1608 and 1611 conspiracy rumours are mentioned in `e3-conspiracy-1612`.
 - **The marquisate of Aguayo's estates in Coahuila** (ch. 6) are mentioned in `e3-los-adaes`, not drawn.
 
-## Era 4: Bourbon reforms (1760–1810)
+### Townsend and Stuart pass (*Fifth Sun*, 2019; *The Four Heavens*, 2026)
+
+Read: Townsend ch. 8 from 1600 and the Epilogue; Stuart ch. 12 ("The Last Kingdom") and ch. 13. Added: 38 cards
+(Townsend 25, Stuart 13; 2 of them map cards) and three features.
+
+**Features added**
+
+- **`e3-itza-kingdom`** (1600–1697, schematic): a rough freehand outline loosely based on Jones (1998), about
+  120 × 80 km around Nojpetén. It takes in Lake Petén Itzá, the Kowoj lakes to the east, Lake Sacpuy and the Tikal
+  area. Every edge is a guess; the west and north are generous.
+  - 1600 is only the era's start; Stuart has the Itza ruling the central Petén by the late 1400s.
+  - Nojpetén itself and its fall stay in **`e3-itza-conquest`**.
+- **`e3-san-antonio-abad`** (1608–1624): Chimalpahin's church at Xoloco. Marked at the present church on the old
+  causeway, not the building of 1591. The dates are those of his historical writing; he lived there from 1593.
+- **`e3-tlaxcala-annals`** (1650–1689): Zapata y Mendoza and the last xiuhpohualli. The decades are approximate.
+- Not mapped: the routes of Orbita, Fuensalida and Avendaño from Mérida to the Petén (no reliable line), and the
+  hospital where the dead of 1612 were buried (next to **`e3-conspiracy-1612`**).
+
+**Uncertain items**
+
+- **`mature-colony-orbita`**, **`mature-colony-kanek-reply`** and **`mature-colony-friars-katun`** say "late 1610s"
+  or "around 1618". Stuart puts Orbita's first trip, and a second with Fuensalida, in 1617; Jones (1998) puts the
+  visits in 1618 and 1619.
+- **`mature-colony-katun-8-ahau`**: the colonial Yucatec k'atun names do not map simply onto Long Count k'atun
+  endings. The card follows Stuart: 3 Ahau in 1618, and the prophesied change in 8 Ahau, in 1697.
+- **`mature-colony-indigenous-city-1610`** (20,000–25,000, from tributary counts): Townsend's estimate, which she
+  calls debatable.
+- **`mature-colony-kept-inside`**: Chimalpahin names María López as the accuser of fray Gerónimo de Zárate; Townsend
+  only implies that she was the victim's wife. The card says "a woman, María López".
+- **`mature-colony-chimalpahin`** (Gillingham) was reworded, because many new Townsend prompts name Chimalpahin and
+  its answer had been "Domingo Chimalpahin". It now asks how he described the Spanish fears of 1612.
+
+**Differences between the books**
+
+- **Tayasal and Nojpetén.** Stuart calls the Itza island capital Tayasal, but in the same chapter also uses the name
+  for the Classic ruins on the peninsula. Jones and most historians call the island town Nojpetén and keep Tayasal
+  for the ruins. The atlas writes "Nojpetén (Tayasal)", and **`mature-colony-tayasal-name`** explains the difference.
+- **The Juan Diego story**: Townsend's 1528 against the traditional 1531, which **`e3-guadalupe`** keeps (see era 5).
+- **The 1612 hangings and the maroons.** Townsend agrees with the Gillingham-pass features: 28 men and 7 women hanged
+  on 2 May 1612 (**`e3-conspiracy-1612`**, **`mature-colony-conspiracy-1612`**), and a maroon settlement near Puebla
+  allowed to stand if it took no new runaways (**`e3-yanga`**, **`mature-colony-maroon-deal`**).
+
+**Apparent errors in the books**
+
+- Stuart (ch. 12): "in 1678 a new k'atun was to arrive, k'atun 3 Ahau" must mean 1618. His own timeline puts k'atun
+  3 Ahau and the bak'tun ending 12.0.0.0.0 in 1618, and 12.0.0.0.0 falls on 18 September 1618 (GMT).
+- Stuart (App. B): the 1697 line gives "K'atun 8 Ahau 12.1.0.0.0". 12.1.0.0.0 falls in 1638 and is not an 8 Ahau day.
+  The Long Count k'atun ending of 1697 is 12.4.0.0.0 (about 25 July 1697), after Nojpetén fell on 13 March.
+
+## Era 7: Bourbon reforms (1760–1810)
 
 ### Territories
 
@@ -681,7 +1410,7 @@ line, not a colonial one. They are marked approximate (intendancies, Tabasco) or
 - **Jesuit colleges** other than the Colegio Máximo (Tepotzotlán, Puebla, the Sonora missions): not mapped.
 - **Militia reform (1764 onward), the Academy of San Carlos, the Mining Tribunal and Mining College, and the free-trade
   regulation of 1778/1789**: not separately mappable. The last is mentioned in `e4-consulado-veracruz`.
-- **Gutiérrez–Magee and other 1810s events**: these belong to era 5.
+- **Gutiérrez–Magee and other 1810s events**: these belong to era 8.
 
 ### Book pass (Gillingham, *Mexico: A 500-Year History*)
 
@@ -738,7 +1467,7 @@ Edits to existing features:
   the **Durango (1800) and Tepic (1801, "indio Mariano") plots** are passing mentions in ch. 8; left out.
 - **The Hacienda de Charco de Araujo** (Guanajuato, 1796–99, ch. 7) could not be located with confidence; left out.
 
-## Era 5: War of Independence (1810–1821)
+## Era 8: War of Independence (1810–1821)
 
 ### Territories
 
@@ -833,7 +1562,7 @@ All routes put vertices only at geocoded towns. The roads between them are not t
   Puebla, Santa Anna at Xalapa and Veracruz, the battle of Azcapotzalco on 19 Aug): not drawn.
 - **Hidalgo's degradation and the Inquisition trial of Morelos** in Mexico City: mentioned in the descriptions only.
 - **The 1820 restoration of the Cádiz Constitution**: mentioned in `e5-cadiz-constitution`, not mapped separately.
-- **The Act of Independence (28 Sep 1821)**: mentioned in `e5-trigarante-entry`. Era 6 begins with Iturbide's empire,
+- **The Act of Independence (28 Sep 1821)**: mentioned in `e5-trigarante-entry`. Era 9 begins with Iturbide's empire,
   so nothing here is duplicated.
 - **The Gutiérrez–Magee capture of San Antonio and its declaration of Texas independence (Apr 1813)**: mentioned in
   `e5-medina`, not mapped separately.
@@ -865,7 +1594,7 @@ All routes put vertices only at geocoded towns. The roads between them are not t
 - The Guadalupes of Mexico City, the 1812 municipalities created under Cádiz (36 in 1812, 630 by 1821, a third of them in
   Oaxaca), and Iturbide's command in the Bajío (1813–16): mentioned in the book, not mappable as single points.
 
-## Era 6: Early republic and territorial loss (1821–1854)
+## Era 9: Early republic and territorial loss (1821–1854)
 
 ### Treaty lines
 
@@ -983,7 +1712,7 @@ Features added in the book pass are marked ‡. Gillingham is cited on the exist
 - **The rising of Mexico City against the occupiers (14–15 Sep 1847)**, which the book describes at length, is in
   `e6-mexico-city-1847` ("fought the occupiers in the streets"); not a separate feature.
 
-## Era 7: Reform and French Intervention (1854–1876)
+## Era 10: Reform and French Intervention (1854–1876)
 
 - Fact-checked after the build. Features added in that pass are marked †.
 
@@ -1060,7 +1789,7 @@ Features added in the book pass are marked ‡. Gillingham is cited on the exist
 
 - The McLane–Ocampo Treaty: added in the book pass as **`e7-mclane-ocampo`**‡.
 - The liberal capture of Guadalajara (Oct–Nov 1860) and the killings of Ocampo, Degollado and Valle (June 1861). Lozada's movement and La Mojonera were added in the book pass (**`e7-lozada`**‡, **`e7-mojonera-1873`**‡).
-- The Mexican Railway (completed 1 Jan 1873) is in era 8 (`e8-rail-mexicano`).
+- The Mexican Railway (completed 1 Jan 1873) is in era 11 (`e8-rail-mexicano`).
 - Juárez's death (18 July 1872) is mentioned in **`e7-plan-noria`**.
 
 ### Book pass (Gillingham, chs. 11–12) ‡
@@ -1104,14 +1833,14 @@ Features added in the book pass are marked ‡. Gillingham is cited on the exist
 - **Tequesquitengo, Morelos** (handoff from agent D; Gillingham ch. 12, undated): the village drowned by the irrigation
   water of the hacienda of San José Vista Hermosa. The available dates range from c. 1840–45 to 1865 (Spanish Wikipedia,
   weakly sourced) and 1885 (a news site), and the cause is also disputed (one geophysicist blames subsoil faults). With
-  no reliable date it is left out of both era 7 and era 8.
+  no reliable date it is left out of both era 10 and era 11.
 - **Díaz and the Zapotec National Guard of Ixtlán (1855–)**, which Gillingham stresses in chs. 11–12: no accessible
   scholarly source was checked, so it is not added.
 - **Dupin's contre-guérilla** (threats to Ozuluama and Pánuco), **Zitácuaro burned three times** by imperial forces,
   **the Yaqui war against the Sonoran liberals**, **the Plateados of Morelos**, **Crabb's filibusters at Caborca (1857)**
   and the liberal "massacre at Guadalajara in 1858" (not identified): passing mentions.
 
-## Era 8: Porfiriato (1876–1911)
+## Era 11: Porfiriato (1876–1911)
 
 - Fact-checked after the build. Features added in that pass are marked †.
 
@@ -1202,7 +1931,7 @@ Feature by feature:
 
 ### Not mapped
 
-- Left to era 9:
+- Left to era 12:
   - the Serdán house in Puebla (18 Nov 1910);
   - the risings of 20 November 1910;
   - Ciudad Juárez (May 1911).
@@ -1230,7 +1959,7 @@ Feature by feature:
 - Not added from the book:
   - **Tequesquitengo** (ch. 12): Gillingham places the drowning of the village by the Vista Hermosa hacienda among
     Porfirian dispossessions, but the sources checked (Spanish Wikipedia, citing Womack) put the flooding in the
-    mid-nineteenth century, with the church tower under water by 1865. It predates the era (handoff to era 7).
+    mid-nineteenth century, with the church tower under water by 1865. It predates the era (handoff to era 10).
   - **Lecumberri penitentiary** (opened 29 September 1900): already marked as the site of Madero's murder (`e9-madero-murder`).
   - Topolobampo (Owen's colony), the Lacandón lumber camps, Batres's excavations at Teotihuacán, the Mazatlán plague
     and the 1903 Monterrey shootings: passing mentions only.
@@ -1254,7 +1983,7 @@ Feature by feature:
 - The book dates Díaz's rule "from 1877 to 1911" (his first election); the atlas era starts with his seizure of power
   in November 1876. No change.
 
-## Era 9: Revolution (1910–1920)
+## Era 12: Revolution (1910–1920)
 
 ### Territories (all schematic, hand-drawn, dated December 1914)
 
@@ -1289,10 +2018,10 @@ Feature by feature:
   INEHRM. Spanish Wikipedia simply says "Ayala, Morelos", and the document bears the name of Villa de Ayala.
   There is also an account that it was drafted at Jumiltepec and published at Ayoxuxtla three days later.
 - **`e9-serdan`**: the coordinate is my estimate for 6 Oriente 206 (the geocoder only found the street), and the
-  check uses Puebla city (0.4 km). This event straddles era 8 (Porfiriato, ends 1911). Era 8 maps the Plan of San
+  check uses Puebla city (0.4 km). This event straddles era 11 (Porfiriato, ends 1911). Era 11 maps the Plan of San
   Luis (`e8-plan-san-luis`) but not the Serdán siege, so there is no duplicate. Accounts differ on whether Aquiles
   Serdán was killed on the night of the 18th or the next morning; the text says "by most accounts the next morning".
-- **`e9-treaty-ciudad-juarez`** and **`e9-ciudad-juarez-1911`** also fall inside the overlap with era 8 (1911).
+- **`e9-treaty-ciudad-juarez`** and **`e9-ciudad-juarez-1911`** also fall inside the overlap with era 11 (1911).
 - **`e9-rellano`**: the first battle is given as 23 or 24 March 1912, so only the month is shown for the start.
 - **`e9-torreon-1914`**: the federals left Torreón on the afternoon/evening of 2 April 1914 and Villa occupied it on
   the 3rd; 2 April is shown. The start is given only as March 1914: accounts date the opening of the attack (at
@@ -1332,7 +2061,7 @@ Feature by feature:
 
 - **`e9-cuautla-1911`**†: siege of Cuautla, 13–19 May 1911, after Womack. Marked at the main square (the Casa de
   Morelos), 2.3 km from the geocoder's point for the town. Like the Ciudad Juárez features it falls in the 1911
-  overlap with era 8, which does not map it.
+  overlap with era 11, which does not map it.
 
 ### Routes
 
@@ -1349,7 +2078,7 @@ Feature by feature:
 
 ### Not mapped
 
-- The Plan of San Luis Potosí (written in San Antonio, dated San Luis Potosí, 5 October 1910): probably era 8.
+- The Plan of San Luis Potosí (written in San Antonio, dated San Luis Potosí, 5 October 1910): probably era 11.
 - Huerta's exile and the Ypiranga affair are covered in descriptions, not as features.
 - Santa Isabel (January 1916), Glenn Springs (May 1916), the Battle of Aguascalientes (July 1915) and the
   Morelos campaigns of Juvencio Robles and Pablo González are mentioned in descriptions or left out.
@@ -1400,7 +2129,7 @@ Feature by feature:
   influenza). They are not point events. McCaa's estimate of about 1.4 million excess deaths for 1910–21 agrees with the
   total, but the local figures were not checked.
 
-## Era 10: Consolidation (1920–1940)
+## Era 13: Consolidation (1920–1940)
 
 ### Territories (all schematic, hand-drawn)
 
@@ -1425,7 +2154,7 @@ Feature by feature:
 - **`e10-golden-lane`**: a narrow outline through the field towns (Juan Casiano, Chinampa, Naranjos, Cerro Azul,
   Potrero del Llano, Álamo). The real fields were separate pools along a buried reef, and the northern end
   (toward Dos Bocas) is uncertain. It is dated 1938 to tie it to the expropriation, though its boom was
-  1910–1921 (eras 8–9).
+  1910–1921 (eras 11–12).
 
 ### Dates and places
 
@@ -1488,11 +2217,11 @@ Feature by feature:
   events with no clear place.
 - Socialist education (1934) and the killing of rural teachers in the Segunda are mentioned in descriptions only.
 - The PRM (1938) is folded into **`e10-pnr-1929`**.
-- The Yaqui Valley's later Green Revolution role belongs to era 11 (`e11-yaqui-valley`); the 1937 feature only
+- The Yaqui Valley's later Green Revolution role belongs to era 14 (`e11-yaqui-valley`); the 1937 feature only
   mentions it.
-- Possible overlap with era 9: the Plan of Agua Prieta, Carranza's death and Villa's surrender (all 1920) are in
-  era 9. Era 10 starts with the Obregón presidency.
-- Overlap with era 8: `e8-potrero-del-llano` covers the Golden Lane's discovery (1910) and `e8-henequen`,
+- Possible overlap with era 12: the Plan of Agua Prieta, Carranza's death and Villa's surrender (all 1920) are in
+  era 12. Era 13 starts with the Obregón presidency.
+- Overlap with era 11: `e8-potrero-del-llano` covers the Golden Lane's discovery (1910) and `e8-henequen`,
   `e8-torreon-laguna` and `e8-ferrocarriles-nacionales` the Porfirian background of the henequen, La Laguna and
   railway features here. These are different events, not duplicates.
 
@@ -1543,10 +2272,10 @@ Feature by feature:
   - **Depression repatriation**: estimates run from about 355,000 to over 400,000 (Hoffman, Gratton) and higher;
     Gillingham gives 423,000. No crossing point or repatriate colony was confirmed, so there is no feature.
   - The 1923 border dry zone (not a point).
-  - The Poza Rica army deployments of 1946 and 1949 (era 11).
+  - The Poza Rica army deployments of 1946 and 1949 (era 14).
   - The Veracruz yellow-fever campaign, the Acapulco road, the Monterrey breweries and the Tamaulipas bachelor tax.
 
-## Era 11: PRI era (1940–2000)
+## Era 14: PRI era (1940–2000)
 
 - Fact-checked after the build; no features were added or removed in that pass. Many violence features now cite the
   CNDH's dated efemérides (hist.cndh.org.mx / cndh.org.mx), which are short official summaries, not investigations.
@@ -1744,7 +2473,7 @@ within 5 km of its geocode.
 - **Women's suffrage**: still not mapped, because it has no place. Gillingham's dates (municipal vote 1947, presidential vote
   1958) agree with the standard ones: the 1953 federal reform, first federal vote in 1955, first presidential vote in 1958.
 
-## Era 12: 2000 to the present (2000–2026)
+## Era 15: 2000 to the present (2000–2026)
 
 - Fact-checked after the build; no features were added or removed. Every 2025–26 event was checked against at least two
   Mexican or international news organisations (El Universal, Milenio, Proceso, Expansión Política, El Financiero,

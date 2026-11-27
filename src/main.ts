@@ -3,9 +3,10 @@ import './styles.css';
 import maplibregl, { type MapGeoJSONFeature, type MapMouseEvent } from 'maplibre-gl';
 import type { Feature, FeatureCollection } from 'geojson';
 import { LAND_URL, PALETTE, REFERENCE_GROUPS, baseStyle } from './basemap';
+import { readingHtml } from './books';
 import { aboutHtml, detailsHtml, legendHtml } from './content';
 import { ERAS, indexLand, loadEraCollections, prepareFeatures, toDisplayFeature, toLabelFeature, type PreparedFeature } from './data';
-import { formatSpan, sortKey } from './dates';
+import { formatSpan, formatYear, formatYears, sortKey } from './dates';
 import { HISTORY_SOURCE, INTERACTIVE_LAYERS, LABEL_SOURCE, addHistoryLayers, animateFlow, clickPriority, historyLayerIds } from './history-layers';
 import { esc } from './html';
 import { highlight, searchFeatures } from './search';
@@ -13,8 +14,6 @@ import { symbolDataUrl } from './symbols';
 
 type Mode = 'era' | 'cumulative';
 
-/** The general history this atlas accompanies; eras.json's `reading` fields refer to its chapters. */
-const BOOK_TITLE = 'Gillingham, <cite>Mexico: A 500-Year History</cite>';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -282,7 +281,7 @@ function renderEraList() {
       <button data-era="${i}" ${i === state.eraIndex ? 'aria-current="true"' : ''} class="${era.file ? '' : 'planned'}">
         <span class="era-num">${i + 1}</span>
         <span class="era-name">${esc(era.title)}</span>
-        <span class="era-years">${era.start}–${era.end}</span>
+        <span class="era-years">${formatYears(era.start, era.end)}</span>
       </button>
     </li>`).join('');
   list.querySelectorAll<HTMLButtonElement>('button[data-era]').forEach((b) =>
@@ -301,8 +300,8 @@ function renderEraDetail() {
     </button></li>`;
   }).join('');
   $('era-detail').innerHTML = `
-    <h2>${esc(era.title)} <span class="years">${era.start}–${era.end}</span></h2>
-    ${era.reading ? `<p class="reading"><span class="muted">Read with</span> ${BOOK_TITLE}, ${esc(era.reading)}</p>` : ''}
+    <h2>${esc(era.title)} <span class="years">${formatYears(era.start, era.end)}</span></h2>
+    ${era.reading?.length ? `<p class="reading"><span class="muted">Read with</span> ${readingHtml(era.reading, 'full')}</p>` : ''}
     ${era.summary ? `<p class="summary">${esc(era.summary)}</p>` : ''}
     ${era.file
       ? `<h3 class="list-heading">On the map <span class="muted">(${own.length})</span></h3><ol class="feature-list">${items}</ol>`
@@ -364,7 +363,7 @@ function setEra(index: number, fit = true) {
   state.eraIndex = Math.max(0, Math.min(ERAS.length - 1, index));
   const slider = $<HTMLInputElement>('era-slider');
   slider.value = String(state.eraIndex);
-  slider.setAttribute('aria-valuetext', `${ERAS[state.eraIndex].title}, ${ERAS[state.eraIndex].start}–${ERAS[state.eraIndex].end}`);
+  slider.setAttribute('aria-valuetext', `${ERAS[state.eraIndex].title}, ${formatYears(ERAS[state.eraIndex].start, ERAS[state.eraIndex].end)}`);
   document.querySelectorAll('#era-ticks span').forEach((t, i) => t.classList.toggle('active', i === state.eraIndex));
   if (state.selectedId && byId(state.selectedId)?.eraIndex !== state.eraIndex) select(null);
   renderEraList();
@@ -394,7 +393,8 @@ function setPanelOpen(open: boolean): boolean {
 
 function initControls() {
   const ticks = $('era-ticks');
-  ticks.innerHTML = ERAS.map((e) => `<span class="${e.file ? '' : 'planned'}">${e.start}</span>`).join('');
+  // Too tight for "1000 BCE" beside the next tick, so years BCE are written with a minus sign here (and in full in the list).
+  ticks.innerHTML = ERAS.map((e) => `<span class="${e.file ? '' : 'planned'}" title="${formatYear(e.start)}">${e.start < 0 ? `−${-e.start}` : e.start}</span>`).join('');
   ticks.querySelectorAll('span').forEach((t, i) => t.addEventListener('click', () => setEra(i)));
   $<HTMLInputElement>('era-slider').max = String(ERAS.length - 1);
   $<HTMLInputElement>('era-slider').addEventListener('input', (e) => setEra(Number((e.target as HTMLInputElement).value)));

@@ -7,7 +7,7 @@ export interface PartialDate {
   day?: number;
 }
 
-/** Parses "1519", "1519-11" or "1519-11-08". Returns null for anything else. */
+/** Parses "1519", "1519-11" or "1519-11-08", or a year BCE as a negative number ("-400"). Returns null for anything else. */
 export function parseDate(value: string | undefined): PartialDate | null {
   if (!value) return null;
   const m = /^(-?\d{1,4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(value.trim());
@@ -24,10 +24,24 @@ export function parseDate(value: string | undefined): PartialDate | null {
   return date;
 }
 
+/** A year, marked BCE before year 1, and CE in the first millennium, where a bare number could be read either way. */
+export function formatYear(year: number): string {
+  if (year < 0) return `${-year} BCE`;
+  return year < 1000 ? `${year} CE` : String(year);
+}
+
+/** A span of years, naming the era once where both ends share it: "400–100 BCE", "1000 BCE–900 CE", "1519–1521". */
+export function formatYears(start: number, end: number, dash = '–'): string {
+  if (end < 0) return `${-start}${dash}${-end} BCE`;
+  if (start < 0) return `${formatYear(start)}${dash}${formatYear(end)}`;
+  if (end < 1000) return `${start}${dash}${end} CE`;
+  return `${start}${dash}${end}`;
+}
+
 export function formatDate(d: PartialDate): string {
-  if (d.month === undefined) return String(d.year);
-  if (d.day === undefined) return `${MONTHS[d.month - 1]} ${d.year}`;
-  return `${d.day} ${MONTHS[d.month - 1]} ${d.year}`;
+  if (d.month === undefined) return formatYear(d.year);
+  if (d.day === undefined) return `${MONTHS[d.month - 1]} ${formatYear(d.year)}`;
+  return `${d.day} ${MONTHS[d.month - 1]} ${formatYear(d.year)}`;
 }
 
 /** Formats a feature's date or start/end span, collapsing shared month/year ("2–5 September 1519"). */
@@ -48,6 +62,7 @@ export function formatSpan(props: { date?: string; start?: string; end?: string 
   if (a.year === b.year && a.month !== undefined && b.month !== undefined && a.day === undefined && b.day === undefined) {
     return `${MONTHS[a.month - 1]}–${MONTHS[b.month - 1]} ${a.year}`;
   }
+  if (a.month === undefined && b.month === undefined) return formatYears(a.year, b.year, ' – ');
   return `${formatDate(a)} – ${formatDate(b)}`;
 }
 

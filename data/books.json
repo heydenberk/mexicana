@@ -1,0 +1,32 @@
+{
+  "gillingham": {
+    "author": "Paul Gillingham",
+    "short": "Gillingham",
+    "title": "Mexico: A 500-Year History",
+    "shortTitle": "Mexico",
+    "publisher": "Atlantic Monthly Press",
+    "year": 2025,
+    "lastChapter": 22,
+    "chapterNames": { "0": "Introduction", "22": "Epilogue" }
+  },
+  "townsend": {
+    "author": "Camilla Townsend",
+    "short": "Townsend",
+    "title": "Fifth Sun: A New History of the Aztecs",
+    "shortTitle": "Fifth Sun",
+    "publisher": "Oxford University Press",
+    "year": 2019,
+    "lastChapter": 10,
+    "chapterNames": { "0": "Introduction", "9": "Epilogue", "10": "Appendix" }
+  },
+  "stuart": {
+    "author": "David Stuart",
+    "short": "Stuart",
+    "title": "The Four Heavens: A New History of the Ancient Maya",
+    "shortTitle": "The Four Heavens",
+    "publisher": "Princeton University Press",
+    "year": 2026,
+    "lastChapter": 13,
+    "chapterNames": { "0": "Preface" }
+  }
+}

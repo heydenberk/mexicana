@@ -1482,6 +1482,93 @@
         ]
       },
       "geometry": {"type":"Point","coordinates":[-92.3701,16.8928]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "mature-colony",
+        "id": "e3-itza-kingdom",
+        "title": "The Itza kingdom of the central Petén",
+        "label": "Itza kingdom",
+        "start": "1600",
+        "end": "1697",
+        "type": "boundary",
+        "description": "From its island capital of Nojpetén on Lake Petén Itzá, the Itza kingdom ruled or held in alliance most of the central Petén, possibly bigger than any lordship of Yucatán at the time, and kept its independence long after the rest of the Maya lowlands had fallen to Spain. Franciscans came from Mérida to argue, using the Maya k'atun prophecies, that the time to convert had arrived: Juan de Orbita and Bartolomé de Fuensalida in the late 1610s and Andrés de Avendaño in the 1690s. Kanek' answered that the prophesied age had not yet come, and the kingdom fell to Spanish troops only in 1697.",
+        "confidence": "schematic",
+        "note": "A rough freehand outline of the lake district under Itza rule or alliance in the seventeenth century, loosely based on Jones (1998); it is not a surveyed or traced boundary. It includes rival lake-district groups such as the Kowoj around Lakes Macanché and Salpetén, who were at times allied with and at times opposed to the Itza ruler; all the edges, especially the southern and western limits, are guesses. Stuart (ch. 12) describes the Itza as rulers of the entire central Petén by the late 1400s; the start date shown is only the start of this era.",
+        "clip": "land",
+        "style": {
+          "color": "#5d8a6e"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12."
+          },
+          {
+            "citation": "Grant D. Jones, The Conquest of the Last Maya Kingdom (Stanford University Press, 1998)."
+          },
+          {
+            "citation": "Prudence M. Rice and Don S. Rice, eds., The Kowoj: Identity, Migration, and Geopolitics in Late Postclassic Petén, Guatemala (University Press of Colorado, 2009)."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-90.45,16.8],[-90.35,17.1],[-90.05,17.3],[-89.6,17.28],[-89.3,17.1],[-89.3,16.8],[-89.6,16.6],[-90.1,16.58],[-90.45,16.8]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "mature-colony",
+        "id": "e3-san-antonio-abad",
+        "title": "San Antonio Abad: Chimalpahin writes his histories",
+        "label": "Chimalpahin at San Antonio Abad",
+        "start": "1608",
+        "end": "1624",
+        "type": "political",
+        "description": "The Chalca annalist don Domingo de San Antón Muñón Chimalpahin lived and worked for some thirty years at the church of San Antonio Abad, at Xoloco on the southern causeway, where Moctezuma had come out to meet Cortés in 1519. Here, from 1608, he compiled the largest body of Nahuatl historical writing to survive, in the old year-count form of the xiuhpohualli, from documents lent by Nahua nobles such as don Hernando de Alvarado Tezozomoc, and kept a record of his own times that includes the hanging of 35 Black men and women in 1612. He left in 1624 when the church closed.",
+        "confidence": "approximate",
+        "note": "Marked at the church of San Antonio Abad on the modern Calzada de San Antonio Abad, which follows the old causeway; the church of Chimalpahin's day was consecrated in 1591 and the present building is later. Chimalpahin entered the church in 1593; the dates shown are those of his historical work there.",
+        "modern_place": "Templo de San Antonio Abad, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 8."
+          },
+          {
+            "citation": "Chimalpahin, Annals of His Time, ed. and trans. James Lockhart, Susan Schroeder and Doris Namala (Stanford University Press, 2006)."
+          },
+          {
+            "citation": "Camilla Townsend, Annals of Native America: How the Nahuas of Colonial Mexico Kept Their History Alive (Oxford University Press, 2016)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.1332,19.4219]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "mature-colony",
+        "id": "e3-tlaxcala-annals",
+        "title": "Tlaxcala: the last Nahuatl annals",
+        "label": "Tlaxcala annals",
+        "start": "1650",
+        "end": "1689",
+        "type": "political",
+        "description": "By the late seventeenth century Tlaxcala was the only place where Nahuas still kept their history in the traditional year-by-year form of the xiuhpohualli. Rewarded for its early alliance with Cortés, Tlaxcala had never been given out in encomienda and had few Spanish residents, and dozens of its nobles kept annals; the most ambitious, don Juan Buenaventura Zapata y Mendoza, wrote hundreds of pages. After them the tradition died out: by the later eighteenth century almost no one could read or write such a history.",
+        "confidence": "precise",
+        "note": "Marked at the city of Tlaxcala. The dates are approximate, for the decades in which Zapata y Mendoza was writing; his chronicle runs into the 1680s.",
+        "modern_place": "Tlaxcala de Xicohténcatl, Tlaxcala, Mexico",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 9."
+          },
+          {
+            "citation": "Juan Buenaventura Zapata y Mendoza, Historia cronológica de la Noble Ciudad de Tlaxcala, ed. Luis Reyes García and Andrea Martínez Baracs (Universidad Autónoma de Tlaxcala, 1995)."
+          },
+          {
+            "citation": "Charles Gibson, Tlaxcala in the Sixteenth Century (Yale University Press, 1952)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.2386,19.3167]}
     }
   ]
 }

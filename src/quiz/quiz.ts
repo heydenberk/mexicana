@@ -16,7 +16,9 @@ interface CardBase {
   prompt: string;
   answer: string;
   explanation: string;
-  /** The chapter of Gillingham's book the fact comes from: 0 is the Introduction, 22 the Epilogue. */
+  /** The book the fact comes from (an id in data/books.json); Gillingham's when not given. */
+  book?: string;
+  /** The chapter it comes from; for Gillingham 0 is the Introduction and 22 the Epilogue (see data/books.json). */
   chapter?: number;
   /** One of the facts that matter most for the era; studied first. */
   core?: boolean;

@@ -2,7 +2,7 @@
 
 **Live:** https://heydenberk.com/mexicana/
 
-An interactive atlas of Mexican history from the Spanish conquest (1519) to the present: events, routes and
+An interactive atlas of Mexican history from the ancient Maya to the present: events, routes and
 territories plotted on real terrain (hillshaded relief, rivers, coastlines, modern borders for reference),
 not on scans of period maps.
 
@@ -17,10 +17,16 @@ No backend and no API keys. Relief comes from the free [AWS Terrain Tiles](https
 
 ## Status
 
-All twelve eras are built (about 620 features), each fact-checked after it was written and then compared with the
-book the atlas accompanies, Paul Gillingham's *Mexico: A 500-Year History* (2025). Each era's panel lists the
-chapters to read alongside it (`reading` in `data/eras.json`). See
-[`UNCERTAIN.md`](UNCERTAIN.md) for the judgment calls.
+Fifteen eras are built (about 770 features), each fact-checked after it was written. They accompany three books:
+
+- Paul Gillingham, *Mexico: A 500-Year History* (Atlantic Monthly Press, 2025): the twelve eras from 1519 to the present.
+- David Stuart, *The Four Heavens: A New History of the Ancient Maya* (Princeton University Press, 2026): the Maya
+  kingdoms (1000 BCE–900 CE) and the Maya side of the Postclassic.
+- Camilla Townsend, *Fifth Sun: A New History of the Aztecs* (Oxford University Press, 2019): the Postclassic, the
+  Triple Alliance (1428–1519), and the Nahua side of the conquest and the first colonial century.
+
+Each era's panel lists the chapters to read alongside it (`reading` in `data/eras.json`). See
+[`UNCERTAIN.md`](UNCERTAIN.md) for the judgment calls, including where the books disagree.
 
 ## Using it
 
@@ -42,7 +48,7 @@ chapters to read alongside it (`reading` in `data/eras.json`). See
 
 **Live:** https://heydenberk.com/mexicana/quiz/ (also linked from the atlas header)
 
-Each era has a deck of cards drawn from Gillingham's book: the events, people, terms, numbers and arguments a reader
+Each era has a deck of cards drawn from its books: the events, people, terms, numbers and arguments a reader
 should remember, not only the ones that can be mapped. Both modes use the same cards.
 
 - **Flashcards** (`#study` for all eras, `#study=reform` for one). Recall the answer, reveal it, and grade yourself:
@@ -81,16 +87,20 @@ ones you missed. Best scores are kept in local storage (`mexicana-places-best`).
 
 All historical content is in `data/`, which you can edit without touching code. In dev the page reloads when you save.
 
-- `data/eras.json` lists the twelve eras: id, title, years, the GeoJSON `file` (or `null` while unbuilt), the
-  `bbox` the map fits to, a short `summary`, and `reading`, the book chapters to read alongside it.
-- `data/eras/NN-name.geojson` holds one era's features. Each feature's `properties`:
+- `data/eras.json` lists the eras: id, title, years (`start` and `end`, negative for BCE), the GeoJSON `file` (or
+  `null` while unbuilt), the `bbox` the map fits to, a short `summary`, and `reading`, the chapters to read alongside
+  it, as a list of `{ "book": "townsend", "chapters": "chs. 4–5" }`.
+- `data/books.json` lists the books by id (`gillingham`, `stuart`, `townsend`): author, title, publisher, and the
+  chapter numbering (`lastChapter`, and `chapterNames` for unnumbered ones such as an Introduction or Epilogue).
+- `data/eras/NN-name.geojson` holds one era's features; the three eras before 1519 are `p1-`, `p2-` and `p3-` files
+  with feature ids `p1-…` to `p3-…`. Each feature's `properties`:
 
 | property | required | notes |
 |---|---|---|
 | `id` | yes | unique across all eras |
 | `era` | yes | must match the era id in `eras.json` |
 | `title` | yes | `label` (optional) is a shorter name for the map |
-| `date` or `start`/`end` | yes | `1519`, `1519-11` or `1519-11-08`: give only the precision the sources support |
+| `date` or `start`/`end` | yes | `1519`, `1519-11` or `1519-11-08`: give only the precision the sources support. Years BCE are negative (`-400`); there is no year 0 |
 | `type` | yes | `battle`, `city`, `route`, `boundary`, `uprising`, `economic`, `political` |
 | `description` | yes | 2–4 sentences on why it matters |
 | `confidence` | yes | `precise`, `approximate`, `schematic` (drawn solid, dashed, dotted) |
@@ -115,7 +125,8 @@ Routes are `LineString`s drawn in the direction of travel. Territories are `Poly
   "era": "reform",
   "cards": [
     { "id": "reform-ayutla-alvarez", "prompt": "…?", "answer": "Juan Álvarez",
-      "distractors": ["wrong", "wrong", "wrong"], "explanation": "…", "chapter": 11, "core": true, "feature": "e7-…" },
+      "distractors": ["wrong", "wrong", "wrong"], "explanation": "…", "book": "gillingham", "chapter": 11, "core": true,
+      "feature": "e7-…" },
     { "id": "reform-9", "kind": "where", "prompt": "Where is …?", "answer": "Querétaro, north-west of Mexico City",
       "explanation": "…", "feature": "e7-…" }
   ]
@@ -124,13 +135,15 @@ Routes are `LineString`s drawn in the direction of travel. Territories are `Poly
 
 - `answer` is the back of the flashcard and the right option in the quiz; the three `distractors` are the quiz's wrong
   options. Keep them the same kind and length as the answer so that nothing gives it away.
-- `chapter` is the book chapter the fact comes from (0 is the Introduction, 22 the Epilogue). `core` marks the cards
+- `book` is the id of the book in `data/books.json` the fact comes from (`gillingham` if omitted), and `chapter` its
+  chapter, numbered as in `books.json` (for Gillingham 0 is the Introduction and 22 the Epilogue; for Townsend 0 is the
+  Introduction and 9 the Epilogue; for Stuart 0 is the Preface). The flashcard shows the source. `core` marks the cards
   that matter most, which are studied first. `feature` (optional) is an atlas feature of the era, shown on the map once
   the card is answered and linked in the atlas.
 - A `where` card's answer is its feature's point, so `feature` must be a `Point` that is not `schematic` and lies
   inside the era's `bbox`. `tolerance_km` (default 100) changes how close counts as right in the quiz.
 - Ids are permanent: progress is stored by card id, so renaming one restarts that card. Each id starts with the era id.
-- Every card was written from the book and then checked against it by a second reader. `npm run validate` checks the
+- Every card was written from its book and then checked against it by a second reader. `npm run validate` checks the
   structure.
 
 ### Checks

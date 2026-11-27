@@ -1,0 +1,1253 @@
+{
+  "type": "FeatureCollection",
+  "name": "The Triple Alliance (1428–1519)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-growth-itzcoatl",
+        "title": "Conquests under Itzcoatl, 1428–1440",
+        "label": "Itzcoatl 1428–40",
+        "start": "1428",
+        "end": "1440",
+        "type": "boundary",
+        "description": "After the fall of Azcapotzalco, Itzcoatl of Tenochtitlan, Nezahualcoyotl of Texcoco and the king of Tlacopan shared out the Tepanec domain and brought the rest of the Basin of Mexico under their control, including Coyoacan, Xochimilco and the chinampa towns of the southern lakes, before crossing the mountains to Cuauhnahuac (Cuernavaca). Townsend stresses that the three kings ruled as an informal triumvirate, not a formal league: conquered altepetl kept their own rulers and customs but owed tribute, warriors and labour, often split in complicated ways between the three capitals.",
+        "confidence": "schematic",
+        "note": "Schematic. The rings for each reign are drawn after the maps of conquests by ruler in Hassig (1988), the conquest lists in the Codex Mendoza and the province map in Berdan et al. (1996), and show roughly where each ruler’s armies first won tribute. Many towns rebelled and were reconquered under later rulers, and the annals credit some conquests to different reigns, so the lines between rings are only indicative. Unconquered enclaves are cut out and coasts are clipped to the modern shoreline. Chalco, in the south-east of the basin, was not finally subdued until 1465.",
+        "clip": "land",
+        "style": {
+          "color": "#7a2e22"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), for the conquest lists of each ruler and the tribute provinces."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiPolygon","coordinates":[[[[-99.55,19.95],[-99.5,19.6],[-99.42,19.3],[-99.45,19],[-99.4,18.65],[-99.2,18.45],[-98.95,18.6],[-98.8,18.95],[-98.68,19.15],[-98.6,19.4],[-98.5,19.7],[-98.55,19.95],[-98.85,20.1],[-99.25,20.12],[-99.55,19.95]]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-growth-moctezuma-i",
+        "title": "Conquests under Moctezuma I, 1440–1469",
+        "label": "Moctezuma I 1440–69",
+        "start": "1440",
+        "end": "1469",
+        "type": "boundary",
+        "description": "Moctezuma Ilhuicamina, the Elder, a son of Huitzilihuitl by a princess of Cuauhnahuac, ruled for twenty-nine years and carried the alliance far beyond the basin: south through Morelos into northern Guerrero, east across the Puebla valley and down to the Gulf coast at Cuetlaxtlan, north-east into the Huasteca, and south-east to Coixtlahuaca in the Mixteca. He also had to reconquer altepetl that rebelled during the famine of the 1450s, above all Chalco.",
+        "confidence": "schematic",
+        "note": "Schematic. The rings for each reign are drawn after the maps of conquests by ruler in Hassig (1988), the conquest lists in the Codex Mendoza and the province map in Berdan et al. (1996), and show roughly where each ruler’s armies first won tribute. Many towns rebelled and were reconquered under later rulers, and the annals credit some conquests to different reigns, so the lines between rings are only indicative. Unconquered enclaves are cut out and coasts are clipped to the modern shoreline. Townsend (ch. 2) agrees that Moctezuma I expanded the alliance dramatically but names few of his conquests; the extent follows Hassig. Tlaxcala, Huexotzinco and Metztitlán, which held out, are cut out.",
+        "clip": "land",
+        "exclude": [
+          "p3-growth-itzcoatl",
+          "p3-flower-war-states",
+          "p3-metztitlan",
+          "p3-yopitzinco",
+          "p3-tututepec",
+          "p3-tarascan-state"
+        ],
+        "style": {
+          "color": "#9a3f2c"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), for the conquest lists of each ruler and the tribute provinces."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiPolygon","coordinates":[[[[-99.75,18.4],[-99.55,18.1],[-99.1,18.05],[-98.7,18.2],[-98.3,18.3],[-97.9,18.1],[-97.7,17.7],[-97.45,17.5],[-97.15,17.6],[-97.05,17.95],[-96.8,18.3],[-96.3,18.5],[-95.95,18.8],[-95.95,19.3],[-96.25,19.9],[-96.7,20.6],[-97.15,21.35],[-97.6,21.3],[-97.85,20.85],[-98.2,20.4],[-98.6,20.3],[-99,20.4],[-99.4,20.45],[-99.75,20.15],[-99.7,19.85],[-99.5,19.5],[-99.48,19.1],[-99.65,18.8],[-99.75,18.4]]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-growth-axayacatl",
+        "title": "Conquests under Axayacatl and Tizoc, 1469–1486",
+        "label": "Axayacatl and Tizoc 1469–86",
+        "start": "1469",
+        "end": "1486",
+        "type": "boundary",
+        "description": "Axayacatl, a grandson of Itzcoatl and, through his mother, a close kinsman of Moctezuma I, was elected young in 1469. He conquered the Toluca valley in the 1470s, carrying the frontier west to the Tarascan kingdom, where his invasion of 1478–79 ended in disaster, reconquered rebellious provinces on the Gulf coast and crushed Tlatelolco in 1473. His brother Tizoc (1481–86) added little, and his failed war against Metztitlán helped fix his reputation as a weak king.",
+        "confidence": "schematic",
+        "note": "Schematic. The rings for each reign are drawn after the maps of conquests by ruler in Hassig (1988), the conquest lists in the Codex Mendoza and the province map in Berdan et al. (1996), and show roughly where each ruler’s armies first won tribute. Many towns rebelled and were reconquered under later rulers, and the annals credit some conquests to different reigns, so the lines between rings are only indicative. Unconquered enclaves are cut out and coasts are clipped to the modern shoreline. The westward bulge is the Toluca valley and the lands of the Matlatzinca, Mazahua and Otomí up to the Tarascan frontier.",
+        "clip": "land",
+        "exclude": [
+          "p3-growth-moctezuma-i",
+          "p3-flower-war-states",
+          "p3-metztitlan",
+          "p3-yopitzinco",
+          "p3-tututepec",
+          "p3-tarascan-state"
+        ],
+        "style": {
+          "color": "#b5523b"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), for the conquest lists of each ruler and the tribute provinces."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiPolygon","coordinates":[[[[-100.25,19.55],[-100.2,19.1],[-100.1971,19.0735],[-100.1,18.75],[-99.85,18.35],[-99.55,18.1],[-99.1,18.05],[-98.7,18.2],[-98.3,18.3],[-97.9,18.1],[-97.7,17.7],[-97.45,17.5],[-97.15,17.6],[-97.05,17.95],[-96.8,18.3],[-96.3,18.5],[-95.95,18.8],[-95.95,19.3],[-96.25,19.9],[-96.7,20.6],[-96.9455,21.0364],[-97.1692,21.4],[-97.9,21.4],[-97.9,20.9],[-98.2,20.4],[-98.6,20.3],[-99,20.45],[-99.4,20.6],[-99.6,20.55],[-100,20.3],[-100.15,19.95],[-100.25,19.55]]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-growth-ahuitzotl",
+        "title": "Conquests under Ahuitzotl, 1486–1502",
+        "label": "Ahuitzotl 1486–1502",
+        "start": "1486",
+        "end": "1502",
+        "type": "boundary",
+        "description": "Ahuitzotl was the alliance’s greatest conqueror. His armies returned to the Huasteca, took the Pacific coast of Guerrero and the Balsas basin facing the Tarascans, held the Valley of Oaxaca through a garrison at Huaxyacac, and pushed past the Isthmus of Tehuantepec to Xoconochco (Soconusco), the cacao coast of Chiapas, around 1500. By his death in 1502 the alliance drew tribute from the Huasteca to the edge of modern Guatemala.",
+        "confidence": "schematic",
+        "note": "Schematic. The rings for each reign are drawn after the maps of conquests by ruler in Hassig (1988), the conquest lists in the Codex Mendoza and the province map in Berdan et al. (1996), and show roughly where each ruler’s armies first won tribute. Many towns rebelled and were reconquered under later rulers, and the annals credit some conquests to different reigns, so the lines between rings are only indicative. Unconquered enclaves are cut out and coasts are clipped to the modern shoreline. Xoconochco, the detached polygon on the Chiapas coast, was reached across the independent Isthmus Zapotec lands. Townsend (ch. 3) discusses Ahuitzotl’s court politics rather than his campaigns; the extent follows Hassig and Berdan et al.",
+        "clip": "land",
+        "exclude": [
+          "p3-growth-axayacatl",
+          "p3-flower-war-states",
+          "p3-metztitlan",
+          "p3-yopitzinco",
+          "p3-tututepec",
+          "p3-tarascan-state"
+        ],
+        "style": {
+          "color": "#c8714a"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), for the conquest lists of each ruler and the tribute provinces."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiPolygon","coordinates":[[[[-101.8,17.3],[-100,16.4],[-98,15.7],[-96.2,15.5],[-96,16.3],[-95.7976,16.806],[-96.15,16.85],[-96.4,17.15],[-96.35,17.45],[-95.85,17.5],[-95.6385,17.2038],[-95.6,17.3],[-95.2,17.9],[-94.95,18.7],[-95.6,19.3],[-96.2,20],[-96.8,20.8],[-96.9455,21.0364],[-97.1692,21.4],[-97.2,21.45],[-97.9,21.5],[-98.8,21.7],[-99.1,21.3],[-99.3,20.9],[-99.6,20.6],[-100.1,20.3],[-100.2,19.9],[-100.25,19.55],[-100.2,19.1],[-100.1971,19.0735],[-100.15,18.65],[-100.4,18.2],[-100.9,18.1],[-101.7,17.7],[-101.8,17.3]],[[-98.1,17.1],[-98.05,17.55],[-97.55,17.5],[-97.3,17.35],[-97.15,17.05],[-97.2,16.6],[-97.6,16.45],[-97.95,16.7],[-98.1,17.1]]],[[[-93.6,15.5],[-93,14.9],[-92.25,14.4],[-92.1,14.6],[-92.15,14.95],[-92.45,15.25],[-92.9,15.55],[-93.3,15.8],[-93.6,15.5]]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-growth-moctezuma-ii",
+        "title": "Conquests under Moctezuma II, 1502–1519",
+        "label": "Moctezuma II 1502–19",
+        "start": "1502",
+        "end": "1519",
+        "type": "boundary",
+        "description": "Moctezuma Xocoyotl, the Younger, a son of Axayacatl, filled in gaps rather than pushing the frontier much further: most of his campaigns were in the mountains of Oaxaca, against Mixtec kingdoms such as Tlaxiaco and Achiotlan and the Mixe and Zapotec towns of the sierra, while the flower wars with Tlaxcala and Huexotzinco went on. Townsend sees his reign as an attempt to turn a loose tribute empire into a true state, with provinces, resident officials, garrisons, judges and written records. All the rings together show the Triple Alliance as it stood in 1519.",
+        "confidence": "schematic",
+        "note": "The outer outline is that of the 1519 empire in the Conquest era (e1-triple-alliance, after Berdan et al. 1996 and Hassig 1988), reused here as the final stage; only the areas not added under earlier rulers are shaded in this ring, drawn schematically after Hassig. Townsend (ch. 3) credits Moctezuma II with setting up thirty-eight provinces, later fifty-five; Berdan et al. count thirty-eight tributary provinces in the Codex Mendoza plus some twenty strategic provinces on the frontiers, built up over several reigns.",
+        "clip": "land",
+        "exclude": [
+          "p3-growth-ahuitzotl",
+          "p3-flower-war-states",
+          "p3-metztitlan",
+          "p3-yopitzinco",
+          "p3-tututepec",
+          "p3-tarascan-state"
+        ],
+        "style": {
+          "color": "#d9955f"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), ch. 1."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), for the conquest lists of each ruler and the tribute provinces."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiPolygon","coordinates":[[[[-97.2,21.45],[-97.9,21.5],[-98.8,21.7],[-99.1,21.3],[-99.3,20.9],[-99.6,20.6],[-100.1,20.3],[-100.2,19.9],[-100.25,19.55],[-100.2,19.1],[-100.15,18.65],[-100.4,18.2],[-100.9,18.1],[-101.7,17.7],[-101.8,17.3],[-100,16.4],[-98,15.7],[-96.2,15.5],[-96,16.3],[-95.6,17.3],[-95.2,17.9],[-94.95,18.7],[-95.6,19.3],[-96.2,20],[-96.8,20.8],[-97.2,21.45]]],[[[-93.3,15.8],[-92.9,15.55],[-92.45,15.25],[-92.15,14.95],[-92.1,14.6],[-92.25,14.4],[-93,14.9],[-93.6,15.5],[-93.3,15.8]]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-flower-war-states",
+        "title": "Tlaxcala, Huexotzinco and their neighbours: the flower-war enemies",
+        "label": "Tlaxcala and Huexotzinco",
+        "start": "1428",
+        "end": "1519",
+        "type": "boundary",
+        "description": "East of the volcanoes, the Nahua altepetl of the Puebla–Tlaxcala valley, Tlaxcala with its four kingdoms, Huexotzinco and at times Cholula and Atlixco, were never conquered. Townsend argues that when early Mexica attacks bogged down, the stalemate was turned into the “flower wars” (xochiyaoyotl), periodic battles that kept young warriors in training and yielded captives for sacrifice, and that also explained why Tlaxcala paid no tribute. Encircled and cut off from lowland trade, Tlaxcala would be ready to ally with Cortés in 1519.",
+        "confidence": "schematic",
+        "note": "Tlaxcala approximates the core of the modern state (after Gibson 1952), widened south-west to take in Huexotzinco, Cholula and Atlixco. Their alignments shifted: Huexotzinco fought Tlaxcala in the 1510s and its refugees sheltered in Tenochtitlan, and Cholula leaned towards the Mexica by 1519 (the Conquest-era outline leaves Huexotzinco and Cholula inside the empire). The flower wars are often dated from the famine of the 1450s; Townsend (ch. 2, n. 57) notes that the concept deserves fresh study from Nahuatl sources.",
+        "style": {
+          "color": "#4f7f4f"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), ch. 1."
+          },
+          {
+            "citation": "Charles Gibson, Tlaxcala in the Sixteenth Century (Yale University Press, 1952)."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-98.48,19.5],[-98.2,19.58],[-97.9,19.48],[-97.78,19.3],[-97.95,19.15],[-98.12,19.05],[-98.22,18.9],[-98.35,18.8],[-98.5,18.82],[-98.6,18.98],[-98.6,19.2],[-98.48,19.35],[-98.48,19.5]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-tarascan-state",
+        "title": "Tarascan (Purépecha) kingdom",
+        "label": "Tarascan kingdom",
+        "start": "1428",
+        "end": "1519",
+        "type": "boundary",
+        "description": "The Purépecha kingdom ruled from Tzintzuntzan on Lake Pátzcuaro grew in the same decades as the Triple Alliance and was the one rival it never defeated. When Axayacatl invaded in 1478 or 1479 the Tarascans destroyed his army, and afterwards both powers fortified the frontier with garrisons facing each other along the Toluca valley and the Balsas basin. Gillingham counts the Purépecha among the peoples the empire enveloped but could not conquer.",
+        "confidence": "schematic",
+        "note": "Outline reused from the Conquest era (e1-tarascan-state, after Pollard 1993) and shows the kingdom at its greatest extent, about 1519; it was smaller at the start of the era. How far Tarascan control reached toward Colima and the Pacific is uncertain.",
+        "clip": "land",
+        "style": {
+          "color": "#4c6a92"
+        },
+        "sources": [
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), ch. 1."
+          },
+          {
+            "citation": "Helen Perlstein Pollard, Tariacuri's Legacy: The Prehispanic Tarascan State (University of Oklahoma Press, 1993)."
+          },
+          {
+            "citation": "Peter Gerhard, A Guide to the Historical Geography of New Spain, rev. ed. (University of Oklahoma Press, 1993)."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-102.75,20.25],[-102,20.35],[-101.3,20.3],[-100.75,20.1],[-100.42,19.9],[-100.45,19.65],[-100.35,19.4],[-100.45,19],[-100.55,18.5],[-101,18.3],[-101.6,18.1],[-102,18.05],[-102.3,17.8],[-103.4,18.3],[-103.3,18.9],[-103.3,19.4],[-103.55,19.75],[-103.3,20.1],[-102.75,20.25]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-metztitlan",
+        "title": "Metztitlán (independent)",
+        "label": "Metztitlán",
+        "start": "1428",
+        "end": "1519",
+        "type": "boundary",
+        "description": "The señorío of Metztitlán, in the deep barrancas of the Sierra de Hidalgo, beat off every attempt to conquer it. Tizoc’s coronation war against it in 1481 brought home few captives and was counted a humiliation, one reason the annals remembered him as a coward despite his almost constant campaigning.",
+        "confidence": "schematic",
+        "note": "Outline reused from the Conquest era (e1-metztitlan). Townsend (ch. 3) records Tizoc’s poor reputation but does not name the campaign; the account of the Metztitlán war is Durán’s, and Hassig (1988) dates it 1481.",
+        "style": {
+          "color": "#7d7d6b"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Peter Gerhard, A Guide to the Historical Geography of New Spain, rev. ed. (University of Oklahoma Press, 1993)."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-98.95,20.85],[-98.55,20.85],[-98.45,20.55],[-98.7,20.35],[-98.95,20.5],[-98.95,20.85]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-tututepec",
+        "title": "Tututepec (independent Mixtec kingdom)",
+        "label": "Tututepec",
+        "start": "1428",
+        "end": "1519",
+        "type": "boundary",
+        "description": "The Mixtec kingdom of Tututepec on the Pacific coast of Oaxaca, a coastal power since the days of the eleventh-century lord Eight Deer, held off the alliance’s armies under Ahuitzotl and Moctezuma II even as neighbouring Mixtec towns fell. It remained independent until the Spaniards arrived.",
+        "confidence": "schematic",
+        "note": "Outline reused from the Conquest era (e1-tututepec).",
+        "clip": "land",
+        "style": {
+          "color": "#7d7d6b"
+        },
+        "sources": [
+          {
+            "citation": "Peter Gerhard, A Guide to the Historical Geography of New Spain, rev. ed. (University of Oklahoma Press, 1993)."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-98.3,16.5],[-97.6,16.6],[-97,16.3],[-96.4,16.05],[-96.05,15.85],[-96,15.5],[-97.5,15.6],[-98.4,16.1],[-98.3,16.5]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-yopitzinco",
+        "title": "Yopitzinco (independent)",
+        "label": "Yopitzinco",
+        "start": "1428",
+        "end": "1519",
+        "type": "boundary",
+        "description": "The mountain country of the Yopes behind the Pacific coast east of Acapulco stayed outside the alliance, an unconquered pocket inside the Guerrero provinces that Ahuitzotl won in the 1490s.",
+        "confidence": "schematic",
+        "note": "Outline reused from the Conquest era (e1-yopitzinco).",
+        "clip": "land",
+        "style": {
+          "color": "#7d7d6b"
+        },
+        "sources": [
+          {
+            "citation": "Peter Gerhard, A Guide to the Historical Geography of New Spain, rev. ed. (University of Oklahoma Press, 1993)."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-99.85,16.85],[-99.6,17.25],[-99.2,17.2],[-99,16.75],[-99.1,16.4],[-99.8,16.5],[-99.85,16.85]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-lakes",
+        "title": "Lakes of the Basin of Mexico",
+        "label": "Lake Texcoco",
+        "start": "1428",
+        "end": "1519",
+        "type": "boundary",
+        "description": "The three allied capitals faced each other across this chain of shallow lakes: Tenochtitlan and Tlatelolco on their island, Texcoco on the eastern shore and Tlacopan on the western. Canoes carried tribute, food and armies across the water, and the Mexica, who had long lived off its fish, birds’ eggs, insects and algae, made it ever more productive with chinampa gardens and tamed it with dikes, causeways and aqueducts.",
+        "confidence": "approximate",
+        "note": "Shoreline reused from the Conquest era (e1-lake-texcoco), hand-drawn from the reconstructions in Sanders, Parsons and Santley (1979) and Mundy (2015). The shore moved with the seasons and with the dikes built in this era; the island outline is schematic.",
+        "style": {
+          "fill": "water"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "William T. Sanders, Jeffrey R. Parsons and Robert S. Santley, The Basin of Mexico: Ecological Processes in the Evolution of a Civilization (Academic Press, 1979)."
+          },
+          {
+            "citation": "Barbara E. Mundy, The Death of Aztec Tenochtitlan, the Life of Mexico City (University of Texas Press, 2015)."
+          }
+        ]
+      },
+      "geometry": {"type":"Polygon","coordinates":[[[-99.2,19.75],[-99.15,19.7],[-99.1,19.66],[-99.07,19.6],[-99.06,19.56],[-99.08,19.51],[-99.115,19.488],[-99.14,19.495],[-99.18,19.49],[-99.19,19.46],[-99.185,19.425],[-99.18,19.4],[-99.16,19.36],[-99.13,19.355],[-99.14,19.33],[-99.16,19.3],[-99.15,19.27],[-99.1,19.255],[-99.05,19.25],[-99,19.22],[-98.95,19.2],[-98.9,19.23],[-98.89,19.27],[-98.93,19.3],[-98.98,19.31],[-99.03,19.315],[-99.095,19.33],[-99.11,19.34],[-99.105,19.36],[-99.085,19.365],[-99.06,19.355],[-99.02,19.35],[-98.97,19.37],[-98.95,19.4],[-98.96,19.43],[-98.93,19.45],[-98.91,19.5],[-98.93,19.54],[-98.98,19.57],[-99.02,19.6],[-99,19.64],[-98.96,19.68],[-98.98,19.74],[-99.06,19.76],[-99.07,19.8],[-99.12,19.83],[-99.2,19.8],[-99.2,19.75]],[[-99.152,19.462],[-99.13,19.465],[-99.118,19.455],[-99.12,19.43],[-99.123,19.418],[-99.14,19.417],[-99.152,19.425],[-99.157,19.445],[-99.152,19.462]],[[-99.039,19.7143],[-99.045,19.712],[-99.051,19.7143],[-99.0535,19.72],[-99.051,19.7257],[-99.045,19.728],[-99.039,19.7257],[-99.0365,19.72],[-99.039,19.7143]],[[-99.08,19.4342],[-99.083,19.433],[-99.086,19.4342],[-99.0872,19.437],[-99.086,19.4398],[-99.083,19.441],[-99.08,19.4398],[-99.0788,19.437],[-99.08,19.4342]],[[-99.0298,19.3681],[-99.035,19.366],[-99.0402,19.3681],[-99.0424,19.373],[-99.0402,19.3779],[-99.035,19.38],[-99.0298,19.3779],[-99.0276,19.373],[-99.0298,19.3681]],[[-99.0003,19.2825],[-99.004,19.281],[-99.0077,19.2825],[-99.0093,19.286],[-99.0077,19.2895],[-99.004,19.291],[-99.0003,19.2895],[-98.9987,19.286],[-99.0003,19.2825]],[[-98.962,19.2222],[-98.965,19.221],[-98.968,19.2222],[-98.9692,19.225],[-98.968,19.2278],[-98.965,19.229],[-98.962,19.2278],[-98.9608,19.225],[-98.962,19.2222]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-dike-nezahualcoyotl",
+        "title": "Dike of Nezahualcoyotl",
+        "label": "Nezahualcoyotl dike",
+        "start": "1449",
+        "end": "1450",
+        "type": "boundary",
+        "description": "After a flood in 1449 swamped Tenochtitlan (Townsend notes it brought down the city’s first aqueduct), Moctezuma I turned to Nezahualcoyotl of Texcoco, famed as a builder, to close off the western part of the lake. The barrier of stakes, stone and earth, about 16 km long from Atzacoalco to Iztapalapa, protected the island from the rising eastern lake and kept its salty water away from the fresher lagoon around the city, where chinampas could thrive.",
+        "confidence": "approximate",
+        "note": "Line reused from the Conquest era (e1-dike-nezahualcoyotl); it is schematic between its two documented end points. Most sources date the dike to 1449–50.",
+        "style": {
+          "color": "#6b5a45"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Barbara E. Mundy, The Death of Aztec Tenochtitlan, the Life of Mexico City (University of Texas Press, 2015)."
+          },
+          {
+            "citation": "William T. Sanders, Jeffrey R. Parsons and Robert S. Santley, The Basin of Mexico: Ecological Processes in the Evolution of a Civilization (Academic Press, 1979)."
+          },
+          {
+            "citation": "Frances F. Berdan, Aztec Archaeology and Ethnohistory (Cambridge University Press, 2014), for the aqueducts and other waterworks."
+          }
+        ]
+      },
+      "geometry": {"type":"LineString","coordinates":[[-99.0951,19.5004],[-99.088,19.46],[-99.085,19.42],[-99.083,19.39],[-99.08,19.365]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-southern-causeway",
+        "title": "Southern causeway, built by the conquered Xochimilca",
+        "label": "Southern causeway",
+        "start": "1430",
+        "end": "1440",
+        "type": "route",
+        "description": "Townsend describes the defeated people of Xochimilco being made to build a great causeway from the island to the southern shore after Itzcoatl’s victories, the road along which captives were later marched into the city. In its final form it ran south from Tenochtitlan to the fort of Xoloc, where it forked for Iztapalapa and Coyoacan; Cortés would enter the city along it in 1519.",
+        "confidence": "approximate",
+        "note": "Alignment reused from the southern branches of e1-causeways (after Mundy 2015), following the later Calzada de Tlalpan. Durán also tells of the Xochimilca building the causeway; the decade of construction is approximate.",
+        "directional": false,
+        "style": {
+          "color": "#6b5a45"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Barbara E. Mundy, The Death of Aztec Tenochtitlan, the Life of Mexico City (University of Texas Press, 2015)."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiLineString","coordinates":[[[-99.0925,19.3589],[-99.1198,19.3571],[-99.13,19.385],[-99.135,19.405],[-99.134,19.418]],[[-99.162,19.35],[-99.15,19.36],[-99.14,19.385],[-99.133,19.398]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-chapultepec-aqueduct",
+        "title": "Chapultepec aqueduct",
+        "label": "Chapultepec aqueduct",
+        "start": "1466",
+        "type": "route",
+        "description": "Spring water from Chapultepec, the hill on the western shore, ran to Tenochtitlan in a masonry channel carried on a causeway, feeding the palaces and the central precinct. The aqueduct was rebuilt after the flood of 1449 with two channels, so that one could be cleaned or repaired while the other kept flowing, part of the system of dikes, sluices, causeways and canals that made a large city possible on a lake.",
+        "confidence": "schematic",
+        "note": "Schematic route: north-east from the springs to the Tlacopan causeway, then along it into the city (after Mundy 2015). Most accounts (Durán; Berdan 2014) date the two-channel stone aqueduct to about 1466 under Moctezuma I, with Nezahualcoyotl as builder; Townsend (ch. 3) says it was rebuilt, higher and with two troughs, under Axayacatl (r. 1469–81).",
+        "style": {
+          "color": "#3d6f8f"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Frances F. Berdan, Aztec Archaeology and Ethnohistory (Cambridge University Press, 2014), for the aqueducts and other waterworks."
+          },
+          {
+            "citation": "Barbara E. Mundy, The Death of Aztec Tenochtitlan, the Life of Mexico City (University of Texas Press, 2015)."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          }
+        ]
+      },
+      "geometry": {"type":"LineString","coordinates":[[-99.1817,19.4204],[-99.178,19.431],[-99.1715,19.4425],[-99.16,19.443],[-99.146,19.437],[-99.141,19.436],[-99.1345,19.4345]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-acuecuexcatl-flood",
+        "title": "Ahuitzotl’s Coyoacan aqueduct and the flood of 1499–1500",
+        "label": "Acuecuexcatl aqueduct",
+        "start": "1499",
+        "end": "1500",
+        "type": "route",
+        "description": "Wanting more water for the growing city, Ahuitzotl had the Acuecuexcatl springs at Coyoacan channelled to Tenochtitlan; in Durán’s account he had Coyoacan’s ruler killed for warning him against it. The flow proved too strong, and around 1499–1500 the water flooded the island, ruining houses and chinampas until the springs were closed with offerings and new works. Some accounts blame a head injury Ahuitzotl suffered during the flood for his death in 1502.",
+        "confidence": "schematic",
+        "note": "Schematic route from Coyoacan along the Coyoacan causeway to Xoloc and the city. Townsend does not mention this flood; the main account is Durán’s, and the year is given as 1499 or 1500.",
+        "style": {
+          "color": "#3d6f8f"
+        },
+        "sources": [
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Barbara E. Mundy, The Death of Aztec Tenochtitlan, the Life of Mexico City (University of Texas Press, 2015)."
+          },
+          {
+            "citation": "Frances F. Berdan, Aztec Archaeology and Ethnohistory (Cambridge University Press, 2014), for the aqueducts and other waterworks."
+          }
+        ]
+      },
+      "geometry": {"type":"LineString","coordinates":[[-99.165,19.347],[-99.162,19.35],[-99.15,19.36],[-99.14,19.385],[-99.133,19.398],[-99.134,19.418],[-99.1335,19.43]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-famine-one-rabbit",
+        "title": "Famine of One Rabbit (1454): children sold to the Totonac coast",
+        "label": "Famine of One Rabbit",
+        "start": "1450",
+        "end": "1455",
+        "type": "route",
+        "description": "In the early 1450s frost, drought and locusts ruined harvests across the central highlands, ending in the year One Rabbit (1454), remembered ever after as a time of starvation. With tribute no longer arriving and the city unable to feed itself, families in Tenochtitlan and the valley sold children, and sometimes themselves, to merchants who took them to the Totonac lowlands of the Gulf coast, where food could still be had. Townsend sees the famine as a lesson the Mexica swore never to repeat.",
+        "confidence": "schematic",
+        "note": "Schematic line from the basin to the Totonac country around Cempoala. Townsend (ch. 2) has the harvests fail from 1454 for four more years; Durán, the annals and most modern accounts (e.g. Hassig 1988) put the bad years in 1450–54, with One Rabbit the worst, and recovery by 1455.",
+        "style": {
+          "color": "#8a6d3b"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Domingo Chimalpahin, Codex Chimalpahin, ed. and trans. Arthur J. O. Anderson and Susan Schroeder, 2 vols. (University of Oklahoma Press, 1997)."
+          }
+        ]
+      },
+      "geometry": {"type":"LineString","coordinates":[[-99.13,19.43],[-98.6,19.62],[-98,19.8],[-97.45,19.9],[-96.85,19.7],[-96.45,19.5]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-pochteca-routes",
+        "title": "Merchant routes to Xicallanco and Xoconochco",
+        "label": "Pochteca routes",
+        "start": "1428",
+        "end": "1519",
+        "type": "route",
+        "description": "The professional merchants of the valley, the pochteca of Tlatelolco, Tenochtitlan and allied cities, travelled in armed caravans to their meeting place at Tochtepec and on to the Gulf ports such as Xicallanco or across the Isthmus to Xoconochco, trading the capital’s crafts and slaves for cacao, feathers, jade, shells and fine cloth. Townsend notes that the tlatoani also used merchants as his eyes, sending them to report on lands not yet conquered.",
+        "confidence": "schematic",
+        "note": "Schematic routes after the merchants’ accounts in Book 9 of the Florentine Codex, which describe these journeys in Ahuitzotl’s reign; the exact roads are not known.",
+        "style": {
+          "color": "#c08a3e"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Bernardino de Sahagún, Florentine Codex: General History of the Things of New Spain, trans. Arthur J. O. Anderson and Charles E. Dibble (School of American Research and University of Utah, 1950–82), Book 9, The Merchants."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012)."
+          }
+        ]
+      },
+      "geometry": {"type":"MultiLineString","coordinates":[[[-99.13,19.43],[-98.88,19.26],[-98.75,18.95],[-98.45,18.6],[-97.9,18.5],[-97.4,18.45],[-96.9,18.2],[-96.123,18.0875]],[[-96.123,18.0875],[-95.6,18],[-94.95,18.1],[-94.4,18.15],[-93.6,18.35],[-92.6,18.5],[-91.88,18.63]],[[-96.123,18.0875],[-95.6,17.5],[-95.25,16.35],[-94.4,16.2],[-93.6,15.7],[-92.7267,15.3154]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-azcapotzalco",
+        "title": "Fall of Azcapotzalco and the Tepanec War",
+        "label": "Azcapotzalco 1428",
+        "date": "1428",
+        "type": "battle",
+        "description": "Azcapotzalco, capital of the Tepanecs, had dominated the valley under its long-lived king Tezozomoc, with Tenochtitlan as its favoured client. When Tezozomoc died in 1426, his son Maxtla seized power and Chimalpopoca of Tenochtitlan was killed, in most accounts on Maxtla’s orders; Itzcoatl then allied with the exiled Texcocan prince Nezahualcoyotl and the ousted royal house of Tlacopan, and after a year or so of fighting their forces took the city. Azcapotzalco never recovered its power, though it kept the valley’s great slave market.",
+        "confidence": "approximate",
+        "note": "Point at the centre of the colonial town; the Tepanec capital lay around it. The annals differ by a year or two: most give 1428 for Azcapotzalco’s fall, Townsend (ch. 2) has Maxtla flee and vanish in 1431, and other accounts have him killed. Gillingham (ch. 1) also dates the end of Mexica subordination to Azcapotzalco to 1428.",
+        "modern_place": "Azcapotzalco, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), ch. 1."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "John Bierhorst, trans., History and Mythology of the Aztecs: The Codex Chimalpopoca (University of Arizona Press, 1992), for the Annals of Cuauhtitlan."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.1846,19.4844]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-tlacopan",
+        "title": "Tlacopan (Tacuba)",
+        "label": "Tlacopan",
+        "start": "1428",
+        "end": "1519",
+        "type": "city",
+        "description": "The third and junior partner of the alliance ruled the Tepanec towns west of the lake after Azcapotzalco fell. Townsend describes its royal house as the maternal kin of the Azcapotzalco heir whom Maxtla killed, which made it the loser in his coup and a natural ally of Itzcoatl. It took the smallest share of the alliance’s tribute.",
+        "confidence": "precise",
+        "note": "Colonial sources followed by Carrasco (1999) give Tenochtitlan and Texcoco two-fifths each of tribute won together and Tlacopan one-fifth; Townsend (ch. 2) says only that the Mexica took the largest share and were careful not to take too much. Townsend also makes Chimalpopoca’s mother a Tlacopan noblewoman; many other accounts name her as Ayauhcihuatl, a daughter of Tezozomoc of Azcapotzalco.",
+        "modern_place": "Tacuba, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Pedro Carrasco, The Tenochca Empire of Ancient Mexico: The Triple Alliance of Tenochtitlan, Tetzcoco, and Tlacopan (University of Oklahoma Press, 1999)."
+          },
+          {
+            "citation": "Peter Gerhard, A Guide to the Historical Geography of New Spain, rev. ed. (University of Oklahoma Press, 1993)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.1874,19.4592]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-tenochtitlan",
+        "title": "Tenochtitlan",
+        "label": "Tenochtitlan",
+        "start": "1428",
+        "end": "1519",
+        "type": "city",
+        "description": "In ninety years the Mexica capital grew from a marshy town into a planned city of straight streets and canals, divided into four quarters (Moyotlan, Atzacualco, Cuepopan and Zoquiapan) around a walled ceremonial precinct, royal palaces, a zoo and aviaries. About 1430 Itzcoatl had older painted histories burned so that new ones could present the Mexica rise as destined. Townsend estimates that the island held no more than about 50,000 people in the 1470s, with perhaps 100,000 in the wider lakeside urban area; most scholars put the city far higher by 1519.",
+        "confidence": "precise",
+        "note": "Point at the Zócalo, just south of the ceremonial precinct (see p3-templo-mayor). Population estimates differ widely: Townsend (ch. 3 and n. 27) argues that 250,000 is impossible on an island of about 5.4 square miles; Gillingham (Introduction) writes of hundreds of thousands; Smith and others suggest roughly 200,000 for Tenochtitlan and Tlatelolco together in 1519. Townsend dates the book burning to between 1428 and 1432.",
+        "modern_place": "Zócalo, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), Introduction."
+          },
+          {
+            "citation": "Barbara E. Mundy, The Death of Aztec Tenochtitlan, the Life of Mexico City (University of Texas Press, 2015)."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.1332,19.4326]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-templo-mayor",
+        "title": "Templo Mayor: rebuildings and the dedication of 1487",
+        "label": "Templo Mayor",
+        "start": "1428",
+        "end": "1519",
+        "type": "political",
+        "description": "The twin temple of Huitzilopochtli and Tlaloc at the heart of Tenochtitlan was enlarged by encasing the old pyramid in a new one at least seven times, and archaeologists have tied several stages to reigns of this era, including a great enlargement begun under Itzcoatl and the stage of Axayacatl’s reign with the carved Coyolxauhqui stone. Ahuitzotl rededicated the temple in 1487 with the sacrifice of captives from his Huastec and other wars; the chroniclers’ counts of tens of thousands of victims are probably inflated. Just west of it, excavations since 2015 have uncovered the huei tzompantli, the great skull rack, enlarged in phases around 1486–1502.",
+        "confidence": "precise",
+        "note": "Townsend (ch. 3) describes the twin temples, their repeated rebuilding and the growth of sacrifice by Moctezuma II’s reign, and mentions the skull-rack discovery in her notes. Stage dates follow Matos Moctezuma (1988), who links Stage III to a glyph for 1431 and Stage IVb to one for 1469. Durán gives 80,400 victims for 1487, a figure modern scholars doubt.",
+        "modern_place": "Templo Mayor",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Eduardo Matos Moctezuma, The Great Temple of the Aztecs: Treasures of Tenochtitlan (Thames and Hudson, 1988), for the building stages."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Instituto Nacional de Antropología e Historia (INAH), excavation reports on the Huei Tzompantli of Tenochtitlan (2015–2017)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.1314,19.4351]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-tlatelolco",
+        "title": "Conquest of Tlatelolco",
+        "label": "Tlatelolco 1473",
+        "date": "1473",
+        "type": "battle",
+        "description": "Tlatelolco, the Mexica twin city on the north of the island, had its own kings and the valley’s greatest market, and had fought beside Tenochtitlan since the war on Azcapotzalco, collecting its own tribute in places such as the Toluca valley. Resentful of its junior share and of Axayacatl’s election, its king Moquihuixtli humiliated his Tenochca wife, Axayacatl’s sister, and prepared for war. In 1473 Axayacatl’s warriors stormed the city, Moquihuixtli fell or leapt from his temple, and Tlatelolco lost its kingship, though its market went on to astonish the Spaniards in 1519.",
+        "confidence": "precise",
+        "note": "Point at the archaeological zone of Tlatelolco (Plaza de las Tres Culturas). Gillingham (Introduction) calls Tlatelolco and Texcoco the empire’s junior partners; Townsend (ch. 3) and most scholars treat Tlatelolco as conquered in 1473 and Tlacopan as the third partner.",
+        "modern_place": "Zona Arqueológica de Tlatelolco",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), Introduction."
+          },
+          {
+            "citation": "Domingo Chimalpahin, Codex Chimalpahin, ed. and trans. Arthur J. O. Anderson and Susan Schroeder, 2 vols. (University of Oklahoma Press, 1997)."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.1377,19.4513]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-texcoco",
+        "title": "Texcoco under Nezahualcoyotl and Nezahualpilli",
+        "label": "Texcoco",
+        "start": "1431",
+        "end": "1515",
+        "type": "city",
+        "description": "Texcoco, chief city of the Acolhua on the eastern shore, was the alliance’s second capital. Nezahualcoyotl, who had fled to Tlaxcala after Tepanec forces killed his father, became its king about 1431 and ruled until 1472, famous as a builder, lawgiver and poet; Axayacatl then secured the throne for Nezahualcoyotl’s young son Nezahualpilli (r. 1472–c. 1515). Tenochtitlan meddled ever more in Texcocan politics: Nezahualpilli’s Mexica wife was executed for adultery in 1498, Moctezuma II forced the strangling of Nezahualpilli’s heir Huexotzincatzin, and a disputed succession in 1515 left the kingdom divided on the eve of the Spanish arrival.",
+        "confidence": "precise",
+        "note": "Point at the centre of modern Texcoco; Townsend (ch. 2) says it was called the Paris of ancient Mexico for its buildings and art. Nezahualcoyotl’s installation is usually dated 1431; Townsend gives no year. Townsend (ch. 3) places the 1498 execution “just before” Moctezuma II took office, which was in 1502.",
+        "modern_place": "Texcoco, México, Mexico",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Pedro Carrasco, The Tenochca Empire of Ancient Mexico: The Triple Alliance of Tenochtitlan, Tetzcoco, and Tlacopan (University of Oklahoma Press, 1999)."
+          },
+          {
+            "citation": "John Bierhorst, trans., History and Mythology of the Aztecs: The Codex Chimalpopoca (University of Arizona Press, 1992), for the Annals of Cuauhtitlan."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.8826,19.511]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-chalco",
+        "title": "War against Chalco",
+        "label": "Chalco 1455–65",
+        "start": "1455",
+        "end": "1465",
+        "type": "battle",
+        "description": "The Chalca, a powerful confederation of altepetl in the south-eastern basin that the alliance had subdued once before, grew restive during the famine. Moctezuma I’s war against them, fought in earnest from about 1455, ended in 1465 with Chalco’s royal lines deposed and the region governed by men chosen in Tenochtitlan; the Cihuacoatl Tlacaelel took a Chalca princess as his principal wife.",
+        "confidence": "approximate",
+        "note": "Point at Chalco on the old lakeshore, standing for the whole Chalca confederation (Chalco Atenco, Tlalmanalco, Amaquemecan, Tenanco). Townsend (ch. 2) dates the main war 1455–65; other annals begin the fighting in the 1440s.",
+        "modern_place": "Chalco de Díaz Covarrubias",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Domingo Chimalpahin, Codex Chimalpahin, ed. and trans. Arthur J. O. Anderson and Susan Schroeder, 2 vols. (University of Oklahoma Press, 1997)."
+          },
+          {
+            "citation": "John Bierhorst, trans., History and Mythology of the Aztecs: The Codex Chimalpopoca (University of Arizona Press, 1992), for the Annals of Cuauhtitlan."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.8958,19.2612]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-amaquemecan",
+        "title": "Amaquemecan: the Chalca Woman’s Song and the return of Chalco’s kings",
+        "label": "Amaquemecan",
+        "date": "1479",
+        "type": "political",
+        "description": "Amaquemecan (Amecameca), at the foot of the volcanoes, was one of the Chalca altepetl and home of the musician Quecholcohuatl. In 1479 he and other Chalca nobles performed the “Chalca Woman’s Song” before Axayacatl, a captive concubine’s bawdy lament that doubled as a plea for Chalco’s dignity; the king was delighted, and the talks that followed led to the restoration of the Chalca royal lines. Townsend draws on the story, told by the Chalca historian Chimalpahin, to show Mexica rule as negotiation as well as terror.",
+        "confidence": "approximate",
+        "note": "The performance took place in Axayacatl’s palace in Tenochtitlan; the point marks the singer’s home altepetl. Townsend (ch. 3) places the restoration under Axayacatl, after 1479, but the Annals of Cuauhtitlan count twenty-one years of rule by outsiders after 1465, which points to about 1486, under Tizoc.",
+        "modern_place": "Amecameca de Juárez",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Domingo Chimalpahin, Codex Chimalpahin, ed. and trans. Arthur J. O. Anderson and Susan Schroeder, 2 vols. (University of Oklahoma Press, 1997)."
+          },
+          {
+            "citation": "John Bierhorst, trans., History and Mythology of the Aztecs: The Codex Chimalpopoca (University of Arizona Press, 1992), for the Annals of Cuauhtitlan."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.7663,19.1246]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-cuauhnahuac",
+        "title": "Cuauhnahuac (Cuernavaca)",
+        "label": "Cuauhnahuac",
+        "start": "1430",
+        "end": "1440",
+        "type": "battle",
+        "description": "The Tlahuica city of Cuauhnahuac, in the warm valleys south of the basin, grew cotton, which would not grow in the highlands. Itzcoatl’s armies conquered it in the 1430s, the alliance’s first great conquest beyond the basin, and it became the head of a tribute province that paid in cotton cloth. It was also the homeland of Moctezuma I’s mother, a Cuauhnahuac princess whom Huitzilihuitl had won after an earlier war.",
+        "confidence": "approximate",
+        "note": "Point at the Palacio de Cortés, built on a pre-Hispanic platform at the old town centre. Townsend (ch. 2) tells the story of Huitzilihuitl’s war and marriage, which belongs before 1428; the Codex Mendoza lists Cuauhnahuac among Itzcoatl’s conquests.",
+        "modern_place": "Palacio de Cortés, Cuernavaca",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), for the conquest lists of each ruler and the tribute provinces."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.2342,18.9218]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-coixtlahuaca",
+        "title": "Conquest of Coixtlahuaca",
+        "label": "Coixtlahuaca 1458",
+        "date": "1458",
+        "type": "battle",
+        "description": "Coixtlahuaca, a wealthy Mixtec and Chocho kingdom and market town in the northern Mixteca Alta, was conquered by Moctezuma I after, in Durán’s account, its people killed merchants from the valley. Its fall opened the way into Oaxaca, and it became the head of one of the larger tribute provinces in the Codex Mendoza.",
+        "confidence": "approximate",
+        "note": "Hassig (1988) dates the conquest 1458; some annals give a year or two later. Townsend does not discuss it.",
+        "modern_place": "San Juan Bautista Coixtlahuaca",
+        "sources": [
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), for the conquest lists of each ruler and the tribute provinces."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-97.3234,17.7239]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-cuetlaxtlan",
+        "title": "Cuetlaxtlan (Cotaxtla) on the Gulf coast",
+        "label": "Cuetlaxtlan",
+        "start": "1460",
+        "end": "1475",
+        "type": "battle",
+        "description": "Cuetlaxtlan, in the hot Gulf lowlands, sent cotton cloth, cacao and other lowland goods up to the highlands. Conquered under Moctezuma I, it rebelled, in Durán’s account killing the alliance’s tribute collectors, and was reconquered, the last major campaign coming under Axayacatl in the 1470s. Officials of its governor were among the first Mexica to meet the Spaniards, in 1518 and 1519.",
+        "confidence": "approximate",
+        "note": "Dates differ among the annals; the range covers the first conquest and the reconquest. Townsend does not discuss Cuetlaxtlan by name.",
+        "modern_place": "Cotaxtla, Veracruz",
+        "sources": [
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), for the conquest lists of each ruler and the tribute provinces."
+          },
+          {
+            "citation": "Hugh Thomas, Conquest: Montezuma, Cortés, and the Fall of Old Mexico (Simon & Schuster, 1993)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-96.3972,18.8342]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-huasteca",
+        "title": "Wars in the Huasteca",
+        "label": "Huasteca",
+        "start": "1440",
+        "end": "1487",
+        "type": "battle",
+        "description": "The Huastecs of the north-eastern Gulf lowlands resisted fiercely, and Townsend quotes Durán’s account of a campaign in which the allied armies burned their temple and killed young and old alike, a fate meant to terrify other altepetl into submission. Moctezuma I’s armies first took towns such as Tochpan (Tuxpan) and Tziccoac; Ahuitzotl returned in 1486–87, and the captives of that campaign were among those sacrificed at the Templo Mayor in 1487.",
+        "confidence": "schematic",
+        "note": "The point at Tuxpan stands for the Huastec campaigns in general, whose battle sites are not known precisely. Townsend (ch. 2) does not date the episode; Durán places the first Huastec war in Moctezuma I’s reign.",
+        "modern_place": "Túxpam de Rodríguez Cano",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-97.4045,20.9518]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-toluca-valley",
+        "title": "Conquest of the Toluca valley",
+        "label": "Toluca valley",
+        "start": "1474",
+        "end": "1476",
+        "type": "battle",
+        "description": "The Toluca valley west of the basin, home to Matlatzinca, Mazahua and Otomí speakers, was conquered by Axayacatl in the mid-1470s, partly to forestall the expanding Tarascans. The Mexica took land there for their nobles and settlers, and Townsend cites a valley town where, under Moctezuma II, wards were named for resident temple lords, merchants, rulers and Mexica, a sign of the closer administration of his reign. The point marks Calixtlahuaca, the hilltop Matlatzinca centre near Toluca.",
+        "confidence": "approximate",
+        "note": "Hassig (1988) gives 1474–76 for the main campaigns; other dates in the annals range from 1472 to 1478. The town with Mexica wards is Tepemaxalco, near Toluca (Townsend ch. 3, n. 44); its exact site is not mapped.",
+        "modern_place": "Calixtlahuaca",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Peter Gerhard, A Guide to the Historical Geography of New Spain, rev. ed. (University of Oklahoma Press, 1993)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-99.6889,19.3343]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-tarascan-defeat",
+        "title": "Defeat by the Tarascans",
+        "label": "Tarascan defeat 1478–79",
+        "start": "1478",
+        "end": "1479",
+        "type": "battle",
+        "description": "Axayacatl’s invasion of the Tarascan kingdom ended in the worst defeat the alliance ever suffered. Near the frontier town of Taximaroa his army met a larger Tarascan force and was routed; Gillingham gives the dead as about twenty thousand. The alliance never again attacked the Tarascans in force, and the frontier hardened into lines of facing fortresses.",
+        "confidence": "approximate",
+        "note": "Location approximate: accounts place the fighting around Taximaroa (modern Ciudad Hidalgo) on the road to Tzintzuntzan. Gillingham (ch. 1) dates it 1478; other sources give 1479. Townsend does not discuss it.",
+        "modern_place": "Ciudad Hidalgo, Michoacán",
+        "sources": [
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), ch. 1."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Helen Perlstein Pollard, Tariacuri's Legacy: The Prehispanic Tarascan State (University of Oklahoma Press, 1993)."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-100.5557,19.6919]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-huaxyacac",
+        "title": "Huaxyacac (Oaxaca): Mexica garrison",
+        "label": "Huaxyacac",
+        "start": "1486",
+        "end": "1502",
+        "type": "political",
+        "description": "The alliance held the Valley of Oaxaca, a land of Zapotec and Mixtec kingdoms, through a garrison and colony of settlers from the valley of Mexico at Huaxyacac, on the site of the modern city of Oaxaca, which still bears its Nahuatl name. It was the base for Ahuitzotl’s campaigns towards Tehuantepec and Xoconochco.",
+        "confidence": "approximate",
+        "note": "The garrison is usually dated to Ahuitzotl’s reign; Durán describes an earlier conquest of Huaxyacac and settlement of colonists under Moctezuma I. Gillingham (ch. 1) counts the Zapotecs among the peoples the empire surrounded but did not conquer, which is true of the Isthmus kingdom (see p3-tehuantepec).",
+        "modern_place": "Oaxaca de Juárez",
+        "sources": [
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          },
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), ch. 1."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-96.7254,17.0605]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-tehuantepec",
+        "title": "Ahuitzotl’s war with the Isthmus Zapotecs",
+        "label": "Guiengola",
+        "start": "1496",
+        "end": "1497",
+        "type": "battle",
+        "description": "Ahuitzotl’s armies crossed the Isthmus of Tehuantepec on the way to Xoconochco, but the Zapotec king Cosijoeza held out in the mountain fortress of Guiengola above Tehuantepec. According to later Zapotec and Dominican tradition, the war ended in a truce sealed by Cosijoeza’s marriage to a daughter of Ahuitzotl, which left the Isthmus Zapotecs independent but let merchants and armies pass.",
+        "confidence": "approximate",
+        "note": "Point at the ruins of Guiengola. The dates and details come mainly from the seventeenth-century chronicle of Francisco de Burgoa and are uncertain.",
+        "modern_place": "Guiengola",
+        "sources": [
+          {
+            "citation": "Judith Francis Zeitlin, Cultural Politics in Colonial Tehuantepec: Community and State among the Isthmus Zapotec, 1500–1750 (Stanford University Press, 2005)."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), ch. 1."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-95.3232,16.3859]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-xoconochco",
+        "title": "Conquest of Xoconochco (Soconusco)",
+        "label": "Xoconochco",
+        "start": "1486",
+        "end": "1502",
+        "type": "battle",
+        "description": "The Pacific plain of Xoconochco grew some of the finest cacao in Mesoamerica and traded in quetzal feathers and jaguar skins. The merchants’ own traditions tell of valley traders besieged for four years in the region of Ayotlan before fighting their way free; Ahuitzotl’s armies then brought Xoconochco under tribute, probably around 1500, making it the alliance’s most distant province.",
+        "confidence": "approximate",
+        "note": "Point at the village of Soconusco (Acapetahua), near the province’s old head town; the pre-Hispanic site is not precisely known. The date range covers Ahuitzotl’s reign, as the sources do not agree on a year.",
+        "modern_place": "Soconusco, Chiapas",
+        "sources": [
+          {
+            "citation": "Bernardino de Sahagún, Florentine Codex: General History of the Things of New Spain, trans. Arthur J. O. Anderson and Charles E. Dibble (School of American Research and University of Utah, 1950–82), Book 9, The Merchants."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Barbara Voorhies, ed., Ancient Trade and Tribute: Economies of the Soconusco Region of Mesoamerica (University of Utah Press, 1989)."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-92.7267,15.3154]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-tochtepec",
+        "title": "Tochtepec: merchants’ meeting place and garrison",
+        "label": "Tochtepec",
+        "start": "1486",
+        "end": "1519",
+        "type": "economic",
+        "description": "Tochtepec (Tuxtepec), on the Papaloapan river where the highland roads met the Gulf lowlands, was where the merchant guilds of the valley cities gathered before journeys to the coasts. A garrison and tribute centre, it headed a province that paid in lowland luxuries such as cacao, rubber and tropical feathers.",
+        "confidence": "approximate",
+        "note": "The merchants’ accounts in Book 9 of the Florentine Codex describe Tochtepec in Ahuitzotl’s reign; when it was first conquered (under Moctezuma I or Axayacatl) is uncertain.",
+        "modern_place": "San Juan Bautista Tuxtepec",
+        "sources": [
+          {
+            "citation": "Bernardino de Sahagún, Florentine Codex: General History of the Things of New Spain, trans. Arthur J. O. Anderson and Charles E. Dibble (School of American Research and University of Utah, 1950–82), Book 9, The Merchants."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), for the conquest lists of each ruler and the tribute provinces."
+          },
+          {
+            "citation": "Frances F. Berdan, Richard E. Blanton, Elizabeth H. Boone, Mary G. Hodge, Michael E. Smith and Emily Umberger, Aztec Imperial Strategies (Dumbarton Oaks, 1996), esp. the map of tributary and strategic provinces."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-96.1228,18.0875]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-xicallanco",
+        "title": "Xicallanco: port of trade",
+        "label": "Xicallanco",
+        "start": "1428",
+        "end": "1519",
+        "type": "economic",
+        "description": "Xicallanco, at the mouth of the Laguna de Términos on the edge of the Maya lowlands, was a port of trade where Nahua merchants lived beside Chontal Maya traders and highland goods met those of Yucatán and Central America. Townsend counts it among the neutral coastal towns where peoples who were otherwise at war could do business, exchanging the capital’s crafts and surplus slaves for cacao, cloth, shells and feathers.",
+        "confidence": "approximate",
+        "note": "The site lies on the Atasta (Xicalango) peninsula opposite Ciudad del Carmen; the geocoder does not find it, so no modern_place is given. Townsend (ch. 2) also names Cozumel, which lies off the map, as such a neutral port.",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "France V. Scholes and Ralph L. Roys, The Maya Chontal Indians of Acalan-Tixchel (Carnegie Institution of Washington, 1948)."
+          },
+          {
+            "citation": "Bernardino de Sahagún, Florentine Codex: General History of the Things of New Spain, trans. Arthur J. O. Anderson and Charles E. Dibble (School of American Research and University of Utah, 1950–82), Book 9, The Merchants."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-91.88,18.63]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-atlixco",
+        "title": "Atlixco: flower-war battlefield",
+        "label": "Atlixco",
+        "start": "1500",
+        "end": "1510",
+        "type": "battle",
+        "description": "The plain of Atlixco, below Popocatepetl on the far side of the volcanoes from the valley, was a customary battleground of the flower wars against Huexotzinco and its neighbours. Gillingham calls the war against Atlixco the Mexica’s first major war of the sixteenth century. Townsend notes that people from Atlixco, Tlaxcala and Huexotzinco came, though enemies, to watch a royal execution at Texcoco in 1498.",
+        "confidence": "approximate",
+        "note": "Gillingham (ch. 1) gives no year; the date range is an estimate for the early years of Moctezuma II’s reign. The point marks the modern town, not a battlefield.",
+        "modern_place": "Atlixco",
+        "sources": [
+          {
+            "citation": "Paul Gillingham, Mexico: A 500-Year History (Atlantic Monthly Press, 2025), ch. 1."
+          },
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.4378,18.9089]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-huexotzinco",
+        "title": "Huexotzinco’s war with Tlaxcala and flight to Tenochtitlan",
+        "label": "Huexotzinco",
+        "start": "1512",
+        "end": "1518",
+        "type": "political",
+        "description": "Huexotzinco, on the eastern slopes of Iztaccihuatl, was one of the alliance’s flower-war enemies and an old rival of Tlaxcala. In the 1510s, Townsend writes, Moctezuma II incited it to fight Tlaxcala; when Huexotzinco lost, he had to take in many of its people as refugees. In 1519–21 Huexotzinco sided with Cortés.",
+        "confidence": "approximate",
+        "note": "Townsend (ch. 3) places the war around the time of Nezahualpilli’s death (c. 1515) without a firm date; other accounts put the fighting between about 1512 and 1518.",
+        "modern_place": "Huejotzingo",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Charles Gibson, Tlaxcala in the Sixteenth Century (Yale University Press, 1952)."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the sequence and approximate dates of conquests by reign."
+          },
+          {
+            "citation": "Fray Diego Durán, The History of the Indies of New Spain, trans. Doris Heyden (University of Oklahoma Press, 1994)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-98.407,19.1592]}
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "triple-alliance",
+        "id": "p3-banderas-1518",
+        "title": "Moctezuma’s envoys meet Grijalva’s ships",
+        "label": "Envoys meet strangers, 1518",
+        "date": "1518",
+        "type": "political",
+        "description": "In 1518 Moctezuma II sent observers to watch strangers who had been seen off the Maya coast; Townsend describes them recording the newcomers and their great ships in painted glyphs and hurrying the report back to the capital. Near the river the Spaniards named Río de Banderas, envoys of the governor of Cuetlaxtlan met Juan de Grijalva’s expedition and traded with it. A year later Cortés landed on the same stretch of coast.",
+        "confidence": "approximate",
+        "note": "Río de Banderas is usually identified with the mouth of the Jamapa at Boca del Río. Townsend (ch. 3) does not name the place; her scene of the watchers includes horses, which Grijalva’s expedition does not appear to have carried, so it may draw on the landing of 1519.",
+        "modern_place": "Boca del Río, Veracruz",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Bernal Díaz del Castillo, The Conquest of New Spain, trans. J. M. Cohen (Penguin, 1963)."
+          },
+          {
+            "citation": "Hugh Thomas, Conquest: Montezuma, Cortés, and the Fall of Old Mexico (Simon & Schuster, 1993)."
+          }
+        ]
+      },
+      "geometry": {"type":"Point","coordinates":[-96.1061,19.1034]}
+    }
+  ]
+}

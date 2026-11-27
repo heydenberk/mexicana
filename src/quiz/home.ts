@@ -1,4 +1,6 @@
 // The front page: flashcard totals, each era with its Study and Quiz buttons, and the control that forgets everything.
+import { readingHtml } from '../books';
+import { formatYears } from '../dates';
 import { esc } from '../html';
 import { STUDY_ERAS, decks, studyOrder } from './catalog';
 import { $, OVERVIEW, clearMap, fit, setLayout } from './map';
@@ -26,8 +28,8 @@ export function renderHome() {
     return `<li class="era-card">
       <span class="era-card-num">${i + 1}</span>
       <span class="era-card-title">${esc(era.title)}</span>
-      <span class="era-card-years">${era.start}–${era.end}</span>
-      ${era.reading ? `<span class="era-card-reading">Gillingham ${esc(era.reading)}</span>` : ''}
+      <span class="era-card-years">${formatYears(era.start, era.end)}</span>
+      ${era.reading?.length ? `<span class="era-card-reading">${readingHtml(era.reading, 'brief')}</span>` : ''}
       <span class="era-card-stats">${stats}</span>
       <span class="era-card-actions">
         <a class="chip" href="#study=${esc(era.id)}">Study</a>
@@ -39,7 +41,7 @@ export function renderHome() {
   const due = all.review + all.learning;
   const studiedAny = Object.keys(states).length > 0;
   $('quiz').innerHTML = `
-    <p class="quiz-intro">Flashcards and quizzes on every era of the atlas, from the Mexica world to the present, drawn from Gillingham's <cite>Mexico: A 500-Year History</cite>. The flashcards bring each card back just before you would forget it; each quiz draws ten of an era's cards at random.</p>
+    <p class="quiz-intro">Flashcards and quizzes on every era of the atlas, from the ancient Maya to the present, drawn from Stuart's <cite>The Four Heavens</cite>, Townsend's <cite>Fifth Sun</cite> and Gillingham's <cite>Mexico: A 500-Year History</cite>. The flashcards bring each card back just before you would forget it; each quiz draws ten of an era's cards at random.</p>
     <section class="study-box">
       <h2>Flashcards</h2>
       <p class="study-box-counts">${allCards.length.toLocaleString('en')} cards · ${due ? `<strong>${due} due</strong>` : 'none due'} · ${all.fresh} new for today</p>

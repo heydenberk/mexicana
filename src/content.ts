@@ -91,8 +91,8 @@ export function aboutHtml(): string {
     .join('');
   return `
     <h2 id="about-title">About this atlas</h2>
-    <p>A companion for reading the history of Mexico: events, routes and territories from the Spanish conquest to the present, plotted on real terrain rather than on period maps. Pick an era on the timeline or in the list; click anything on the map for its date, a short explanation, how confident the mapping is, and sources.</p>
-    <p>It was made to accompany Paul Gillingham, <cite>Mexico: A 500-Year History</cite> (Atlantic Monthly Press, 2025); each era lists the chapters to read alongside it, and where the book and the map's other sources differ, the feature's mapping note says so.</p>
+    <p>A companion for reading the history of Mexico: events, routes and territories from the ancient Maya to the present, plotted on real terrain rather than on period maps. Pick an era on the timeline or in the list; click anything on the map for its date, a short explanation, how confident the mapping is, and sources.</p>
+    <p>It was made to accompany Paul Gillingham, <cite>Mexico: A 500-Year History</cite> (Atlantic Monthly Press, 2025), from the conquest on; and before it, David Stuart, <cite>The Four Heavens: A New History of the Ancient Maya</cite> (Princeton University Press, 2026), and Camilla Townsend, <cite>Fifth Sun: A New History of the Aztecs</cite> (Oxford University Press, 2019), which also follows the Nahuas through the conquest and their first century under Spain. Each era lists the chapters to read alongside it, and where the books and the map's other sources differ, the feature's mapping note says so.</p>
     <h3>How confident is each feature?</h3>
     <dl class="confidence-list">${levels}</dl>
     <p>Historical territories (empires, provinces, rebel zones) rarely had surveyed borders. They are drawn simply, from standard historical atlases and descriptions, and marked approximate or schematic. Treaty lines are built from the treaty texts. Coastlines are modern.</p>

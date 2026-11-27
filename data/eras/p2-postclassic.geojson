@@ -1,0 +1,1969 @@
+{
+  "type": "FeatureCollection",
+  "name": "Postclassic Mesoamerica (900–1428)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tonina",
+        "title": "Tonina's last dated monument (909)",
+        "label": "Tonina",
+        "date": "909-01-16",
+        "type": "political",
+        "description": "Tonina, a highland kingdom in the Ocosingo valley of Chiapas, outlived most lowland courts, among them its old rival Palenque, and erected the last known monument with a Long Count date, for the k'atun ending of January 909. After that its inscriptions stop, its pottery turns toward highland traditions, and many sculptures of kings and captives seem to have been smashed. Stuart takes 909 as roughly the last breath of the Classic order, just as a new one was taking shape at Chichen Itza.",
+        "confidence": "precise",
+        "note": "10.4.0.0.0 12 Ahau 3 Uo, converted with the Martin–Skidmore correlation that Stuart's timeline uses (16 January 909; 13 January with the older GMT correlation). The monument usually cited is Tonina Monument 101. Point at the acropolis. Stuart's timeline also gives Xultun Stela 10 (899) as the last dated monument of the central lowlands.",
+        "modern_place": "Toniná, Ocosingo",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12, and appendix B (timeline)."
+          },
+          {
+            "citation": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens, 2nd ed. (Thames & Hudson, 2008), for Terminal Classic dates."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.0096,
+          16.9006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-uxmal",
+        "title": "Uxmal, greatest of the Puuc cities",
+        "label": "Uxmal",
+        "start": "900",
+        "end": "950",
+        "type": "city",
+        "description": "Uxmal, in the Puuc hills of western Yucatán, had become by the later ninth century the capital of a sizeable regional kingdom under a dynastic ruler, and the leading city of the west. Its ballcourt was dedicated in 905, and its vast palace courts, such as the Nunnery Quadrangle, and its feathered-serpent imagery show a court reworking old Maya kingship with new, cosmopolitan symbols. Building there largely stopped by about 950; the Xiu lineage of later Yucatán remembered the Puuc region as its ancestral home.",
+        "confidence": "precise",
+        "note": "Stuart (chs. 10 and 12) puts Uxmal's height at about 850–950; its rise belongs to the previous era. Ballcourt date 10.3.15.16.14 = 11 January 905 (Martin–Skidmore). Landa's story of lords from the south settling in the hills opposite Mayapan, which Stuart takes to mean the Puuc cities, is discussed under p2-mayapan-league.",
+        "modern_place": "Uxmal",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 10 and 12, and appendix B (timeline)."
+          },
+          {
+            "citation": "Jeff Karl Kowalski, The House of the Governor: A Maya Palace of Uxmal, Yucatan, Mexico (University of Oklahoma Press, 1987)."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.7706,
+          20.3603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-chichen-itza",
+        "title": "Chichen Itza",
+        "label": "Chichen Itza",
+        "start": "900",
+        "end": "1100",
+        "type": "city",
+        "description": "After 900 Chichen Itza grew from a pilgrimage centre with Puuc-style ancestral shrines into the leading power of northern Yucatán, raising the Temple of K'uk'ulkan (the Castillo), the Temple of the Warriors and the largest ballcourt in Mesoamerica beside a platform carved with racks of skulls. Their atlatl-armed warriors and feathered serpents mix Maya and central Mexican styles, and Stuart suggests it was conceived as a Tollan, perhaps a conscious new Teotihuacan for a world whose Classic courts had fallen. Its last dated inscription, on the Osario, is from 998, and its dominance was over by about 1100 or not long after.",
+        "confidence": "precise",
+        "note": "Point at the Temple of K'uk'ulkan. Stuart (ch. 12) says almost all the surface architecture was built before 1100 and dates the end of the city's domination 'around 1100 or 1200, perhaps even earlier'; in ch. 10 he gives 800–1200 for its whole career. The old sequence of a Maya 'Old Chichen' followed by a Toltec 'New Chichen' has given way to largely overlapping occupation c. 900–1100. Osario date 10.8.10.11.0 = 9 May 998 (Martin–Skidmore).",
+        "modern_place": "Chichén Itzá",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 10 and 12, and appendix B (timeline)."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          },
+          {
+            "citation": "Jeff Karl Kowalski and Cynthia Kristan-Graham, eds., Twin Tollans: Chichén Itzá, Tula, and the Epiclassic to Early Postclassic Mesoamerican World (Dumbarton Oaks, 2007)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.5687,
+          20.6829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-sacred-cenote",
+        "title": "Sacred Cenote of Chichen Itza (Ukha'nal)",
+        "label": "Sacred Cenote",
+        "start": "900",
+        "end": "1428",
+        "type": "political",
+        "description": "The great natural well north of the Castillo, called Ukha'nal or Ukhabnal in the later chronicles, received jades from distant kingdoms long before the city around it was built, and later gold, incense and human victims. Stuart thinks it was the real source of Chichen Itza's importance: the watery place where the Maize God was reborn, renewed after 900 as the focus of a cult of the Feathered Serpent. Pilgrims kept coming after the city declined, and a Spanish historian later wrote that the Maya revered the well and the shrines of Cozumel as Christians did Rome and Jerusalem.",
+        "confidence": "precise",
+        "note": "Dredged 1904–09, yielding offerings from the Classic period to colonial times. The Rome and Jerusalem comparison is from Antonio de Herrera (1601), quoted by Stuart (ch. 10).",
+        "modern_place": "Cenote Sagrado",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 10 and 12."
+          },
+          {
+            "citation": "Matthew Restall, Amara Solari, John F. Chuchiak IV and Traci Ardren, The Friar and the Maya: Diego de Landa and the Account of the Things of Yucatan (University Press of Colorado, 2023), for Landa on Mayapan and the cenote."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.5677,
+          20.6877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-chichen-domain",
+        "title": "Chichen Itza's domain (c. 950–1100)",
+        "label": "Chichen Itza",
+        "start": "950",
+        "end": "1100",
+        "type": "boundary",
+        "description": "At its height Chichen Itza was, in Stuart's words, an imperial capital: a centralised conquest state whose power reached across much of the northern peninsula, its art crowded with warriors and captives. Its rise went with the end of the older dynastic centres of Ek Balam and Coba and, later, the eclipse of Uxmal. How far its rule extended, and how it was organised, is not known.",
+        "confidence": "schematic",
+        "note": "Schematic: drawn over the northern lowlands where Chichen-style architecture and its Sotuta pottery are found (Sharer and Traxler). It is not a border. Clipped to the coast.",
+        "clip": "land",
+        "style": {
+          "color": "#c08a3e"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -90.35,
+              21.25
+            ],
+            [
+              -89.4,
+              21.4
+            ],
+            [
+              -88.3,
+              21.65
+            ],
+            [
+              -87.0,
+              21.6
+            ],
+            [
+              -86.95,
+              21.2
+            ],
+            [
+              -87.4,
+              20.6
+            ],
+            [
+              -87.9,
+              20.1
+            ],
+            [
+              -88.8,
+              19.95
+            ],
+            [
+              -89.7,
+              20.05
+            ],
+            [
+              -90.4,
+              20.45
+            ],
+            [
+              -90.35,
+              21.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-twin-tollans",
+        "title": "The Tula–Chichen Itza connection",
+        "label": "Tula–Chichen link",
+        "start": "900",
+        "end": "1100",
+        "type": "route",
+        "description": "Chichen Itza and Tula, about 1,100 km apart, share colonnaded halls, warrior columns, feathered serpents and skull racks so closely that scholars long assumed Toltecs from Tula had conquered Yucatán. Stuart doubts it: some of Chichen's 'Toltec' forms may be older than Tula's, so influence may have run the other way, and the newcomers at Chichen may have come from the Gulf Coast rather than the highlands. The line stands for a shared world of ideas, not a road anyone is known to have travelled.",
+        "confidence": "schematic",
+        "note": "Drawn along the Gulf lowlands only because Stuart (ch. 12 and n. 4) and others point to Tabasco and Veracruz as a possible common link; no direction is shown because the direction of influence is disputed. See Kowalski and Kristan-Graham, Twin Tollans.",
+        "directional": false,
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12."
+          },
+          {
+            "citation": "Jeff Karl Kowalski and Cynthia Kristan-Graham, eds., Twin Tollans: Chichén Itzá, Tula, and the Epiclassic to Early Postclassic Mesoamerican World (Dumbarton Oaks, 2007)."
+          },
+          {
+            "citation": "Richard A. Diehl, Tula: The Toltec Capital of Ancient Mexico (Thames & Hudson, 1983)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -99.3411,
+            20.0638
+          ],
+          [
+            -97.8,
+            19.6
+          ],
+          [
+            -96.3,
+            18.9
+          ],
+          [
+            -94.8,
+            18.2
+          ],
+          [
+            -93.0,
+            18.35
+          ],
+          [
+            -91.3,
+            18.9
+          ],
+          [
+            -90.1,
+            19.9
+          ],
+          [
+            -88.5687,
+            20.6829
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-chontal-lowlands",
+        "title": "Chontal Maya lowlands (the \"Putun\")",
+        "label": "Chontal Maya",
+        "start": "900",
+        "end": "1428",
+        "type": "boundary",
+        "description": "The Chontal-speaking Maya of the Tabasco and Campeche lowlands, whom Eric Thompson called the 'Putun', were canoe-borne traders linking the Maya world with central Mexico along the Gulf coast and its rivers. Stuart, following Simon Martin, thinks the foreign lords who appear in the late Petén and at Chichen Itza may have come from this western edge of the Maya world rather than from distant Tula, from a region already shaken by the drought and famine recorded at Comalcalco in the 780s. The label 'Putun' is now considered problematic.",
+        "confidence": "schematic",
+        "note": "Schematic outline of the Chontalpa of Tabasco, the Laguna de Términos and Acalan on the Candelaria River, after Scholes and Roys (1948); clipped to the coast. The Chontal connection to Chichen Itza is a hypothesis.",
+        "clip": "land",
+        "style": {
+          "color": "#5d8a6e"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12 and n. 5."
+          },
+          {
+            "citation": "France V. Scholes and Ralph L. Roys, The Maya Chontal Indians of Acalan-Tixchel (Carnegie Institution of Washington, 1948), for the extent of the Chontal lowlands."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -94.1,
+              18.25
+            ],
+            [
+              -93.2,
+              18.5
+            ],
+            [
+              -92.4,
+              18.7
+            ],
+            [
+              -91.7,
+              18.85
+            ],
+            [
+              -91.1,
+              18.95
+            ],
+            [
+              -90.7,
+              18.6
+            ],
+            [
+              -90.75,
+              18.1
+            ],
+            [
+              -91.3,
+              17.85
+            ],
+            [
+              -92.2,
+              17.75
+            ],
+            [
+              -93.1,
+              17.85
+            ],
+            [
+              -94.0,
+              17.95
+            ],
+            [
+              -94.1,
+              18.25
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-xicalango",
+        "title": "Xicalango, a neutral trading port",
+        "label": "Xicalango",
+        "start": "1250",
+        "end": "1519",
+        "type": "economic",
+        "description": "Townsend describes Xicalango, on the Laguna de Términos inside Maya country, as a neutral port where Nahua merchants lived and traded with the east, exchanging central Mexican manufactures and enslaved people for cacao, cloth, shells, rare feathers and live birds. Ports like it let trade continue across a world otherwise at constant war, and it stayed important until the Spanish arrival.",
+        "confidence": "approximate",
+        "note": "Townsend (ch. 2) describes the port as it was in the fifteenth century; it served as a port of trade through the Late Postclassic (Sharer and Traxler). Placed near Punta Xicalango on the Atasta peninsula; the exact site of the pre-Hispanic town is uncertain, and OpenStreetMap does not list the Campeche village, so there is no modern_place.",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          },
+          {
+            "citation": "France V. Scholes and Ralph L. Roys, The Maya Chontal Indians of Acalan-Tixchel (Carnegie Institution of Washington, 1948), for the extent of the Chontal lowlands."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.93,
+          18.625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-cozumel",
+        "title": "Cozumel, island of pilgrimage and trade",
+        "label": "Cozumel",
+        "start": "1200",
+        "end": "1519",
+        "type": "political",
+        "description": "The island of Cozumel held shrines, above all of the moon and childbirth goddess Ix Chel, that drew pilgrims from across Yucatán; a Spanish historian wrote that the Maya revered them as Christians did Rome and Jerusalem. Townsend counts the island, like Xicalango, among the neutral trading stations of the coast. Its main settlement, San Gervasio, flourished in the Mayapan era.",
+        "confidence": "precise",
+        "note": "Point at San Gervasio, the island's principal ruins (e1-cozumel marks the 1519 landing on the west coast). Neither book names Ix Chel; the attribution is from Landa and Freidel and Sabloff (1984).",
+        "modern_place": "San Gervasio, Cozumel",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 10."
+          },
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "David A. Freidel and Jeremy A. Sabloff, Cozumel: Late Maya Settlement Patterns (Academic Press, 1984)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.846,
+          20.4956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tulum",
+        "title": "Tulum",
+        "label": "Tulum",
+        "start": "1200",
+        "end": "1519",
+        "type": "city",
+        "description": "Tulum, a walled town on a cliff above the Caribbean, is the best preserved of the small ports that lined the east coast of Yucatán in the Mayapan era and after, part of a canoe trade in salt, cotton, cacao and obsidian around the peninsula. Its temple murals are in the same late 'international' style as those of Mayapan. Neither Stuart nor Townsend discusses it; it is shown to orient readers as a typical Late Postclassic coastal town.",
+        "confidence": "precise",
+        "note": "Orientation only: not discussed in either book.",
+        "modern_place": "Zona Arqueológica de Tulum",
+        "sources": [
+          {
+            "citation": "Arthur G. Miller, On the Edge of the Sea: Mural Painting at Tancah-Tulum, Quintana Roo, Mexico (Dumbarton Oaks, 1982)."
+          },
+          {
+            "citation": "Robert J. Sharer with Loa P. Traxler, The Ancient Maya, 6th ed. (Stanford University Press, 2006), for site chronology and locations."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.4295,
+          20.2146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-mayapan",
+        "title": "Mayapan",
+        "label": "Mayapan",
+        "start": "1200",
+        "end": "1441",
+        "type": "city",
+        "description": "After Chichen Itza's decline the Cocom lineage pressed other noble houses, among them the Xiu and the Itza, into a joint capital at Mayapan, a walled city about 90 km west of Chichen whose part-Maya, part-Nahuatl name Stuart translates as 'Wall of Maya'. It deliberately copied Chichen, down to a radial temple of K'uk'ulkan, and its lords still set up stones to mark the k'atuns; the one surviving stela probably dates to the k'atun ending of 1441. Soon afterwards the Xiu rose against the Cocom and the city was abandoned: the Xiu withdrew to Mani, the Cocom to Sotuta and the Itza to Lake Petén Itzá.",
+        "confidence": "precise",
+        "note": "Point at the Temple of K'uk'ulkan. Stuart's timeline gives c. 1200 for the rise and 1441 for the fall; the Books of Chilam Balam put the founding in the fourteenth century, while excavations suggest it began soon after Chichen Itza's decline (Stuart ch. 12 n. 12; Masson and Peraza Lope). Landa's '120 years' before his own time points to the 1440s; other authorities give dates up to c. 1461. Stela 1's 11.11.0.0.0 = 13 April 1441. The fall lies after this era's end (1428) but is kept here because the next era's map covers central Mexico only. Stuart's 'Wall of Maya' is one reading of the name; 'banner' or 'standard of the Maya' is also often given.",
+        "modern_place": "Zona Arqueológica de Mayapán",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12, and appendix B (timeline)."
+          },
+          {
+            "citation": "Marilyn A. Masson and Carlos Peraza Lope, Kukulcan's Realm: Urban Life at Ancient Mayapán (University Press of Colorado, 2014)."
+          },
+          {
+            "citation": "Matthew Restall, Amara Solari, John F. Chuchiak IV and Traci Ardren, The Friar and the Maya: Diego de Landa and the Account of the Things of Yucatan (University Press of Colorado, 2023), for Landa on Mayapan and the cenote."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.4603,
+          20.6292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-mayapan-league",
+        "title": "Mayapan confederacy (c. 1200–1441)",
+        "label": "Mayapan league",
+        "start": "1200",
+        "end": "1441",
+        "type": "boundary",
+        "description": "Mayapan's league of noble lineages was the last large political union in Yucatán: its lords kept houses at the capital and governed their own provinces, which reappear as the separate polities the Spaniards met in the sixteenth century. Lineages such as the Itza and the Kanul claimed to have come from the south, and Landa heard that many lords had once migrated from 'Chiapas' and wandered for years before settling in the Puuc hills. Stuart thinks such stories may preserve real memories of elites moving north after the Classic collapse; Restall reads them partly as later self-promotion.",
+        "confidence": "schematic",
+        "note": "Schematic: northern Yucatán, roughly the provinces that Roys (1957) lists as once tied to Mayapan; clipped to the coast. Cozumel and the east coast are included because their late art and architecture follow Mayapan's, which does not prove political control. Stuart links the Kanul lineage to the Classic Kanul dynasty of Dzibanche and Calakmul (ch. 12 and n. 13).",
+        "clip": "land",
+        "style": {
+          "color": "#9a6b4f"
+        },
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12."
+          },
+          {
+            "citation": "Ralph L. Roys, The Political Geography of the Yucatan Maya (Carnegie Institution of Washington, 1957), for the provinces of northern Yucatán."
+          },
+          {
+            "citation": "Marilyn A. Masson and Carlos Peraza Lope, Kukulcan's Realm: Urban Life at Ancient Mayapán (University Press of Colorado, 2014)."
+          },
+          {
+            "citation": "Matthew Restall, Amara Solari, John F. Chuchiak IV and Traci Ardren, The Friar and the Maya: Diego de Landa and the Account of the Things of Yucatan (University Press of Colorado, 2023), for Landa on Mayapan and the cenote."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -90.55,
+              21.3
+            ],
+            [
+              -89.3,
+              21.45
+            ],
+            [
+              -87.9,
+              21.7
+            ],
+            [
+              -86.9,
+              21.6
+            ],
+            [
+              -86.6,
+              20.9
+            ],
+            [
+              -86.7,
+              20.2
+            ],
+            [
+              -87.4,
+              19.7
+            ],
+            [
+              -88.3,
+              19.5
+            ],
+            [
+              -89.4,
+              19.5
+            ],
+            [
+              -90.3,
+              19.7
+            ],
+            [
+              -90.75,
+              20.3
+            ],
+            [
+              -90.55,
+              21.3
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-itza-move-north",
+        "title": "The Itza move north into Yucatán (Stuart's view)",
+        "label": "Itza move north",
+        "start": "900",
+        "end": "1200",
+        "type": "route",
+        "description": "Stuart argues that the Itza, remembered in the Yucatec chronicles as founders and rulers who spoke Maya badly, were not Toltecs or Mexicans but Maya from the central Petén, where an 'Itza lord' is named as early as about 400 CE and where the lake still bears their name. On his reading a faction moved north during the Postclassic, attached its name to Chichen Itza ('edge of the well of the Itza') and its cenote, and went back to the lake after the fall of Mayapan. The date and route of the move are unknown.",
+        "confidence": "schematic",
+        "note": "Schematic and undated: a straight run from Lake Petén Itzá to Chichen Itza, given the Early Postclassic as its span. Thompson and Roys derived the Itza from the Chontal 'Putun' of the Gulf coast (p2-chontal-lowlands); Stuart (ch. 12 nn. 7, 13) follows Restall in noting that the chronicles' claims of distant origins also served later political ends. The return south after c. 1441 is not drawn because it falls after this era.",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 10 and 12."
+          },
+          {
+            "citation": "Grant D. Jones, The Conquest of the Last Maya Kingdom (Stanford University Press, 1998), for the Itza of Lake Petén Itzá."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -89.8916,
+            16.9298
+          ],
+          [
+            -89.75,
+            17.6
+          ],
+          [
+            -89.4,
+            18.5
+          ],
+          [
+            -89.0,
+            19.5
+          ],
+          [
+            -88.5687,
+            20.6829
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tayasal",
+        "title": "Tayasal and Lake Petén Itzá, homeland of the Itza",
+        "label": "Tayasal",
+        "start": "900",
+        "end": "1441",
+        "type": "political",
+        "description": "Stuart identifies the lake with the Classic kingdom of Ik'a' ('Windy Waters'), whose seat he places at the ruins now called Tayasal, just across the water from the island town of Flores, and proposes it as the homeland of the Itza. After Mayapan fell the Itza returned and built their capital, also called Tayasal (Taitza', 'at the place of the Itza'), on the island; by the late 1400s they ruled the central Petén. Their kingdom stayed independent until 1697, the last Maya kingdom to fall.",
+        "confidence": "approximate",
+        "note": "Point on Flores island, the site of the later Itza capital (Noj Peten); the Classic ruins of Tayasal lie a few hundred metres away on the mainland peninsula. The Ik'a' emblem is usually tied to Motul de San José on the north shore; Stuart's case for Tayasal as its true seat is in ch. 12 n. 9. Later events at Tayasal (Cortés in 1525, the conquest of 1697) are in later eras.",
+        "modern_place": "Flores, Petén, Guatemala",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12."
+          },
+          {
+            "citation": "Grant D. Jones, The Conquest of the Last Maya Kingdom (Stanford University Press, 1998), for the Itza of Lake Petén Itzá."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.8916,
+          16.9298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-qumarkaj",
+        "title": "Q'umarkaj (Utatlán), K'iche' capital",
+        "label": "Q'umarkaj",
+        "start": "1400",
+        "end": "1524",
+        "type": "city",
+        "description": "In the Guatemalan highlands the K'iche' Maya built a fortified capital at Q'umarkaj, on a plateau ringed by ravines, from which they came to dominate much of the western highlands, including the Kaqchikel, in the fifteenth century. Their sixteenth-century histories, the Popol Vuh among them, trace the ruling lineages to four founders who came from Tulan, the same idealised 'place of reeds' as the Nahuas' Tollan; Stuart wonders whether the memory reaches back to the ancient cities of the Gulf lowlands. The Spaniards under Pedro de Alvarado burned Q'umarkaj in 1524.",
+        "confidence": "precise",
+        "note": "The founding date is uncertain: Carmack (1981) dates the move to Q'umarkaj to about 1400, and other estimates are somewhat earlier. Stuart discusses the K'iche' and Kaqchikel (his spelling: Kaqchiquel) only in ch. 13 and in his timeline (the conquest of Q'umarkaj and Iximche' in 1524). Iximche', the Kaqchikel capital, was founded around 1470 after the Kaqchikel broke with the K'iche', so it belongs to the next era.",
+        "modern_place": "Q'umarkaj",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 13, and appendix B (timeline)."
+          },
+          {
+            "citation": "Robert M. Carmack, The Quiché Mayas of Utatlán: The Evolution of a Highland Guatemala Kingdom (University of Oklahoma Press, 1981)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.1702,
+          15.0234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-teotihuacan",
+        "title": "Teotihuacan, the ruined city of the gods",
+        "label": "Teotihuacan",
+        "start": "900",
+        "end": "1428",
+        "type": "city",
+        "description": "Abandoned centuries before the Nahua migrants arrived, after a revolt that burned its palaces and temples, Teotihuacan was the most famous ruin in the valley. The newcomers gave it its Nahuatl name, which Townsend translates as 'the place of those who had great gods', and told how the gods met there in darkness and the humble Nanahuatzin leapt into the fire to become the Fifth Sun. Stuart notes that the Aztecs may have thought of it as the original Tollan.",
+        "confidence": "precise",
+        "note": "Point at the Pyramid of the Sun. Townsend (ch. 1) dates the revolt to about 650; archaeologists' dates for the burning of the city centre range from about 550 to 650. Her reading of the name differs from the usual 'place where the gods were made' (ch. 1 n. 14).",
+        "modern_place": "Pirámide del Sol, Teotihuacán",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), Introduction and ch. 1."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12."
+          },
+          {
+            "citation": "Susan Toby Evans, Ancient Mexico and Central America: Archaeology and Culture History, 3rd ed. (Thames & Hudson, 2013)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.8436,
+          19.6924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tula",
+        "title": "Tula (Tollan), the Toltec city",
+        "label": "Tula",
+        "start": "950",
+        "end": "1150",
+        "type": "city",
+        "description": "Tula, in today's state of Hidalgo, rose to prominence about three centuries after Teotihuacan's fall and dominated the region north of the valley until the twelfth century, though it was never as grand. Later Nahua histories made Tollan ('place of reeds') and its Toltecs an idealised past of skilled artisans and the scene of a founding crisis, as in the tale of the tyrant Huemac in the Historia Tolteca-Chichimeca, so that 'Toltec' came to mean any cultured, long-settled people. Its warrior columns and feathered serpents closely resemble those of Chichen Itza.",
+        "confidence": "precise",
+        "note": "Point at Tula Grande. Townsend (ch. 1) treats 'Tula' in the migration stories as largely symbolic of a migrant group's first settling among older inhabitants, and says only a few Nahua groups actually lived there; Stuart (ch. 12) warns against calling Chichen Itza's foreigners 'Toltec' and notes that some of Chichen's 'Toltec' forms may predate Tula's. Dates for Tula's apogee follow Diehl (1983).",
+        "modern_place": "Zona Arqueológica de Tula",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 1."
+          },
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), ch. 12."
+          },
+          {
+            "citation": "Richard A. Diehl, Tula: The Toltec Capital of Ancient Mexico (Thames & Hudson, 1983)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.3411,
+          20.0638
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-cholula",
+        "title": "Cholula, city of Quetzalcoatl",
+        "label": "Cholula",
+        "start": "900",
+        "end": "1428",
+        "type": "city",
+        "description": "Cholula, in the Puebla valley, was lived in without a break from before Teotihuacan's rise to the Spanish conquest, and grew around the largest pyramid in Mesoamerica by volume. In the Postclassic it was a pilgrimage city of Quetzalcoatl, the Feathered Serpent, and Stuart lists it with Teotihuacan and Tula among the ancient cities that later Nahuas called a Tollan.",
+        "confidence": "precise",
+        "note": "Point at the Great Pyramid (Tlachihualtepetl), crowned by the colonial Santuario de los Remedios; e1-cholula marks the 1519 massacre at the convent of San Gabriel.",
+        "modern_place": "Gran Pirámide de Cholula",
+        "sources": [
+          {
+            "citation": "David Stuart, The Four Heavens: A New History of the Ancient Maya (Princeton University Press, 2026), chs. 12 and 13."
+          },
+          {
+            "citation": "Susan Toby Evans, Ancient Mexico and Central America: Archaeology and Culture History, 3rd ed. (Thames & Hudson, 2013)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.3022,
+          19.058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-nahua-migrations",
+        "title": "Nahua migrations from the north",
+        "label": "Nahua migrations",
+        "start": "900",
+        "end": "1300",
+        "type": "route",
+        "description": "From the fall of Teotihuacan onward, wave after wave of Nahuatl-speaking migrants, at first mostly young warriors armed with the new bow and arrow, came south from the dry lands of the north into central Mexico, raided and conquered its farmers, and then settled among them. They called themselves Chichimecs ('barbarians') with pride even as they took up the valley's farming and calendar, and leaders such as Xolotl became legends. Their stories say they came from Chicomoztoc, the Seven Caves, or from Aztlan, places that cannot be located and were probably partly mythical.",
+        "confidence": "schematic",
+        "note": "Schematic: the arrow shows only the general direction, from the north-west through the Tula region into the Basin of Mexico, and starts at the edge of the map on purpose. Chicomoztoc and Aztlan are not pinned: Townsend (ch. 1) says Aztlan cannot be found and that the name probably covers several migrations; the Uto-Aztecan languages point to origins anywhere from northern Mexico to the US Southwest. The migrations began after c. 650; the dates here cover the part that falls in this era, to the arrival of the last groups, the Mexica among them, in the 1200s.",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), Introduction and ch. 1."
+          },
+          {
+            "citation": "Susan Toby Evans, Ancient Mexico and Central America: Archaeology and Culture History, 3rd ed. (Thames & Hudson, 2013)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -101.8,
+            22.4
+          ],
+          [
+            -101.0,
+            21.4
+          ],
+          [
+            -100.1,
+            20.6
+          ],
+          [
+            -99.3411,
+            20.0638
+          ],
+          [
+            -99.15,
+            19.8
+          ],
+          [
+            -99.05,
+            19.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-mexica-migration",
+        "title": "The Mexica's last wanderings",
+        "label": "Mexica wanderings",
+        "start": "1250",
+        "end": "1325",
+        "type": "route",
+        "description": "The Mexica, the last of the migrants to arrive, found the good land of the valley already taken and moved from place to place, often hiring themselves out as warriors to established towns, carrying the sacred bundle of their god Huitzilopochtli. Their own pictorial histories list stops near Tula, around the northern lakes, at Chapultepec and under the lords of Culhuacan before they settled on an island in the lake. The line follows that sequence only in outline.",
+        "confidence": "schematic",
+        "note": "Stations after the Codex Boturini and Codex Aubin tradition (Boone 2000): Coatepec, Tula, Tzompanco (Zumpango), Ecatepec, the Tepanec lands near Azcapotzalco, Chapultepec, Culhuacan (Tizaapan), Mexicaltzinco, Iztacalco, then the island. Coatepec, where Mexica myth set the birth of Huitzilopochtli, was traditionally near Tula but its place is not known, so it is not pinned. Townsend (chs. 1–2) names only Culhuacan and the island, and places the ancestors' departure from the north some two hundred years before 1299.",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), chs. 1–2."
+          },
+          {
+            "citation": "Elizabeth Hill Boone, Stories in Red and Black: Pictorial Histories of the Aztecs and Mixtecs (University of Texas Press, 2000), for the migration stations in the Codex Boturini and Codex Aubin."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012), for the conventional dates of the Mexica migration, founding and kings."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -99.3411,
+            20.0638
+          ],
+          [
+            -99.1,
+            19.8
+          ],
+          [
+            -99.06,
+            19.61
+          ],
+          [
+            -99.1844,
+            19.4839
+          ],
+          [
+            -99.1821,
+            19.4205
+          ],
+          [
+            -99.1079,
+            19.34
+          ],
+          [
+            -99.115,
+            19.36
+          ],
+          [
+            -99.12,
+            19.395
+          ],
+          [
+            -99.1314,
+            19.4351
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-chapultepec-1299",
+        "title": "Defeat of the Mexica at Chapultepec (1299)",
+        "label": "Chapultepec, 1299",
+        "date": "1299",
+        "type": "battle",
+        "description": "When the Mexica chief Huitzilihuitl the Elder proclaimed himself an independent tlatoani and defied his powerful neighbours, King Coxcox of Culhuacan led warriors from six towns against the Mexica and crushed them. Many were killed, the young women were taken as concubines, and Huitzilihuitl and his daughter were led captive to Culhuacan. Townsend opens her history with this disaster, which the Mexica remembered as the low point of their wanderings.",
+        "confidence": "approximate",
+        "note": "Townsend (ch. 1) dates the defeat to 1299 (year Two Reed; one teller preferred One Rabbit) and does not name the place. The Mexica annals put the Mexica camp on the hill of Chapultepec, as here (Smith; Boone). Townsend notes that Durán's story of the chief sacrificing Coxcox's daughter is unlikely; she thinks the provocation was more probably an attack on an ally.",
+        "modern_place": "Castillo de Chapultepec",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 1."
+          },
+          {
+            "citation": "Elizabeth Hill Boone, Stories in Red and Black: Pictorial Histories of the Aztecs and Mixtecs (University of Texas Press, 2000), for the migration stations in the Codex Boturini and Codex Aubin."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012), for the conventional dates of the Mexica migration, founding and kings."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1821,
+          19.4205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-culhuacan",
+        "title": "Culhuacan",
+        "label": "Culhuacan",
+        "start": "1250",
+        "end": "1428",
+        "type": "city",
+        "description": "Culhuacan, on the neck of land between the lakes of Texcoco and Xochimilco, was the leading town of the Culhua, whose rulers claimed descent from the Toltecs and carried great prestige. Its king Coxcox destroyed the Mexica in 1299, made the survivors his servants, set them impossible tasks, and finally drove them away. Later the Mexica made peace with Culhuacan, and their first tlatoani, Acamapichtli, was the son of a Culhua noblewoman; under his son Huitzilihuitl, Culhuacan itself was reduced to a subordinate town.",
+        "confidence": "approximate",
+        "note": "Point at the former convent of Culhuacán, on the slope of the Cerro de la Estrella, near the old town centre.",
+        "modern_place": "Ex Convento de Culhuacán",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), chs. 1–2."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012), for the conventional dates of the Mexica migration, founding and kings."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1079,
+          19.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-shield-flower",
+        "title": "Death of Shield Flower (Chimalxochitl)",
+        "label": "Shield Flower",
+        "date": "1299",
+        "type": "political",
+        "description": "Held bound and half naked at Culhuacan after the defeat of 1299, Chimalxochitl ('Shield Flower'), daughter of the Mexica chief, painted herself with chalk and charcoal and demanded to be sacrificed, crying out that her people's descendants would become great warriors. Townsend tells the story from the Annals of Tlatelolco and other Mexica annals as an example of the courage noble girls were raised to show. The tellers disagreed about her name and whether she was the chief's daughter or sister, but such a fate befell more than one young woman.",
+        "confidence": "approximate",
+        "note": "Same place as p2-culhuacan; where in the town she died is not recorded.",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 1."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1079,
+          19.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-xochimilco",
+        "title": "Xochimilco",
+        "label": "Xochimilco",
+        "start": "1300",
+        "end": "1428",
+        "type": "city",
+        "description": "The Xochimilca of the southern lake were masters of chinampa farming, building very fertile garden plots out of mud inside fences of stakes and reeds in the shallow fresh water, and the Mexica copied the technique on their island. As servants of Culhuacan the Mexica had once ambushed Xochimilca warriors and brought back their ears as proof. Under Huitzilihuitl, Tenochtitlan's armies reduced Xochimilco to a subordinate town.",
+        "confidence": "approximate",
+        "note": "Point at the centre of Xochimilco, as e1-xochimilco.",
+        "modern_place": "Xochimilco, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), chs. 1–2."
+          },
+          {
+            "citation": "William T. Sanders, Jeffrey R. Parsons and Robert S. Santley, The Basin of Mexico: Ecological Processes in the Evolution of a Civilization (Academic Press, 1979)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1047,
+          19.2634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-lake-texcoco",
+        "title": "Lakes of the Basin of Mexico in the 1300s",
+        "label": "Lake Texcoco",
+        "start": "1300",
+        "end": "1428",
+        "type": "boundary",
+        "description": "A chain of shallow lakes filled the floor of the closed basin: Zumpango and Xaltocan in the north, Texcoco in the centre, Xochimilco and Chalco in the south. Every town in this story stood on their shores, and the Mexica could settle only on a marshy island in the western part of Lake Texcoco that no one else wanted. Texcoco's water was salty, while the southern lakes were fresh and suited to chinampas; travel was mostly by canoe.",
+        "confidence": "approximate",
+        "note": "Outline copied from e1-lake-texcoco (1519), itself drawn from Sanders, Parsons and Santley (1979) and Mundy (2015). Differences from 1519: the island is redrawn as a smaller, schematic islet for the early towns of Tenochtitlan and Tlatelolco, which grew by landfill and chinampas over the next two centuries; Nezahualcoyotl's dike (1449), which later shut off a fresher western lagoon around the city, did not yet exist; and the great causeways were later. Lake levels in the 1300s are not known well enough to redraw the shore, which moved with the seasons, so it is shown as in 1519.",
+        "style": {
+          "fill": "water"
+        },
+        "sources": [
+          {
+            "citation": "William T. Sanders, Jeffrey R. Parsons and Robert S. Santley, The Basin of Mexico: Ecological Processes in the Evolution of a Civilization (Academic Press, 1979)."
+          },
+          {
+            "citation": "Barbara E. Mundy, The Death of Aztec Tenochtitlan, the Life of Mexico City (University of Texas Press, 2015)."
+          },
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), chs. 1–2."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -99.2,
+              19.75
+            ],
+            [
+              -99.15,
+              19.7
+            ],
+            [
+              -99.1,
+              19.66
+            ],
+            [
+              -99.07,
+              19.6
+            ],
+            [
+              -99.06,
+              19.56
+            ],
+            [
+              -99.08,
+              19.51
+            ],
+            [
+              -99.115,
+              19.488
+            ],
+            [
+              -99.14,
+              19.495
+            ],
+            [
+              -99.18,
+              19.49
+            ],
+            [
+              -99.19,
+              19.46
+            ],
+            [
+              -99.185,
+              19.425
+            ],
+            [
+              -99.18,
+              19.4
+            ],
+            [
+              -99.16,
+              19.36
+            ],
+            [
+              -99.13,
+              19.355
+            ],
+            [
+              -99.14,
+              19.33
+            ],
+            [
+              -99.16,
+              19.3
+            ],
+            [
+              -99.15,
+              19.27
+            ],
+            [
+              -99.1,
+              19.255
+            ],
+            [
+              -99.05,
+              19.25
+            ],
+            [
+              -99,
+              19.22
+            ],
+            [
+              -98.95,
+              19.2
+            ],
+            [
+              -98.9,
+              19.23
+            ],
+            [
+              -98.89,
+              19.27
+            ],
+            [
+              -98.93,
+              19.3
+            ],
+            [
+              -98.98,
+              19.31
+            ],
+            [
+              -99.03,
+              19.315
+            ],
+            [
+              -99.095,
+              19.33
+            ],
+            [
+              -99.11,
+              19.34
+            ],
+            [
+              -99.105,
+              19.36
+            ],
+            [
+              -99.085,
+              19.365
+            ],
+            [
+              -99.06,
+              19.355
+            ],
+            [
+              -99.02,
+              19.35
+            ],
+            [
+              -98.97,
+              19.37
+            ],
+            [
+              -98.95,
+              19.4
+            ],
+            [
+              -98.96,
+              19.43
+            ],
+            [
+              -98.93,
+              19.45
+            ],
+            [
+              -98.91,
+              19.5
+            ],
+            [
+              -98.93,
+              19.54
+            ],
+            [
+              -98.98,
+              19.57
+            ],
+            [
+              -99.02,
+              19.6
+            ],
+            [
+              -99,
+              19.64
+            ],
+            [
+              -98.96,
+              19.68
+            ],
+            [
+              -98.98,
+              19.74
+            ],
+            [
+              -99.06,
+              19.76
+            ],
+            [
+              -99.07,
+              19.8
+            ],
+            [
+              -99.12,
+              19.83
+            ],
+            [
+              -99.2,
+              19.8
+            ],
+            [
+              -99.2,
+              19.75
+            ]
+          ],
+          [
+            [
+              -99.143,
+              19.456
+            ],
+            [
+              -99.132,
+              19.457
+            ],
+            [
+              -99.126,
+              19.448
+            ],
+            [
+              -99.125,
+              19.437
+            ],
+            [
+              -99.127,
+              19.427
+            ],
+            [
+              -99.137,
+              19.425
+            ],
+            [
+              -99.144,
+              19.431
+            ],
+            [
+              -99.146,
+              19.444
+            ],
+            [
+              -99.143,
+              19.456
+            ]
+          ],
+          [
+            [
+              -99.039,
+              19.7143
+            ],
+            [
+              -99.045,
+              19.712
+            ],
+            [
+              -99.051,
+              19.7143
+            ],
+            [
+              -99.0535,
+              19.72
+            ],
+            [
+              -99.051,
+              19.7257
+            ],
+            [
+              -99.045,
+              19.728
+            ],
+            [
+              -99.039,
+              19.7257
+            ],
+            [
+              -99.0365,
+              19.72
+            ],
+            [
+              -99.039,
+              19.7143
+            ]
+          ],
+          [
+            [
+              -99.08,
+              19.4342
+            ],
+            [
+              -99.083,
+              19.433
+            ],
+            [
+              -99.086,
+              19.4342
+            ],
+            [
+              -99.0872,
+              19.437
+            ],
+            [
+              -99.086,
+              19.4398
+            ],
+            [
+              -99.083,
+              19.441
+            ],
+            [
+              -99.08,
+              19.4398
+            ],
+            [
+              -99.0788,
+              19.437
+            ],
+            [
+              -99.08,
+              19.4342
+            ]
+          ],
+          [
+            [
+              -99.0298,
+              19.3681
+            ],
+            [
+              -99.035,
+              19.366
+            ],
+            [
+              -99.0402,
+              19.3681
+            ],
+            [
+              -99.0424,
+              19.373
+            ],
+            [
+              -99.0402,
+              19.3779
+            ],
+            [
+              -99.035,
+              19.38
+            ],
+            [
+              -99.0298,
+              19.3779
+            ],
+            [
+              -99.0276,
+              19.373
+            ],
+            [
+              -99.0298,
+              19.3681
+            ]
+          ],
+          [
+            [
+              -99.0003,
+              19.2825
+            ],
+            [
+              -99.004,
+              19.281
+            ],
+            [
+              -99.0077,
+              19.2825
+            ],
+            [
+              -99.0093,
+              19.286
+            ],
+            [
+              -99.0077,
+              19.2895
+            ],
+            [
+              -99.004,
+              19.291
+            ],
+            [
+              -99.0003,
+              19.2895
+            ],
+            [
+              -98.9987,
+              19.286
+            ],
+            [
+              -99.0003,
+              19.2825
+            ]
+          ],
+          [
+            [
+              -98.962,
+              19.2222
+            ],
+            [
+              -98.965,
+              19.221
+            ],
+            [
+              -98.968,
+              19.2222
+            ],
+            [
+              -98.9692,
+              19.225
+            ],
+            [
+              -98.968,
+              19.2278
+            ],
+            [
+              -98.965,
+              19.229
+            ],
+            [
+              -98.962,
+              19.2278
+            ],
+            [
+              -98.9608,
+              19.225
+            ],
+            [
+              -98.962,
+              19.2222
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tenochtitlan",
+        "title": "Founding of Tenochtitlan (c. 1325)",
+        "label": "Tenochtitlan",
+        "date": "1325",
+        "type": "city",
+        "description": "In the fourteenth century the Mexica settled on an unclaimed, marshy island in Lake Texcoco where prickly-pear cactus grew and fish, waterfowl and algae could be gathered; their tradition said an eagle had alighted there as a sign from their god. Over the eagle's landing place they raised an adobe shrine, the first stage of what became the Templo Mayor, and lived by fishing, foraging and building chinampas. The town grew under the patronage first of Culhuacan and then of the Tepanecs of Azcapotzalco.",
+        "confidence": "approximate",
+        "note": "Townsend (ch. 1) gives only 'the mid-1300s'. The year Two House, 1325, in the Codex Mendoza is the conventional date; other annals give other years. The point marks the Templo Mayor.",
+        "modern_place": "Templo Mayor, Ciudad de México, Mexico",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), chs. 1–2."
+          },
+          {
+            "citation": "Frances F. Berdan and Patricia Rieff Anawalt, eds., The Codex Mendoza, 4 vols. (University of California Press, 1992), fol. 2r, for the founding year Two House (1325)."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012), for the conventional dates of the Mexica migration, founding and kings."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1314,
+          19.4351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tlatelolco",
+        "title": "Tlatelolco",
+        "label": "Tlatelolco",
+        "date": "1337",
+        "type": "city",
+        "description": "Not long after the island was settled, a dissident group of Mexica broke away and founded an altepetl of their own, with its own tlatoani, on the north side of the island. Tlatelolco became known for the island's largest market, trading with the towns around the lake, and remained Tenochtitlan's sometimes uneasy partner. In the crisis of 1426–27 the Tepanec Maxtla sent men to kill its king as well.",
+        "confidence": "approximate",
+        "note": "Townsend (ch. 3) gives no year; the date usually given is 1337 (Smith). Point at the excavated ceremonial precinct (Plaza de las Tres Culturas).",
+        "modern_place": "Zona Arqueológica de Tlatelolco",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 3."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012), for the conventional dates of the Mexica migration, founding and kings."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1377,
+          19.4513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-acamapichtli",
+        "title": "Acamapichtli, first tlatoani of Tenochtitlan",
+        "label": "Acamapichtli",
+        "start": "1370",
+        "end": "1376",
+        "type": "political",
+        "description": "The Mexica became a recognised altepetl when they obtained a king of their own: Acamapichtli ('Fistful of Reeds'), son of a Mexica father and a Culhua noblewoman, whom they asked Culhuacan to let them install, so tying the new town to its powerful neighbour. He took a noble Culhua primary wife, and the island was organised in calpolli, kin-based neighbourhoods under noble families. His many sons by different mothers included the heir Huitzilihuitl and Itzcoatl, son of an enslaved woman from Azcapotzalco.",
+        "confidence": "approximate",
+        "note": "Townsend (ch. 2) places his installation in 'the middle of the 1300s'; the Annals of Cuauhtitlan put it in the 1370s, and the usual king lists give 1372 or 1375–76. Placed at Tenochtitlan.",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "John Bierhorst, trans., History and Mythology of the Aztecs: The Codex Chimalpopoca (University of Arizona Press, 1992), for the Annals of Cuauhtitlan."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012), for the conventional dates of the Mexica migration, founding and kings."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1314,
+          19.4351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-azcapotzalco",
+        "title": "Azcapotzalco, Tepanec capital",
+        "label": "Azcapotzalco",
+        "start": "1370",
+        "end": "1428",
+        "type": "city",
+        "description": "Azcapotzalco, near the western shore of the lake, was the leading town of the Tepanecs, Nahuas who had arrived long before the Mexica. Under Tezozomoc, who ruled from 1370 to 1426, it became the most powerful city-state in the valley, with Tenochtitlan as its favoured lieutenant: Mexica warriors fought in its wars and shared in the conquered lands and tribute. The town was also known for a great slave market, and Itzcoatl's mother had been an enslaved woman from there.",
+        "confidence": "approximate",
+        "note": "Point at the centre of Azcapotzalco, over the pre-Hispanic town. Tezozomoc's dates follow Townsend (ch. 2); other chronologies put his accession a few years either side of 1370.",
+        "modern_place": "Azcapotzalco, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Pedro Carrasco, The Tenochca Empire of Ancient Mexico: The Triple Alliance of Tenochtitlan, Tetzcoco, and Tlacopan (University of Oklahoma Press, 1999), for the Tepanec domain."
+          },
+          {
+            "citation": "Carlos Santamarina Novillo, El sistema de dominación azteca: el imperio tepaneca (Fundación Universitaria Española, 2006)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1844,
+          19.4839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tepanec-domain",
+        "title": "Tepanec domain under Tezozomoc (c. 1370–1426)",
+        "label": "Tepanec domain",
+        "start": "1370",
+        "end": "1428",
+        "type": "boundary",
+        "description": "Tezozomoc of Azcapotzalco, with the Mexica as his lieutenants, built the largest power in central Mexico before the Triple Alliance, taking tribute from towns across the Basin of Mexico and beyond its western rim. After the war on Texcoco around 1418 he set his own grandsons over most of the Acolhua towns. His death in 1426 turned his sons against each other and opened the way for the Mexica, Tlacopan and Nezahualcoyotl's Texcocans to destroy the Tepanec state in 1428.",
+        "confidence": "schematic",
+        "note": "Schematic: the Basin of Mexico, the Toluca valley and the edge of the country to the north, roughly the conquests attributed to the Tepanecs by Carrasco (1999) and Santamarina Novillo (2006); Townsend gives no outline. Chalco and some towns of the southern basin resisted for long periods and may not belong; Tlaxcala, beyond the eastern rim, and Cuernavaca were outside.",
+        "style": {
+          "color": "#7d6a9a"
+        },
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Pedro Carrasco, The Tenochca Empire of Ancient Mexico: The Triple Alliance of Tenochtitlan, Tetzcoco, and Tlacopan (University of Oklahoma Press, 1999), for the Tepanec domain."
+          },
+          {
+            "citation": "Carlos Santamarina Novillo, El sistema de dominación azteca: el imperio tepaneca (Fundación Universitaria Española, 2006)."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the Tepanec wars."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -100.1,
+              19.95
+            ],
+            [
+              -99.6,
+              20.0
+            ],
+            [
+              -99.1,
+              20.0
+            ],
+            [
+              -98.75,
+              19.95
+            ],
+            [
+              -98.55,
+              19.8
+            ],
+            [
+              -98.6,
+              19.45
+            ],
+            [
+              -98.75,
+              19.25
+            ],
+            [
+              -99.0,
+              19.05
+            ],
+            [
+              -99.3,
+              19.0
+            ],
+            [
+              -99.6,
+              18.95
+            ],
+            [
+              -99.85,
+              19.05
+            ],
+            [
+              -100.05,
+              19.3
+            ],
+            [
+              -100.25,
+              19.7
+            ],
+            [
+              -100.1,
+              19.95
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tlacopan",
+        "title": "Tlacopan (Tacuba)",
+        "label": "Tlacopan",
+        "start": "1391",
+        "end": "1428",
+        "type": "city",
+        "description": "Tlacopan was a Tepanec town on the western shore, just south of Azcapotzalco. As the Tepanecs' clients, in Townsend's account, the Mexica took a Tlacopan noblewoman as their king Huitzilihuitl's primary wife, and her son Chimalpopoca succeeded him. When Maxtla seized Azcapotzalco in 1426 he turned on the royal families tied to Tlacopan, driving its nobles into alliance with the Mexica; the Spaniards later called the town Tacuba.",
+        "confidence": "approximate",
+        "note": "Point at the centre of Tacuba. The dates span Huitzilihuitl's reign as variously given to the Tepanec war. Townsend follows Chimalpahin in giving Chimalpopoca a Tlacopan mother; many other accounts, Durán's among them, make her Ayauhcihuatl, a daughter of Tezozomoc of Azcapotzalco.",
+        "modern_place": "Tacuba, Ciudad de México",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Pedro Carrasco, The Tenochca Empire of Ancient Mexico: The Triple Alliance of Tenochtitlan, Tetzcoco, and Tlacopan (University of Oklahoma Press, 1999), for the Tepanec domain."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1871,
+          19.4589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-cuernavaca",
+        "title": "Huitzilihuitl's war with Cuernavaca",
+        "label": "Cuernavaca",
+        "start": "1391",
+        "end": "1417",
+        "type": "battle",
+        "description": "Cuernavaca (Cuauhnahuac), in the warm valley south of the basin, grew cotton and was rich. When its king mocked the Mexica king Huitzilihuitl and refused him his daughter Miyahuaxihuitl, a long war followed, which the tellers later turned into a tale of a jade-tipped dart, shot into her courtyard, that made her pregnant. Her son was Moctezuma the Elder, who would rule Tenochtitlan from 1440, and the two peoples later became allies.",
+        "confidence": "approximate",
+        "note": "Townsend (ch. 2 and n. 15) says the war began even before Huitzilihuitl's reign and lasted years; the dates span his reign as variously given (c. 1391–1417). Point at the Palacio de Cortés, built on the platform of the pre-Hispanic ruler's palace.",
+        "modern_place": "Palacio de Cortés, Cuernavaca, Morelos",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012), for the conventional dates of the Mexica migration, founding and kings."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.2334,
+          18.9212
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-texcoco",
+        "title": "Texcoco, Acolhua capital",
+        "label": "Texcoco",
+        "start": "1350",
+        "end": "1428",
+        "type": "city",
+        "description": "Texcoco, on the eastern shore of the lake, was the leading town of the Acolhua, who traced their descent to the Chichimec warlord Xolotl, and was famed for its fine buildings and art. Like Tenochtitlan it long depended on Azcapotzalco, and its king Ixtlilxochitl had one of Tezozomoc's daughters as his primary wife; when he moved to favour his sons by a Mexica wife, the Tepanecs attacked and he was killed, around 1418. His son Nezahualcoyotl escaped and later joined the Mexica to overthrow the Tepanecs.",
+        "confidence": "approximate",
+        "note": "Point at Texcoco's centre, as e1-texcoco. Townsend (ch. 2) does not name the king or date the war; the Texcocan chronology of Alva Ixtlilxochitl, followed in most modern accounts, puts Ixtlilxochitl's death in 1418.",
+        "modern_place": "Texcoco, México, Mexico",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), chs. 1–2."
+          },
+          {
+            "citation": "Jongsoo Lee and Galen Brokaw, eds., Texcoco: Prehispanic and Colonial Perspectives (University Press of Colorado, 2014)."
+          },
+          {
+            "citation": "Pedro Carrasco, The Tenochca Empire of Ancient Mexico: The Triple Alliance of Tenochtitlan, Tetzcoco, and Tlacopan (University of Oklahoma Press, 1999), for the Tepanec domain."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.8826,
+          19.511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-huexotla",
+        "title": "Huexotla",
+        "label": "Huexotla",
+        "start": "1350",
+        "end": "1428",
+        "type": "city",
+        "description": "Huexotla was an old Acolhua town just south of Texcoco. In the annals' story of the Tepanec war, a Texcocan princess unhappy as a junior wife in Tezozomoc's family fled home and married a man called War Arrow of Huexotla, an insult the tellers made the cause of the war. Townsend reads the runaway wife as a figure for Texcoco's own bid for independence.",
+        "confidence": "precise",
+        "note": "Point at the archaeological zone of Huexotla, known for its massive Late Postclassic walls. The story comes from the Annals of Cuauhtitlan (Townsend ch. 2 nn. 30–31).",
+        "modern_place": "Zona Arqueológica de Huexotla",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "John Bierhorst, trans., History and Mythology of the Aztecs: The Codex Chimalpopoca (University of Arizona Press, 1992), for the Annals of Cuauhtitlan."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.8717,
+          19.4771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tepanec-war-texcoco",
+        "title": "Tepanec war on Texcoco (c. 1414–1418)",
+        "label": "Tepanec attack",
+        "start": "1414",
+        "end": "1418",
+        "type": "route",
+        "description": "When Texcoco's king signalled that his Mexica wife's sons, not Tezozomoc's grandsons, would succeed him, the Tepanecs struck: in Townsend's telling, a fleet of canoes, shields lining their sides, came over the lake at dawn and the warriors fell on the shore without mercy. A Tepanec-fathered noble sent by the Texcocans to make peace was killed, and the Texcocan king himself died in a skirmish. Tezozomoc then put his own grandsons in charge of most of the Acolhua towns.",
+        "confidence": "schematic",
+        "note": "Schematic: from Azcapotzalco across the lake to the Texcoco shore. Townsend gives no year, and her wording places the war in the 1420s; the account of Alva Ixtlilxochitl, which she follows for the dawn crossing (ch. 2 n. 34), describes several years of fighting on land as well, ending with the king's death in 1418, the date most modern accounts use.",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Ross Hassig, Aztec Warfare: Imperial Expansion and Political Control (University of Oklahoma Press, 1988), for the Tepanec wars."
+          },
+          {
+            "citation": "Jongsoo Lee and Galen Brokaw, eds., Texcoco: Prehispanic and Colonial Perspectives (University Press of Colorado, 2014)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -99.1844,
+            19.4839
+          ],
+          [
+            -99.1,
+            19.49
+          ],
+          [
+            -99.0,
+            19.5
+          ],
+          [
+            -98.93,
+            19.505
+          ],
+          [
+            -98.8826,
+            19.511
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-nezahualcoyotl-flight",
+        "title": "Nezahualcoyotl's flight to Tlaxcala",
+        "label": "Nezahualcoyotl's flight",
+        "date": "1418",
+        "type": "route",
+        "description": "Nezahualcoyotl ('Hungry Coyote'), the Texcocan king's son by his Mexica wife, who by different accounts watched his father's death from a tree or hid in a cave, fled east over the mountains to Tlaxcala, outside Tepanec reach. Years later, in the Tepanec succession crisis, envoys of his Mexica kinsman Itzcoatl came looking for him with an offer: if he joined an alliance against Azcapotzalco, he would be made king of Texcoco.",
+        "confidence": "schematic",
+        "note": "Schematic, ending at Tizatlán in Tlaxcala. Townsend (ch. 2) names Tlaxcala; Alva Ixtlilxochitl's longer account also has him sheltering at Huexotzinco and, for a time, living in Tenochtitlan.",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), ch. 2."
+          },
+          {
+            "citation": "Jongsoo Lee and Galen Brokaw, eds., Texcoco: Prehispanic and Colonial Perspectives (University Press of Colorado, 2014)."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -98.8826,
+            19.511
+          ],
+          [
+            -98.7,
+            19.47
+          ],
+          [
+            -98.5,
+            19.42
+          ],
+          [
+            -98.2474,
+            19.3163
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "era": "postclassic",
+        "id": "p2-tepanec-crisis",
+        "title": "Death of Tezozomoc and murder of Chimalpopoca (1426–27)",
+        "label": "Tepanec crisis",
+        "start": "1426",
+        "end": "1427",
+        "type": "political",
+        "description": "Tezozomoc died in 1426 after more than fifty years in power, and his son Maxtla killed the designated heir, a half brother, and seized Azcapotzalco. Maxtla then turned on the families tied to Tlacopan, among them the Mexica king Chimalpopoca, who was murdered, in one account strangled after being lured to a feast. When Chimalpopoca's young son died about two months later, Itzcoatl took power in Tenochtitlan and began building the alliance that would destroy Azcapotzalco in 1428.",
+        "confidence": "approximate",
+        "note": "Townsend dates Tezozomoc's death to 1426, as most sources do (ch. 2 n. 1), and Chimalpopoca's murder to the same year (ch. 3); many chronologies give 1427 for Chimalpopoca's death and Itzcoatl's accession. The annals disagree on where Chimalpopoca died (at a feast in Azcapotzalco or in Tenochtitlan), so the point marks Azcapotzalco as the source of the crisis. The war of 1428 belongs to the next era.",
+        "sources": [
+          {
+            "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs (Oxford University Press, 2019), chs. 2–3."
+          },
+          {
+            "citation": "John Bierhorst, trans., History and Mythology of the Aztecs: The Codex Chimalpopoca (University of Arizona Press, 1992), for the Annals of Cuauhtitlan."
+          },
+          {
+            "citation": "Michael E. Smith, The Aztecs, 3rd ed. (Wiley-Blackwell, 2012), for the conventional dates of the Mexica migration, founding and kings."
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1844,
+          19.4839
+        ]
+      }
+    }
+  ]
+}

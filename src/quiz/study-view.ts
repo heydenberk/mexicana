@@ -1,5 +1,7 @@
 // Flashcards with spaced repetition, for one era or all of them: recall the answer, reveal it, and say how well you knew it.
+import { cardSource } from '../books';
 import { ERAS } from '../data';
+import { formatYears } from '../dates';
 import { esc } from '../html';
 import type { Era } from '../types';
 import { studyOrder, type StudyCard } from './catalog';
@@ -24,13 +26,6 @@ const session = {
 };
 
 const allowed = (now: number) => newAllowed(now, session.eras.map((e) => e.id));
-
-export function chapterName(chapter: number | undefined): string {
-  if (chapter === undefined) return '';
-  if (chapter === 0) return 'Introduction';
-  if (chapter === 22) return 'Epilogue';
-  return `ch. ${chapter}`;
-}
 
 /** Starts a session over the given eras (one, or all of them). */
 export function startStudy(eras: Era[]) {
@@ -82,7 +77,7 @@ function renderCard(card: StudyCard, now: number) {
     ${countsHtml(now)}
     <article class="flashcard">
       <div class="card-meta">
-        <span>${esc(era.title)}, ${era.start}–${era.end}</span>
+        <span>${esc(era.title)}, ${formatYears(era.start, era.end)}</span>
         ${isNew ? '<span class="card-badge">New</span>' : ''}
       </div>
       <h2 class="prompt">${esc(card.prompt)}</h2>
@@ -99,12 +94,12 @@ function reveal() {
   if (!card || session.revealed) return;
   session.revealed = true;
   if (card.feature) showFeature(card.feature, { pin: card.kind === 'where' });
-  const source = chapterName(card.chapter);
+  const source = cardSource(card.book, card.chapter);
   $('card-back').innerHTML = `
     <p class="card-answer">${esc(card.answer)}</p>
     <p class="card-explanation">${esc(card.explanation)}</p>
     ${featureLine(card.feature, card.era)}
-    ${source ? `<p class="card-source">Gillingham, <cite>Mexico</cite>, ${esc(source)}</p>` : ''}`;
+    ${source ? `<p class="card-source">${source}</p>` : ''}`;
   const labels = previews(studyData().cards[card.id], Date.now());
   $('card-actions').innerHTML = `<div class="grades">${GRADES.map((g, i) =>
     `<button class="grade grade-${g}" data-grade="${g}" title="${GRADE_LABELS[g]} (${i + 1})">
